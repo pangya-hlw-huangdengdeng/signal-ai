@@ -1,13 +1,169 @@
 {
-  "updated_at": "2026-12-17T05:03:22.991027+00:00",
-  "article_count": 107,
+  "updated_at": "2026-12-17T12:36:14.972932+00:00",
+  "article_count": 109,
   "articles": {
+    "aa0479691": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%",
+      "src": "Tom's Hardware",
+      "time": "21分钟前",
+      "published_ts": 1797509700,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/pc-components/ddr5/finished-32gb-ddr5-rdimm-spot-prices-fall-roughly-38-percent-signaling-possible-downstream-relief-while-contract-pricing-remains-stubbornly-high",
+      "tags": [],
+      "body": "<p>38% three-month drop in 32 GB DDR5 RDIMM spot pricing may be the harbinger of a market correction — yet contract prices remain stubbornly high</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a83935682": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of AI chips in Taiwan",
+      "src": "Tom's Hardware",
+      "time": "25分钟前",
+      "published_ts": 1797509437,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/tech-industry/policy/us-govt-was-warned-of-systemic-industrial-scale-smuggling-of-ai-chips-in-taiwan-sensitive-memo-contradicts-commerce-sec-lutnicks-claims-of-toughest-export-enforcement-record",
+      "tags": [],
+      "body": "<p>Sources say the several Commerce officials have been frustrated by inaction within the department's leadership.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a84d0e846": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "src": "Wired",
+      "time": "51分钟前",
+      "published_ts": 1797507900,
+      "heat": "16.5K",
+      "views": "16.5K",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "tags": [],
+      "body": "<p>Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "afcafb3ae": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "src": "Wired",
+      "time": "2小时前",
+      "published_ts": 1797501600,
+      "heat": "14.5K",
+      "views": "16.5K",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "tags": [],
+      "body": "<p>A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a7dd0269e": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "src": "MIT Tech Review",
+      "time": "2小时前",
+      "published_ts": 1797500409,
+      "heat": "22.5K",
+      "views": "22.5K",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "tags": [],
+      "body": "<p>It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a14e2d69e": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "src": "Latent Space",
+      "time": "3小时前",
+      "published_ts": 1797497117,
+      "heat": "19.5K",
+      "views": "19.5K",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "tags": [],
+      "body": "<p>December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a8c9452bd": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "src": "arXiv cs.AI",
+      "time": "7小时前",
+      "published_ts": 1797483600,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "tags": [],
+      "body": "<p>arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, th</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a3022e924": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "src": "arXiv cs.AI",
+      "time": "7小时前",
+      "published_ts": 1797483600,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "tags": [],
+      "body": "<p>arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their </p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a7213d44d": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "src": "arXiv cs.AI",
+      "time": "7小时前",
+      "published_ts": 1797483600,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "tags": [],
+      "body": "<p>arXiv:2612.25177v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ac680c142": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "src": "arXiv cs.AI",
+      "time": "7小时前",
+      "published_ts": 1797483600,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "tags": [],
+      "body": "<p>arXiv:2612.25198v1 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could aut</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a56c3029c": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "src": "arXiv cs.AI",
+      "time": "7小时前",
+      "published_ts": 1797483600,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "tags": [],
+      "body": "<p>arXiv:2612.25217v1 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and v</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "aa1ee2428": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "src": "arXiv cs.AI",
+      "time": "7小时前",
+      "published_ts": 1797483600,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://arxiv.org/abs/2612.25247",
+      "tags": [],
+      "body": "<p>arXiv:2612.25247v1 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a3b9e08c4": {
       "layer": "l0",
       "cat": "L0 · 领袖观点",
       "title": "How Higgsfield built a fast-growing business around AI video",
       "src": "TechCrunch AI",
-      "time": "9分钟前",
+      "time": "7小时前",
       "published_ts": 1797483204,
       "heat": "27.0K",
       "views": "27.0K",
@@ -20,9 +176,9 @@
       "cat": "L0 · 领袖观点",
       "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
       "src": "Latent Space",
-      "time": "2小时前",
+      "time": "10小时前",
       "published_ts": 1797474176,
-      "heat": "19.5K",
+      "heat": "17.2K",
       "views": "19.5K",
       "url": "https://latent.space/p/dyno/",
       "tags": [],
@@ -33,7 +189,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "src": "TechCrunch AI",
-      "time": "3小时前",
+      "time": "11小时前",
       "published_ts": 1797469762,
       "heat": "23.8K",
       "views": "27.0K",
@@ -46,7 +202,7 @@
       "cat": "L5 · 生态商业",
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
       "src": "TechCrunch AI",
-      "time": "4小时前",
+      "time": "12小时前",
       "published_ts": 1797466918,
       "heat": "20.5K",
       "views": "23.8K",
@@ -54,12 +210,25 @@
       "tags": [],
       "body": "<p>Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
+    "a6c2587d1": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "src": "OpenAI Blog",
+      "time": "12小时前",
+      "published_ts": 1797465600,
+      "heat": "45.0K",
+      "views": "45.0K",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "tags": [],
+      "body": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a153152f1": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "Datasette Enrichments (Datasette Advent Day 16)",
       "src": "Simon Willison",
-      "time": "5小时前",
+      "time": "12小时前",
       "published_ts": 1797465255,
       "heat": "15.0K",
       "views": "15.0K",
@@ -72,7 +241,7 @@
       "cat": "L4 · 交互Agent",
       "title": "datasette-enrichments 0.7a0",
       "src": "Simon Willison",
-      "time": "6小时前",
+      "time": "13小时前",
       "published_ts": 1797460660,
       "heat": "13.2K",
       "views": "15.0K",
@@ -85,7 +254,7 @@
       "cat": "L3 · 推理工程",
       "title": "xkcd 3338: Internet Friends",
       "src": "Simon Willison",
-      "time": "6小时前",
+      "time": "14小时前",
       "published_ts": 1797459460,
       "heat": "11.4K",
       "views": "13.2K",
@@ -98,7 +267,7 @@
       "cat": "L4 · 交互Agent",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
       "src": "TechCrunch AI",
-      "time": "8小时前",
+      "time": "15小时前",
       "published_ts": 1797454134,
       "heat": "14.0K",
       "views": "17.3K",
@@ -111,10 +280,10 @@
       "cat": "L4 · 交互Agent",
       "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "src": "Wired",
-      "time": "8小时前",
+      "time": "15小时前",
       "published_ts": 1797453900,
-      "heat": "16.5K",
-      "views": "16.5K",
+      "heat": "12.5K",
+      "views": "14.5K",
       "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
       "tags": [],
       "body": "<p>AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -124,7 +293,7 @@
       "cat": "L0 · 领袖观点",
       "title": "The unfolding Jensen Huang scandal: a timeline",
       "src": "TechCrunch AI",
-      "time": "8小时前",
+      "time": "15小时前",
       "published_ts": 1797453600,
       "heat": "10.8K",
       "views": "14.0K",
@@ -132,28 +301,15 @@
       "tags": [],
       "body": "<p>Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a03e5bd38": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flagship 270K Plus by 10% in leaked multi-core test",
-      "src": "Tom's Hardware",
-      "time": "8小时前",
-      "published_ts": 1797453000,
-      "heat": "15.0K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/pc-components/cpus/core-ultra-7-4850k-tops-270k-plus-by-10-percent-in-leaked-multi-core-test-yet-core-ultra-5-4650kf-sample-stumbles",
-      "tags": [],
-      "body": "<p>Leaked multi-core benchmarks show Intel’s Core Ultra 7 4850K beating the Core Ultra 7 270K Plus by 10%, while an early Core Ultra 5 4650KF sample lags behind.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "aaa8a6b38": {
       "layer": "l0",
       "cat": "L0 · 领袖观点",
       "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
       "src": "The Verge",
-      "time": "8小时前",
+      "time": "16小时前",
       "published_ts": 1797452516,
-      "heat": "21.1K",
-      "views": "24.0K",
+      "heat": "15.4K",
+      "views": "18.2K",
       "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
       "tags": [],
       "body": "<p>The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -163,33 +319,20 @@
       "cat": "L4 · 交互Agent",
       "title": "Alexa is coming to the Amazon Photos app",
       "src": "The Verge",
-      "time": "8小时前",
+      "time": "16小时前",
       "published_ts": 1797451589,
-      "heat": "18.2K",
-      "views": "21.1K",
+      "heat": "12.5K",
+      "views": "15.4K",
       "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
       "tags": [],
       "body": "<p>One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a08a008b5": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Toronto passes 1-year ban on AI data centers following concerns about electricity bills, noise, among others",
-      "src": "Tom's Hardware",
-      "time": "9小时前",
-      "published_ts": 1797451200,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/tech-industry/data-centers/toronto-passes-1-year-ban-on-ai-data-centers-following-concerns-about-electricity-bills-noise-among-others-city-council-votes-22-2-in-favor-of-temporary-moratorium",
-      "tags": [],
-      "body": "<p>Canada's largest city passed a one-year moratorium on data centers larger than 54,000 square feet.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a22d6396b": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "src": "Google AI Blog",
-      "time": "9小时前",
+      "time": "16小时前",
       "published_ts": 1797451200,
       "heat": "34.5K",
       "views": "34.5K",
@@ -202,7 +345,7 @@
       "cat": "L2 · 基础模型",
       "title": "Balance lead volume and lead quality in your Google Ads campaigns.",
       "src": "Google AI Blog",
-      "time": "9小时前",
+      "time": "16小时前",
       "published_ts": 1797451200,
       "heat": "30.4K",
       "views": "34.5K",
@@ -215,33 +358,20 @@
       "cat": "L4 · 交互Agent",
       "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
       "src": "The Verge",
-      "time": "9小时前",
+      "time": "16小时前",
       "published_ts": 1797450340,
-      "heat": "15.4K",
-      "views": "18.2K",
+      "heat": "9.6K",
+      "views": "12.5K",
       "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
       "tags": [],
       "body": "<p>One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ad785fb5e": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "src": "The Verge",
-      "time": "10小时前",
-      "published_ts": 1797445800,
-      "heat": "9.6K",
-      "views": "12.5K",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "tags": [],
-      "body": "<p>Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a977db214": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "Here’s how we're helping communities and public health teams with Outbreak Resilience.",
       "src": "Google AI Blog",
-      "time": "11小时前",
+      "time": "18小时前",
       "published_ts": 1797444000,
       "heat": "26.2K",
       "views": "30.4K",
@@ -249,38 +379,12 @@
       "tags": [],
       "body": "<p>Google launches Outbreak Resilience, using Earth AI to help health teams predict disease threats and track outbreaks. Get the details.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a6039c3be": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Hygon unveils 290-billion-transistor AI accelerator, claims up to 70% of the performance of GB300 at the cost of efficiency",
-      "src": "Tom's Hardware",
-      "time": "11小时前",
-      "published_ts": 1797442662,
-      "heat": "11.4K",
-      "views": "13.2K",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/hygon-unveils-290-billion-transistor-ai-accelerator-claims-up-to-70-percent-of-the-performance-of-gb300-at-the-cost-of-efficiency-nvidia-retains-6-49x-performance-per-watt-lead-in-fp4-operations",
-      "tags": [],
-      "body": "<p>Hygon claims its latest DCU-4G AI accelerators achieve 60% - 70% of Nvidia GB300 performance, but at 3,000W.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ab42c96ce": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Start an AM5 rig with 32GB of DDR5 for $205 less with this premium gaming combo from Newegg",
-      "src": "Tom's Hardware",
-      "time": "11小时前",
-      "published_ts": 1797441722,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://www.tomshardware.com/pc-components/start-an-am5-rig-with-32gb-of-ddr5-for-usd205-less-with-this-premium-gaming-combo-from-newegg-3-item-combo-includes-the-venerable-9800x3d-32gb-teamgroup-ddr5-6400-ram-and-a-solid-asus-tuf-gaming-x870e-plus-wi-fi-7-motherboard-for-only-usd1-078",
-      "tags": [],
-      "body": "<p>Newegg's latest bundle deal eases the financial pain of building a PC, this 3-item combo with 9800X3D, 32GB of fast DDR5-6400 RAM, and Asus X870E motherboard for only $1078 is arguably one of the best combos available.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a387d019f": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "Generate more AI videos in Google Vids through January 31",
       "src": "Google AI Blog",
-      "time": "12小时前",
+      "time": "19小时前",
       "published_ts": 1797440400,
       "heat": "22.1K",
       "views": "26.2K",
@@ -293,7 +397,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook.",
       "src": "Google AI Blog",
-      "time": "12小时前",
+      "time": "19小时前",
       "published_ts": 1797440400,
       "heat": "17.9K",
       "views": "22.1K",
@@ -306,7 +410,7 @@
       "cat": "L5 · 生态商业",
       "title": "Providing schools and parents controls for AI products",
       "src": "Google AI Blog",
-      "time": "12小时前",
+      "time": "20小时前",
       "published_ts": 1797437760,
       "heat": "13.8K",
       "views": "17.9K",
@@ -314,25 +418,12 @@
       "tags": [],
       "body": "<p>We’ve heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "aa9eb2da4": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Two stolen trailers containing $200 million in Nvidia chips recovered in California; police say investigation is ongoing",
-      "src": "Tom's Hardware",
-      "time": "12小时前",
-      "published_ts": 1797436983,
-      "heat": "7.8K",
-      "views": "9.6K",
-      "url": "https://www.tomshardware.com/pc-components/gpus/two-stolen-trailers-containing-usd200-million-in-nvidia-chips-recovered-in-california-police-say-investigation-is-ongoing-two-arrested-after-tractor-trailer-reported-on-freeway-pulled-over",
-      "tags": [],
-      "body": "<p>Police managed to catch the first Nvidia-filled trailer after tracking its run from Ontario. The second trailer, also full of Nvidia hardware, was uncovered later. Two men have been arrested as part of this investigation, and police suggest that more arrests may come.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a6dbda9c5": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "The Solution to AI Slop Code May Be Formal Verification",
       "src": "IEEE Spectrum",
-      "time": "13小时前",
+      "time": "20小时前",
       "published_ts": 1797436802,
       "heat": "15.0K",
       "views": "15.0K",
@@ -345,7 +436,7 @@
       "cat": "L4 · 交互Agent",
       "title": "‘No One Can Hack Microfilm:’ Kodak Resurrects 500-Year Analog Archival Format Amid AI Threat",
       "src": "404 Media",
-      "time": "14小时前",
+      "time": "21小时前",
       "published_ts": 1797432302,
       "heat": "13.2K",
       "views": "15.0K",
@@ -358,10 +449,10 @@
       "cat": "L5 · 生态商业",
       "title": "Modernizing enterprise infrastructure for AI",
       "src": "MIT Tech Review",
-      "time": "15小时前",
+      "time": "23小时前",
       "published_ts": 1797427800,
-      "heat": "19.8K",
-      "views": "22.5K",
+      "heat": "17.1K",
+      "views": "19.8K",
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "tags": [],
       "body": "<p>For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -371,10 +462,10 @@
       "cat": "L1 · 算力硬件",
       "title": "Making data security an advantage in the AI era",
       "src": "MIT Tech Review",
-      "time": "16小时前",
+      "time": "23小时前",
       "published_ts": 1797426000,
-      "heat": "17.1K",
-      "views": "19.8K",
+      "heat": "14.4K",
+      "views": "17.1K",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "tags": [],
       "body": "<p>From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -384,10 +475,10 @@
       "cat": "L0 · 领袖观点",
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
       "src": "Wired",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1797418800,
-      "heat": "12.5K",
-      "views": "14.5K",
+      "heat": "8.6K",
+      "views": "10.6K",
       "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "tags": [],
       "body": "<p>The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -397,10 +488,10 @@
       "cat": "L2 · 基础模型",
       "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "src": "Latent Space",
-      "time": "23小时前",
+      "time": "1天前",
       "published_ts": 1797397837,
-      "heat": "17.2K",
-      "views": "19.5K",
+      "heat": "14.8K",
+      "views": "17.2K",
       "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
       "tags": [],
       "body": "<p>December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -412,7 +503,7 @@
       "src": "OpenAI Blog",
       "time": "1天前",
       "published_ts": 1797379200,
-      "heat": "45.0K",
+      "heat": "39.6K",
       "views": "45.0K",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "tags": [],
@@ -438,24 +529,11 @@
       "src": "Latent Space",
       "time": "1天前",
       "published_ts": 1797371463,
-      "heat": "14.8K",
-      "views": "17.2K",
+      "heat": "12.5K",
+      "views": "14.8K",
       "url": "https://latent.space/p/harbor/",
       "tags": [],
       "body": "<p>How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ae28a81bd": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Dynamic Weird Machine Programming",
-      "src": "OpenAI Blog",
-      "time": "1天前",
-      "published_ts": 1797357600,
-      "heat": "34.2K",
-      "views": "39.6K",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "tags": [],
-      "body": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "aa0460a90": {
       "layer": "l1",
@@ -469,6 +547,19 @@
       "url": "https://openai.com/index/the-judgement-bubble",
       "tags": [],
       "body": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ae28a81bd": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Dynamic Weird Machine Programming",
+      "src": "OpenAI Blog",
+      "time": "1天前",
+      "published_ts": 1797357600,
+      "heat": "23.4K",
+      "views": "28.8K",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "tags": [],
+      "body": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a4c01ec07": {
       "layer": "l4",
@@ -514,7 +605,7 @@
       "cat": "L3 · 推理工程",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "src": "Interconnects",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797336171,
       "heat": "18.0K",
       "views": "18.0K",
@@ -527,10 +618,10 @@
       "cat": "L5 · 生态商业",
       "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797328800,
-      "heat": "10.6K",
-      "views": "12.5K",
+      "heat": "6.6K",
+      "views": "8.6K",
       "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
       "tags": [],
       "body": "<p>With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -540,7 +631,7 @@
       "cat": "L1 · 算力硬件",
       "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
       "src": "IEEE Spectrum",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797325202,
       "heat": "11.4K",
       "views": "13.2K",
@@ -553,36 +644,23 @@
       "cat": "L5 · 生态商业",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "src": "MIT Tech Review",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797323063,
-      "heat": "14.4K",
-      "views": "17.1K",
+      "heat": "11.7K",
+      "views": "14.4K",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "tags": [],
       "body": "<p>Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a4d64c763": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "src": "OpenAI Blog",
-      "time": "1天前",
-      "published_ts": 1797321600,
-      "heat": "18.0K",
-      "views": "23.4K",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "tags": [],
-      "body": "<p>Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "ad3c5edc8": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
       "src": "Latent Space",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797318233,
-      "heat": "12.5K",
-      "views": "14.8K",
+      "heat": "10.1K",
+      "views": "12.5K",
       "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
       "tags": [],
       "body": "<p>December 14, 2026 — What changes when you and the model can use the same Mac at the same time?</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -592,10 +670,10 @@
       "cat": "L4 · 交互Agent",
       "title": "AI use is accelerating. So is the gap between companies.",
       "src": "OpenAI Blog",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797314400,
-      "heat": "23.4K",
-      "views": "28.8K",
+      "heat": "18.0K",
+      "views": "23.4K",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "tags": [],
       "body": "<p>Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -633,24 +711,11 @@
       "src": "MIT Tech Review",
       "time": "2天前",
       "published_ts": 1797271669,
-      "heat": "11.7K",
-      "views": "14.4K",
+      "heat": "9.0K",
+      "views": "11.7K",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "tags": [],
       "body": "<p>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "adfca5f44": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Google Takes on Meta’s Muse With Gemini Agent",
-      "src": "Wired",
-      "time": "2天前",
-      "published_ts": 1797267717,
-      "heat": "8.6K",
-      "views": "10.6K",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "tags": [],
-      "body": "<p>Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a2309be85": {
       "layer": "l1",
@@ -730,32 +795,6 @@
       "tags": [],
       "body": "<p>During last October’s earnings call for JPMorgan Chase, CEO Jamie Dimon said the company is taking measures to crack down on rogue AI agents accessing customer accounts. This kicked off a wave of statements and policy updates from other banks and financial institutions. These measures are a response to AI agents that take actions on a user’s behalf—including, in some cases, accessing their bank ac</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "aa370cd94": {
-      "layer": "l5",
-      "cat": "L5 · 生态商业",
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "src": "Wired",
-      "time": "2天前",
-      "published_ts": 1797249600,
-      "heat": "6.6K",
-      "views": "8.6K",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "tags": [],
-      "body": "<p>Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ab05bb929": {
-      "layer": "l0",
-      "cat": "L0 · 领袖观点",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "src": "MIT Tech Review",
-      "time": "2天前",
-      "published_ts": 1797242400,
-      "heat": "9.0K",
-      "views": "11.7K",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "tags": [],
-      "body": "<p>Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a96dc48ec": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
@@ -774,7 +813,7 @@
       "cat": "L3 · 推理工程",
       "title": "How US and Chinese LLMs Build on Each Other",
       "src": "Ahead of AI",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1797078088,
       "heat": "15.0K",
       "views": "15.0K",
@@ -789,24 +828,11 @@
       "src": "Latent Space",
       "time": "5天前",
       "published_ts": 1797049834,
-      "heat": "10.1K",
-      "views": "12.5K",
+      "heat": "7.8K",
+      "views": "10.1K",
       "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
       "tags": [],
       "body": "<p>December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a36a45c83": {
-      "layer": "l3",
-      "cat": "L3 · 推理工程",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "src": "Latent Space",
-      "time": "5天前",
-      "published_ts": 1797040620,
-      "heat": "7.8K",
-      "views": "10.1K",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "tags": [],
-      "body": "<p>December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "ae0e2a073": {
       "layer": "l5",
@@ -995,7 +1021,7 @@
       "cat": "L3 · 推理工程",
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "src": "Ahead of AI",
-      "time": "31天前",
+      "time": "32天前",
       "published_ts": 1794744637,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1008,7 +1034,7 @@
       "cat": "L3 · 推理工程",
       "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
       "src": "Ahead of AI",
-      "time": "53天前",
+      "time": "54天前",
       "published_ts": 1792840472,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1021,7 +1047,7 @@
       "cat": "L3 · 推理工程",
       "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
       "src": "Ahead of AI",
-      "time": "78天前",
+      "time": "79天前",
       "published_ts": 1790679025,
       "heat": "9.6K",
       "views": "11.4K",
@@ -1034,7 +1060,7 @@
       "cat": "L2 · 基础模型",
       "title": "GPT-6 Astra, Looped Transformers, and Hidden Reasoning",
       "src": "Ahead of AI",
-      "time": "98天前",
+      "time": "99天前",
       "published_ts": 1788952465,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1060,7 +1086,7 @@
       "cat": "L2 · 基础模型",
       "title": "How Claude Watermarks AI-Generated Text",
       "src": "Ahead of AI",
-      "time": "116天前",
+      "time": "117天前",
       "published_ts": 1787397099,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1164,7 +1190,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
       "src": "SemiAnalysis",
-      "time": "464天前",
+      "time": "465天前",
       "published_ts": 1757325297,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1395,82 +1421,9 @@
     }
   },
   "by_layer": {
-    "l0": [
-      "a3b9e08c4",
-      "aca97d3f8",
-      "a36b80159",
-      "aaa8a6b38",
-      "ae78e91f7",
-      "a3381c0f3",
-      "ac2dfa8cc",
-      "ab05bb929",
-      "a68040ee8",
-      "a0a86adb8",
-      "aa27891e5",
-      "a57fda39f",
-      "a040f39c9",
-      "a0ab4dd7d",
-      "a375099f0",
-      "a6a5b4a81",
-      "a253e0446",
-      "a9173515c",
-      "abcb7b0c4"
-    ],
-    "l4": [
-      "affa32efc",
-      "a153152f1",
-      "a14e1c704",
-      "aabc92c73",
-      "af94947ff",
-      "a4c06a78e",
-      "ad30e10ba",
-      "ad785fb5e",
-      "a3bb3721d",
-      "ad21259f4",
-      "a7397c4b0",
-      "a4c01ec07",
-      "ad3c5edc8",
-      "a3ddba9d3",
-      "a7b685e7f",
-      "ab956baa9",
-      "adfca5f44",
-      "a37038f75",
-      "a7c9f6ebb",
-      "a05837fc3",
-      "ad01feb8a"
-    ],
-    "l5": [
-      "a802a043c",
-      "ab8b0eda1",
-      "a4f1abd23",
-      "a06e9bcbc",
-      "a628f31de",
-      "a39da5efb",
-      "a5de6394f",
-      "af1f9a64a",
-      "aa370cd94",
-      "ae0e2a073",
-      "a7100c1d2",
-      "a06a7fd9b",
-      "a0e5d4f3d"
-    ],
-    "l3": [
-      "aadb2761f",
-      "aaa079ac0",
-      "a9e2dc479",
-      "a36a45c83",
-      "a9d50b285",
-      "ab8a34c17",
-      "af3704f49",
-      "a7d59f20b",
-      "a28f84720"
-    ],
     "l1": [
-      "a03e5bd38",
-      "a08a008b5",
-      "a6039c3be",
-      "ab42c96ce",
-      "aa9eb2da4",
+      "aa0479691",
+      "a83935682",
       "a6dbda9c5",
       "a4122a19a",
       "aa0460a90",
@@ -1490,7 +1443,27 @@
       "a5236c597",
       "a2ae2603b"
     ],
+    "l5": [
+      "a84d0e846",
+      "afcafb3ae",
+      "a7dd0269e",
+      "a802a043c",
+      "ab8b0eda1",
+      "a4f1abd23",
+      "a06e9bcbc",
+      "a628f31de",
+      "a39da5efb",
+      "a5de6394f",
+      "af1f9a64a",
+      "ae0e2a073",
+      "a7100c1d2",
+      "a06a7fd9b",
+      "a0e5d4f3d"
+    ],
     "l2": [
+      "a14e2d69e",
+      "a7213d44d",
+      "aa1ee2428",
       "a22d6396b",
       "a4e9ee1df",
       "a977db214",
@@ -1498,7 +1471,6 @@
       "ac2321907",
       "ac05b2628",
       "ae28a81bd",
-      "a4d64c763",
       "a90cb0e1d",
       "adeccb84f",
       "a79295aa2",
@@ -1513,14 +1485,70 @@
       "a0b43a2bc",
       "ab3119897",
       "af0f189d1"
+    ],
+    "l4": [
+      "a8c9452bd",
+      "ac680c142",
+      "a56c3029c",
+      "affa32efc",
+      "a6c2587d1",
+      "a153152f1",
+      "a14e1c704",
+      "aabc92c73",
+      "af94947ff",
+      "a4c06a78e",
+      "ad30e10ba",
+      "a3bb3721d",
+      "ad21259f4",
+      "a7397c4b0",
+      "a4c01ec07",
+      "ad3c5edc8",
+      "a3ddba9d3",
+      "a7b685e7f",
+      "ab956baa9",
+      "a37038f75",
+      "a7c9f6ebb",
+      "a05837fc3",
+      "ad01feb8a"
+    ],
+    "l0": [
+      "a3022e924",
+      "a3b9e08c4",
+      "aca97d3f8",
+      "a36b80159",
+      "aaa8a6b38",
+      "ae78e91f7",
+      "a3381c0f3",
+      "ac2dfa8cc",
+      "a68040ee8",
+      "a0a86adb8",
+      "aa27891e5",
+      "a57fda39f",
+      "a040f39c9",
+      "a0ab4dd7d",
+      "a375099f0",
+      "a6a5b4a81",
+      "a253e0446",
+      "a9173515c",
+      "abcb7b0c4"
+    ],
+    "l3": [
+      "aadb2761f",
+      "aaa079ac0",
+      "a9e2dc479",
+      "a9d50b285",
+      "ab8a34c17",
+      "af3704f49",
+      "a7d59f20b",
+      "a28f84720"
     ]
   },
   "top5": [
-    "a3b9e08c4",
-    "aca97d3f8",
-    "affa32efc",
-    "a802a043c",
-    "a153152f1"
+    "aa0479691",
+    "a83935682",
+    "a84d0e846",
+    "afcafb3ae",
+    "a7dd0269e"
   ],
   "layers": [
     {
@@ -1528,33 +1556,11 @@
       "num": "LAYER 4",
       "name": "交互Agent",
       "vals": [
-        26,
-        19,
-        9,
-        11,
-        24,
-        19
-      ],
-      "trend": [
-        20,
-        20,
-        20,
-        20,
-        20,
-        20,
-        20
-      ]
-    },
-    {
-      "id": "l1",
-      "num": "LAYER 1",
-      "name": "算力硬件",
-      "vals": [
-        15,
-        27,
+        22,
+        25,
         10,
-        7,
-        19,
+        17,
+        28,
         20
       ],
       "trend": [
@@ -1572,12 +1578,12 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        20,
-        10,
-        15,
-        6,
+        18,
         23,
-        20
+        14,
+        7,
+        19,
+        21
       ],
       "trend": [
         20,
@@ -1590,16 +1596,60 @@
       ]
     },
     {
+      "id": "l0",
+      "num": "LAYER 0",
+      "name": "领袖观点",
+      "vals": [
+        20,
+        16,
+        8,
+        5,
+        17,
+        18
+      ],
+      "trend": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "l1",
+      "num": "LAYER 1",
+      "name": "算力硬件",
+      "vals": [
+        16,
+        14,
+        9,
+        6,
+        20,
+        19
+      ],
+      "trend": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
       "id": "l5",
       "num": "LAYER 5",
       "name": "生态商业",
       "vals": [
-        20,
+        17,
         10,
         6,
         5,
-        25,
-        18
+        22,
+        26
       ],
       "trend": [
         20,
@@ -1616,47 +1666,85 @@
       "num": "LAYER 3",
       "name": "推理工程",
       "vals": [
-        11,
-        12,
+        10,
+        10,
         5,
-        5,
-        21,
-        14
+        9,
+        14,
+        13
       ],
       "trend": [
         20,
-        19,
         18,
-        17,
         16,
-        15,
-        14
-      ]
-    },
-    {
-      "id": "l0",
-      "num": "LAYER 0",
-      "name": "领袖观点",
-      "vals": [
+        14,
+        12,
         10,
-        10,
-        8,
-        5,
-        17,
-        18
-      ],
-      "trend": [
-        20,
-        20,
-        20,
-        20,
-        20,
-        20,
-        20
+        8
       ]
     }
   ],
   "ticker": [
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Finished 32GB DDR5 RDIMM spot prices fall roughly 38%"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "US gov’t was warned of ‘systemic, industrial-scale’ smuggling of …"
+    },
+    {
+      "tag": "WIRED",
+      "col": "var(--l5)",
+      "text": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for R…"
+    },
+    {
+      "tag": "WIRED",
+      "col": "var(--l5)",
+      "text": "These Couples Therapists Are Embracing AI to Help Resolve Relatio…"
+    },
+    {
+      "tag": "MIT TECH ",
+      "col": "var(--l5)",
+      "text": "These 10 charts show what changed in AI in 2026"
+    },
+    {
+      "tag": "LATENT SP",
+      "col": "var(--l2)",
+      "text": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l4)",
+      "text": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l0)",
+      "text": "Calibrating Agentic LLMs for Clinical Prediction"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Does Performance on Educational Tasks Depend on LLMs' Math Abilit…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l4)",
+      "text": "A Self-Improving Rubric-Generation Agent for Machine Learning Pap…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l4)",
+      "text": "AIDE: End-to-end agentic AI for inverse structural design of stre…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device…"
+    },
     {
       "tag": "TECHCRUNC",
       "col": "var(--l0)",
@@ -1666,76 +1754,16 @@
       "tag": "LATENT SP",
       "col": "var(--l0)",
       "text": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l4)",
-      "text": "Meta’s Muse can now make images and videos, so brace for holiday …"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l5)",
-      "text": "Former AI researchers allege OpenAI and Anthropic bent safety sta…"
-    },
-    {
-      "tag": "SIMON WIL",
-      "col": "var(--l4)",
-      "text": "Datasette Enrichments (Datasette Advent Day 16)"
-    },
-    {
-      "tag": "SIMON WIL",
-      "col": "var(--l4)",
-      "text": "datasette-enrichments 0.7a0"
-    },
-    {
-      "tag": "SIMON WIL",
-      "col": "var(--l3)",
-      "text": "xkcd 3338: Internet Friends"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l4)",
-      "text": "State AGs say they don’t need new laws to rein in frontier AI"
-    },
-    {
-      "tag": "WIRED",
-      "col": "var(--l4)",
-      "text": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l0)",
-      "text": "The unfolding Jensen Huang scandal: a timeline"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Intel's upcoming Nova Lake Core Ultra 7 4850K beats last-gen flag…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l0)",
-      "text": "Apple Vision Pro availability has reportedly dried up at most of …"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "Alexa is coming to the Amazon Photos app"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Toronto passes 1-year ban on AI data centers following concerns a…"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "votes": "267",
-      "comments": "105",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "votes": "214",
+      "comments": "96",
       "time": "近期"
     },
     {
@@ -1743,8 +1771,8 @@
       "badge": "pb-hn",
       "title": "Show HN: I'm 80 and built a wisdom playground with AI",
       "url": "https://wisdomtable.ai/",
-      "votes": "198",
-      "comments": "45",
+      "votes": "345",
+      "comments": "89",
       "time": "近期"
     },
     {
@@ -1752,8 +1780,17 @@
       "badge": "pb-hn",
       "title": "AI undermines decades of research on effective problem solving",
       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "votes": "425",
-      "comments": "192",
+      "votes": "533",
+      "comments": "221",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "votes": "328",
+      "comments": "121",
       "time": "近期"
     },
     {
@@ -1761,8 +1798,8 @@
       "badge": "pb-hn",
       "title": "Opensky – Open-source alternative to OpenAI Skydive",
       "url": "https://github.com/saadkamal/opensky",
-      "votes": "468",
-      "comments": "121",
+      "votes": "537",
+      "comments": "142",
       "time": "近期"
     },
     {
@@ -1770,17 +1807,8 @@
       "badge": "pb-hn",
       "title": "Allstate has been attacked almost continuously by AI tools",
       "url": "https://www.allstate.com/serviceupdate",
-      "votes": "460",
-      "comments": "348",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "votes": "143",
-      "comments": "101",
+      "votes": "511",
+      "comments": "383",
       "time": "近期"
     }
   ]
