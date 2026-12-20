@@ -1,26 +1,117 @@
 {
-  "updated_at": "2026-12-20T11:46:56.222123+00:00",
+  "updated_at": "2026-12-20T16:59:21.986322+00:00",
   "article_count": 99,
   "articles": {
-    "aef3e8193": {
+    "af2903ad7": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
-      "title": "42% of tested websites with 'reject all' cookies option still loaded tracking services anyway",
+      "title": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
       "src": "Tom's Hardware",
-      "time": "46分钟前",
-      "published_ts": 1797764400,
+      "time": "27分钟前",
+      "published_ts": 1797784305,
       "heat": "15.0K",
       "views": "15.0K",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks",
+      "url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
       "tags": [],
-      "body": "<p>OpenDingo said that only 5,383 websites out of the 40,2156 it has tested confirmed and followed visitors' requests to not be tracked.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+      "body": "<p>Tokyo-based firms Ubitus, Visual Technology, and NHP Solution were added to the export control list, making it difficult, if not impossible, for them to purchase the most powerful Nvidia chips.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a61954fb8": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
+      "src": "Tom's Hardware",
+      "time": "34分钟前",
+      "published_ts": 1797783900,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+      "tags": [],
+      "body": "<p>Taiwanese power supply specialist FSP has released a new range of EnerXCube PC PSUs designed to keep your desktop running after a power outage or blackout using a built-in LiFePO4 battery backup.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a170c21e2": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Get 70% off Meshy 7.5 — create detailed 3D game models that go easy on your GPU",
+      "src": "Tom's Hardware",
+      "time": "44分钟前",
+      "published_ts": 1797783300,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
+      "tags": [],
+      "body": "<p>Try Meshy 7.5, Meshy's newest AI 3D model generator, for 70% off. New customers pay only $6 for the first month with an exclusive Tom's Hardware code.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "acdc125d0": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "src": "TechCrunch AI",
+      "time": "49分钟前",
+      "published_ts": 1797783000,
+      "heat": "27.0K",
+      "views": "27.0K",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "tags": [],
+      "body": "<p>Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a4b4036f7": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+      "src": "Tom's Hardware",
+      "time": "54分钟前",
+      "published_ts": 1797782700,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
+      "tags": [],
+      "body": "<p>The Ukrainians successfully recaptured over 300 square miles of territory with the help of these units.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "af93730bc": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey, but reasonable for its class",
+      "src": "Tom's Hardware",
+      "time": "59分钟前",
+      "published_ts": 1797782400,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://www.tomshardware.com/pc-components/power-supplies/be-quiet-dark-power-pro-14-io-1600w-power-supply-review",
+      "tags": [],
+      "body": "<p>be quiet!'s flagship returns with a CWT-built Titanium platform, an 800W fanless window, and IO Center software that moves fan and rail control into Windows.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "aa6c42012": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "EFF blocks Google Search AI overviews with an open-source, human-made browser extension",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1797781500,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/eff-blocks-google-search-ai-overviews-with-an-open-source-human-made-browser-extension-just-the-links-runs-in-all-major-browsers-and-doesnt-ruin-the-search-results",
+      "tags": [],
+      "body": "<p>Available today for all major browsers, Just the Links scrubs AI overviews from Google Search and Bing without breaking useful quality-of-life features or impacting the quality of search results. EFF hopes that its browser extension will encourage Google to extend its native opt-out option to all users — the opt-out option, developed as part of an FTC settlement, can only be accessed by schools.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a45ed00d9": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "src": "The Verge",
+      "time": "5小时前",
+      "published_ts": 1797767955,
+      "heat": "18.2K",
+      "views": "21.1K",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "tags": [],
+      "body": "<p>OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a69103979": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
       "src": "Wired",
-      "time": "1小时前",
+      "time": "6小时前",
       "published_ts": 1797762600,
       "heat": "16.5K",
       "views": "16.5K",
@@ -33,7 +124,7 @@
       "cat": "L2 · 基础模型",
       "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
       "src": "Simon Willison",
-      "time": "11小时前",
+      "time": "17小时前",
       "published_ts": 1797724561,
       "heat": "15.0K",
       "views": "15.0K",
@@ -46,7 +137,7 @@
       "cat": "L3 · 推理工程",
       "title": "Quoting Maciej Cegłowski",
       "src": "Simon Willison",
-      "time": "13小时前",
+      "time": "19小时前",
       "published_ts": 1797717204,
       "heat": "13.2K",
       "views": "15.0K",
@@ -59,9 +150,9 @@
       "cat": "L4 · 交互Agent",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "src": "TechCrunch AI",
-      "time": "15小时前",
+      "time": "20小时前",
       "published_ts": 1797713008,
-      "heat": "27.0K",
+      "heat": "23.8K",
       "views": "27.0K",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "tags": [],
@@ -72,62 +163,23 @@
       "cat": "L4 · 交互Agent",
       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "src": "TechCrunch AI",
-      "time": "15小时前",
+      "time": "20小时前",
       "published_ts": 1797710757,
-      "heat": "23.8K",
-      "views": "27.0K",
+      "heat": "20.5K",
+      "views": "23.8K",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
       "tags": [],
       "body": "<p>Anthropic said, \"We expect this approach to be unpopular.\"</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ad1167304": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Memory shortage pushes brand-new gaming PCs to ship with used RAM",
-      "src": "Tom's Hardware",
-      "time": "19小时前",
-      "published_ts": 1797697200,
-      "heat": "11.4K",
-      "views": "13.2K",
-      "url": "https://www.tomshardware.com/pc-components/ram/memory-shortage-pushes-brand-new-gaming-pcs-to-ship-with-used-ram-unitcom-pairs-a-single-refurbished-16gb-ddr4-stick-with-ryzen-chip-starting-at-usd1-112",
-      "tags": [],
-      "body": "<p>Unitcom introduced the Memory Re line of gaming PCs, which paired an AMD Ryzen 7 5700X CPU with a single refurbished 16GB DDR4-3200 memory module.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a0c806e3c": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs",
-      "src": "Tom's Hardware",
-      "time": "19小时前",
-      "published_ts": 1797695400,
-      "heat": "7.8K",
-      "views": "9.6K",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
-      "tags": [],
-      "body": "<p>Nvidia passes responsibility for unauthorized access to its hardware to cloud service providers.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a3f5e4987": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in under eight months",
-      "src": "Tom's Hardware",
-      "time": "20小时前",
-      "published_ts": 1797693600,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/teslas-r-and-d-terafab-chip-fab-cost-jumps-167-percent-to-usd8-billion-in-under-eight-months-massive-2-million-square-foot-fab-is-larger-than-americas-largest-chip-research-complex",
-      "tags": [],
-      "body": "<p>Tesla's semiconductor R&amp;D facility will be larger than the Albany NanoTech R&amp;D complex and is set to cost $8 billion, according to a report.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a263563d6": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "The year AI got better, and the backlash got worse",
       "src": "The Verge",
-      "time": "20小时前",
+      "time": "1天前",
       "published_ts": 1797692400,
-      "heat": "18.2K",
-      "views": "21.1K",
+      "heat": "9.6K",
+      "views": "12.5K",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
       "tags": [],
       "body": "<p>Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -137,7 +189,7 @@
       "cat": "L3 · 推理工程",
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "src": "Interconnects",
-      "time": "21小时前",
+      "time": "1天前",
       "published_ts": 1797690283,
       "heat": "18.0K",
       "views": "18.0K",
@@ -150,7 +202,7 @@
       "cat": "L1 · 算力硬件",
       "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
       "src": "IEEE Spectrum",
-      "time": "21小时前",
+      "time": "1天前",
       "published_ts": 1797688801,
       "heat": "15.0K",
       "views": "15.0K",
@@ -158,51 +210,12 @@
       "tags": [],
       "body": "<p>Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a32398f63": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Of course AI can’t make GTA VI",
-      "src": "The Verge",
-      "time": "21小时前",
-      "published_ts": 1797688800,
-      "heat": "15.4K",
-      "views": "18.2K",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "tags": [],
-      "body": "<p>The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a790b0360": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "src": "The Verge",
-      "time": "21小时前",
-      "published_ts": 1797688800,
-      "heat": "12.5K",
-      "views": "15.4K",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "tags": [],
-      "body": "<p>A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ad800ccc3": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Our favorite Installer things of 2026",
-      "src": "The Verge",
-      "time": "22小时前",
-      "published_ts": 1797685200,
-      "heat": "9.6K",
-      "views": "12.5K",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "tags": [],
-      "body": "<p>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a54e74f7d": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "src": "Ahead of AI",
-      "time": "22小时前",
+      "time": "1天前",
       "published_ts": 1797684690,
       "heat": "15.0K",
       "views": "15.0K",
@@ -215,7 +228,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
       "src": "404 Media",
-      "time": "23小时前",
+      "time": "1天前",
       "published_ts": 1797681600,
       "heat": "15.0K",
       "views": "15.0K",
@@ -256,8 +269,8 @@
       "src": "TechCrunch AI",
       "time": "1天前",
       "published_ts": 1797637407,
-      "heat": "20.5K",
-      "views": "23.8K",
+      "heat": "17.3K",
+      "views": "20.5K",
       "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
       "tags": [],
       "body": "<p>Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -269,8 +282,8 @@
       "src": "TechCrunch AI",
       "time": "1天前",
       "published_ts": 1797632384,
-      "heat": "17.3K",
-      "views": "20.5K",
+      "heat": "14.0K",
+      "views": "17.3K",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "tags": [],
       "body": "<p>The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -282,8 +295,8 @@
       "src": "TechCrunch AI",
       "time": "1天前",
       "published_ts": 1797626906,
-      "heat": "14.0K",
-      "views": "17.3K",
+      "heat": "10.8K",
+      "views": "14.0K",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "tags": [],
       "body": "<p>Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -319,7 +332,7 @@
       "cat": "L2 · 基础模型",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "src": "Google AI Blog",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797609600,
       "heat": "34.5K",
       "views": "34.5K",
@@ -332,7 +345,7 @@
       "cat": "L2 · 基础模型",
       "title": "Introducing Gemini Helium",
       "src": "Google AI Blog",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797609600,
       "heat": "30.4K",
       "views": "34.5K",
@@ -340,25 +353,12 @@
       "tags": [],
       "body": "<p>a hero image that reads Gemini Helium</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a8bc04c01": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "src": "TechCrunch AI",
-      "time": "1天前",
-      "published_ts": 1797609600,
-      "heat": "10.8K",
-      "views": "14.0K",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "tags": [],
-      "body": "<p>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "aef44c2ef": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797609600,
       "heat": "10.6K",
       "views": "12.5K",
@@ -371,7 +371,7 @@
       "cat": "L5 · 生态商业",
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797595200,
       "heat": "8.6K",
       "views": "10.6K",
@@ -527,7 +527,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Top 5 AI Software Development Trends of 2026",
       "src": "Latent Space",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797519600,
       "heat": "10.1K",
       "views": "12.5K",
@@ -540,7 +540,7 @@
       "cat": "L4 · 交互Agent",
       "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
       "src": "Latent Space",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797516472,
       "heat": "7.8K",
       "views": "10.1K",
@@ -553,7 +553,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Could Hardwired Hardware Pause Frontier AI Development?",
       "src": "IEEE Spectrum",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797516001,
       "heat": "13.2K",
       "views": "15.0K",
@@ -579,7 +579,7 @@
       "cat": "L1 · 算力硬件",
       "title": "The Solution to AI Slop Code May Be Formal Verification",
       "src": "IEEE Spectrum",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1797436802,
       "heat": "11.4K",
       "views": "13.2K",
@@ -592,7 +592,7 @@
       "cat": "L5 · 生态商业",
       "title": "Modernizing enterprise infrastructure for AI",
       "src": "MIT Tech Review",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1797427800,
       "heat": "17.1K",
       "views": "19.8K",
@@ -605,7 +605,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Making data security an advantage in the AI era",
       "src": "MIT Tech Review",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1797426000,
       "heat": "14.4K",
       "views": "17.1K",
@@ -618,7 +618,7 @@
       "cat": "L5 · 生态商业",
       "title": "Computers and feet",
       "src": "Ben's Bites",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1797344383,
       "heat": "16.5K",
       "views": "16.5K",
@@ -631,7 +631,7 @@
       "cat": "L5 · 生态商业",
       "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
       "src": "IEEE Spectrum",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1797339601,
       "heat": "9.6K",
       "views": "11.4K",
@@ -644,7 +644,7 @@
       "cat": "L3 · 推理工程",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "src": "Interconnects",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1797336171,
       "heat": "15.8K",
       "views": "18.0K",
@@ -722,7 +722,7 @@
       "cat": "L4 · 交互Agent",
       "title": "AI Agents Guide Robot to Paint With More Dynamic Brushstrokes",
       "src": "IEEE Spectrum",
-      "time": "5天前",
+      "time": "6天前",
       "published_ts": 1797262201,
       "heat": "6.0K",
       "views": "7.8K",
@@ -735,7 +735,7 @@
       "cat": "L2 · 基础模型",
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "src": "Interconnects",
-      "time": "5天前",
+      "time": "6天前",
       "published_ts": 1797255963,
       "heat": "13.7K",
       "views": "15.8K",
@@ -748,7 +748,7 @@
       "cat": "L3 · 推理工程",
       "title": "How US and Chinese LLMs Build on Each Other",
       "src": "Ahead of AI",
-      "time": "7天前",
+      "time": "8天前",
       "published_ts": 1797078088,
       "heat": "13.2K",
       "views": "15.0K",
@@ -761,7 +761,7 @@
       "cat": "L5 · 生态商业",
       "title": "AI debates debunked",
       "src": "Ben's Bites",
-      "time": "8天前",
+      "time": "9天前",
       "published_ts": 1796997743,
       "heat": "14.5K",
       "views": "16.5K",
@@ -800,7 +800,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
       "src": "NVIDIA Blog",
-      "time": "11天前",
+      "time": "12天前",
       "published_ts": 1796746323,
       "heat": "28.5K",
       "views": "33.0K",
@@ -865,7 +865,7 @@
       "cat": "L5 · 生态商业",
       "title": "How do you know what to ask AI",
       "src": "Ben's Bites",
-      "time": "18天前",
+      "time": "19天前",
       "published_ts": 1796133830,
       "heat": "10.6K",
       "views": "12.5K",
@@ -891,7 +891,7 @@
       "cat": "L5 · 生态商业",
       "title": "My wife thinks AI is a person",
       "src": "Ben's Bites",
-      "time": "30天前",
+      "time": "31天前",
       "published_ts": 1795097301,
       "heat": "6.6K",
       "views": "8.6K",
@@ -904,7 +904,7 @@
       "cat": "L3 · 推理工程",
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "src": "Ahead of AI",
-      "time": "34天前",
+      "time": "35天前",
       "published_ts": 1794744637,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1021,7 +1021,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Auto-grading decade-old Hacker News discussions with hindsight",
       "src": "Andrej Karpathy",
-      "time": "374天前",
+      "time": "375天前",
       "published_ts": 1765378800,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1112,7 +1112,7 @@
       "cat": "L0 · 领袖观点",
       "title": "AGI Is Not Multimodal",
       "src": "The Gradient",
-      "time": "563天前",
+      "time": "564天前",
       "published_ts": 1749045629,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1177,7 +1177,7 @@
       "cat": "L2 · 基础模型",
       "title": "Shape, Symmetries, and Structure: The Changing Role of Mathematics in Machine Learning Research",
       "src": "The Gradient",
-      "time": "763天前",
+      "time": "764天前",
       "published_ts": 1731775575,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1292,12 +1292,13 @@
   },
   "by_layer": {
     "l1": [
-      "aef3e8193",
-      "ad1167304",
-      "a0c806e3c",
-      "a3f5e4987",
+      "af2903ad7",
+      "a61954fb8",
+      "a170c21e2",
+      "a4b4036f7",
+      "af93730bc",
+      "aa6c42012",
       "a8b6cc048",
-      "a790b0360",
       "aef44c2ef",
       "a74458204",
       "acad7f3a6",
@@ -1318,18 +1319,17 @@
       "a2ae2603b"
     ],
     "l4": [
+      "acdc125d0",
+      "a45ed00d9",
       "a69103979",
       "a943c9d26",
       "aeb1e0ba9",
       "a263563d6",
-      "a32398f63",
-      "ad800ccc3",
       "afb3090aa",
       "a9b63bca9",
       "a7b0e8b17",
       "acd226d5e",
       "a61a1cc10",
-      "a8bc04c01",
       "a0f2ad0f4",
       "a5b8c2789",
       "aa376579f",
@@ -1404,11 +1404,11 @@
     ]
   },
   "top5": [
-    "aef3e8193",
-    "a69103979",
-    "ac5530fe0",
-    "a298f35dc",
-    "a943c9d26"
+    "af2903ad7",
+    "a61954fb8",
+    "a170c21e2",
+    "acdc125d0",
+    "a4b4036f7"
   ],
   "layers": [
     {
@@ -1416,11 +1416,11 @@
       "num": "LAYER 1",
       "name": "算力硬件",
       "vals": [
-        24,
-        13,
+        25,
+        36,
         12,
         8,
-        34,
+        28,
         22
       ],
       "trend": [
@@ -1438,12 +1438,12 @@
       "num": "LAYER 4",
       "name": "交互Agent",
       "vals": [
-        30,
-        12,
-        11,
-        7,
-        18,
-        21
+        15,
+        27,
+        10,
+        26,
+        34,
+        20
       ],
       "trend": [
         20,
@@ -1456,16 +1456,38 @@
       ]
     },
     {
+      "id": "l2",
+      "num": "LAYER 2",
+      "name": "基础模型",
+      "vals": [
+        17,
+        14,
+        24,
+        6,
+        27,
+        19
+      ],
+      "trend": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
       "id": "l5",
       "num": "LAYER 5",
       "name": "生态商业",
       "vals": [
-        18,
-        12,
+        20,
+        10,
         6,
         5,
-        22,
-        26
+        24,
+        19
       ],
       "trend": [
         20,
@@ -1483,10 +1505,10 @@
       "name": "领袖观点",
       "vals": [
         12,
-        19,
+        22,
         6,
         5,
-        15,
+        16,
         16
       ],
       "trend": [
@@ -1500,37 +1522,15 @@
       ]
     },
     {
-      "id": "l2",
-      "num": "LAYER 2",
-      "name": "基础模型",
-      "vals": [
-        17,
-        10,
-        5,
-        6,
-        18,
-        19
-      ],
-      "trend": [
-        20,
-        20,
-        20,
-        20,
-        20,
-        20,
-        20
-      ]
-    },
-    {
       "id": "l3",
       "num": "LAYER 3",
       "name": "推理工程",
       "vals": [
-        13,
+        10,
         10,
         5,
-        5,
-        12,
+        18,
+        10,
         14
       ],
       "trend": [
@@ -1548,7 +1548,42 @@
     {
       "tag": "TOM'S HAR",
       "col": "var(--l1)",
-      "text": "42% of tested websites with 'reject all' cookies option still loa…"
+      "text": "US blacklists three Nvidia-backed Japanese AI firms for chip smug…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "New PC power supplies include a built-in battery to keep your PC …"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Get 70% off Meshy 7.5 — create detailed 3D game models that go ea…"
+    },
+    {
+      "tag": "TECHCRUNC",
+      "col": "var(--l4)",
+      "text": "a16z’s Martin Casado has been so successful in AI, he’s building …"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Ukraine airdrops explosive ground robots from aerial drones to bl…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "be quiet! Dark Power Pro 14 IO 1600W power supply review: Pricey,…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "EFF blocks Google Search AI overviews with an open-source, human-…"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l4)",
+      "text": "OpenAI claims to have solved another prestigious Millennium Prize…"
     },
     {
       "tag": "WIRED",
@@ -1576,81 +1611,19 @@
       "text": "Is Anthropic restricting AI research for safety — or to ‘kneecap’…"
     },
     {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Memory shortage pushes brand-new gaming PCs to ship with used RAM"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Nvidia’s new rules force AI clouds to track who really rents thei…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Tesla’s R&D Terafab chip fab cost jumps 167% to $8 billion in und…"
-    },
-    {
       "tag": "THE VERGE",
       "col": "var(--l4)",
       "text": "The year AI got better, and the backlash got worse"
-    },
-    {
-      "tag": "INTERCONN",
-      "col": "var(--l3)",
-      "text": "Anthropic’s guardrails against open science will rapidly increase…"
-    },
-    {
-      "tag": "IEEE SPEC",
-      "col": "var(--l1)",
-      "text": "California Compels Big Tech to Label Media to Reveal Deepfakes"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "Of course AI can’t make GTA VI"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l1)",
-      "text": "It sure looks like LG tried to cheat on TV benchmarks earlier thi…"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "url": "https://news.ycombinator.com/item?id=50929628",
-      "votes": "85",
-      "comments": "4",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "votes": "444",
-      "comments": "203",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "votes": "810",
-      "comments": "371",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "votes": "298",
-      "comments": "104",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "votes": "918",
+      "comments": "393",
       "time": "近期"
     },
     {
@@ -1658,17 +1631,44 @@
       "badge": "pb-hn",
       "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
       "url": "https://mightycamera.com/pro",
-      "votes": "10",
-      "comments": "3",
+      "votes": "126",
+      "comments": "34",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "votes": "104",
-      "comments": "31",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "votes": "14",
+      "comments": "1",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "votes": "127",
+      "comments": "15",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "votes": "344",
+      "comments": "112",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "votes": "47",
+      "comments": "15",
       "time": "近期"
     }
   ]
