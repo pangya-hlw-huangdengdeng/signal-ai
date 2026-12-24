@@ -1,13 +1,195 @@
 {
-  "updated_at": "2026-12-24T05:21:32.818321+00:00",
-  "article_count": 100,
+  "updated_at": "2026-12-24T13:28:20.739949+00:00",
+  "article_count": 103,
   "articles": {
+    "a6b4bf334": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calculator — chats at 1 token per second and has no manners, 155K-parameter model refuses to do math",
+      "src": "Tom's Hardware",
+      "time": "8分钟前",
+      "published_ts": 1798118400,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/software/programming/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator-chats-at-1-token-per-second-and-has-no-manners-155k-parameter-model-refuses-to-do-math",
+      "tags": [],
+      "body": "<p>A developer trained a 155,472-parameter \"tsundere\" chatbot from scratch in native 4-bit and ported it to a Casio fx-9750GIII graphing calculator, where it spits out rude and condescending responses at roughly one token per second.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a08f0b887": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "src": "The Verge",
+      "time": "20分钟前",
+      "published_ts": 1798117683,
+      "heat": "24.0K",
+      "views": "24.0K",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "tags": [],
+      "body": "<p>An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "abeaa37c7": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
+      "src": "Tom's Hardware",
+      "time": "28分钟前",
+      "published_ts": 1798117200,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
+      "tags": [],
+      "body": "<p>Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "afd17a79f": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "src": "The Verge",
+      "time": "53分钟前",
+      "published_ts": 1798115695,
+      "heat": "18.2K",
+      "views": "21.1K",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "tags": [],
+      "body": "<p>A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a9ad5c1e7": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub",
+      "src": "Tom's Hardware",
+      "time": "58分钟前",
+      "published_ts": 1798115400,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "tags": [],
+      "body": "<p>Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "accbce999": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1798113600,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+      "tags": [],
+      "body": "<p>Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage transmission line to power it.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ae1c68238": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "The night sky is not your server farm",
+      "src": "The Verge",
+      "time": "1小时前",
+      "published_ts": 1798113600,
+      "heat": "15.4K",
+      "views": "18.2K",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "tags": [],
+      "body": "<p>Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a81b516f0": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "src": "The Verge",
+      "time": "2小时前",
+      "published_ts": 1798111623,
+      "heat": "12.5K",
+      "views": "15.4K",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "tags": [],
+      "body": "<p>The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a552baca8": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
+      "src": "Tom's Hardware",
+      "time": "2小时前",
+      "published_ts": 1798110000,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "tags": [],
+      "body": "<p>A new smuggling method has emerged, with Nvidia servers making their way to China.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a8f5b3ffb": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "src": "Wired",
+      "time": "2小时前",
+      "published_ts": 1798110000,
+      "heat": "16.5K",
+      "views": "16.5K",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "tags": [],
+      "body": "<p>A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "aefd52ec1": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "src": "Wired",
+      "time": "2小时前",
+      "published_ts": 1798110000,
+      "heat": "14.5K",
+      "views": "16.5K",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "tags": [],
+      "body": "<p>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "abb53585c": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "src": "The Verge",
+      "time": "2小时前",
+      "published_ts": 1798109437,
+      "heat": "9.6K",
+      "views": "12.5K",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "tags": [],
+      "body": "<p>OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "abf690634": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "AI is giving people an extreme case of future shock",
+      "src": "MIT Tech Review",
+      "time": "3小时前",
+      "published_ts": 1798106400,
+      "heat": "22.5K",
+      "views": "22.5K",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "tags": [],
+      "body": "<p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a250c07cd": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "src": "Latent Space",
+      "time": "5小时前",
+      "published_ts": 1798099745,
+      "heat": "19.5K",
+      "views": "19.5K",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "tags": [],
+      "body": "<p>December 23, 2026 — How three labs supervise the agents helping build their next models.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "ac2242e82": {
       "layer": "l0",
       "cat": "L0 · 领袖观点",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "src": "TechCrunch AI",
-      "time": "7小时前",
+      "time": "15小时前",
       "published_ts": 1798064378,
       "heat": "27.0K",
       "views": "27.0K",
@@ -15,51 +197,12 @@
       "tags": [],
       "body": "<p>\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a0031e945": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "src": "The Verge",
-      "time": "7小时前",
-      "published_ts": 1798062044,
-      "heat": "24.0K",
-      "views": "24.0K",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "tags": [],
-      "body": "<p>Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a3665c6da": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
-      "src": "Tom's Hardware",
-      "time": "7小时前",
-      "published_ts": 1798061817,
-      "heat": "15.0K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/peripherals/gaming-mice/keychrons-g6-he-ultralight-wireless-gaming-mouse-is-now-available-for-pre-order-just-49-grams-with-8k-polling-and-40k-dpi",
-      "tags": [],
-      "body": "<p>Place your pre-order for Keychron's latest gaming mouse. The G6 HE Ultralight mixes hall-effect switches with a 49-gram mouse.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a69977e0c": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "src": "The Verge",
-      "time": "8小时前",
-      "published_ts": 1798060162,
-      "heat": "21.1K",
-      "views": "24.0K",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "tags": [],
-      "body": "<p>A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a600b48e7": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "src": "TechCrunch AI",
-      "time": "10小时前",
+      "time": "18小时前",
       "published_ts": 1798051870,
       "heat": "23.8K",
       "views": "27.0K",
@@ -67,25 +210,12 @@
       "tags": [],
       "body": "<p>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a6c1ec1c1": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "src": "The Verge",
-      "time": "10小时前",
-      "published_ts": 1798051655,
-      "heat": "18.2K",
-      "views": "21.1K",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "tags": [],
-      "body": "<p>Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a48f909ea": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "src": "TechCrunch AI",
-      "time": "11小时前",
+      "time": "19小时前",
       "published_ts": 1798049530,
       "heat": "20.5K",
       "views": "23.8K",
@@ -93,28 +223,15 @@
       "tags": [],
       "body": "<p>Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a42d7e0e1": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
-      "src": "Tom's Hardware",
-      "time": "12小时前",
-      "published_ts": 1798045200,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-      "tags": [],
-      "body": "<p>A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a1e97ca8c": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "src": "MIT Tech Review",
-      "time": "12小时前",
+      "time": "20小时前",
       "published_ts": 1798045200,
-      "heat": "19.8K",
-      "views": "22.5K",
+      "heat": "17.1K",
+      "views": "19.8K",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "tags": [],
       "body": "<p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -124,7 +241,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "src": "TechCrunch AI",
-      "time": "12小时前",
+      "time": "20小时前",
       "published_ts": 1798044209,
       "heat": "17.3K",
       "views": "20.5K",
@@ -132,53 +249,14 @@
       "tags": [],
       "body": "<p>AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "afbd15b42": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
-      "src": "Tom's Hardware",
-      "time": "12小时前",
-      "published_ts": 1798044000,
-      "heat": "7.8K",
-      "views": "9.6K",
-      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-      "tags": [],
-      "body": "<p>An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a480c8a10": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
-      "src": "Tom's Hardware",
-      "time": "13小时前",
-      "published_ts": 1798042800,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
-      "tags": [],
-      "body": "<p>Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a02cc0d07": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "src": "The Verge",
-      "time": "13小时前",
-      "published_ts": 1798042041,
-      "heat": "12.5K",
-      "views": "15.4K",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "tags": [],
-      "body": "<p>Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "acf57262d": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
       "src": "Latent Space",
-      "time": "14小时前",
+      "time": "22小时前",
       "published_ts": 1798038000,
-      "heat": "19.5K",
+      "heat": "17.2K",
       "views": "19.5K",
       "url": "https://latent.space/p/openai-agentic-modes/",
       "tags": [],
@@ -189,7 +267,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
       "src": "IEEE Spectrum",
-      "time": "17小时前",
+      "time": "1天前",
       "published_ts": 1798028265,
       "heat": "15.0K",
       "views": "15.0K",
@@ -202,10 +280,10 @@
       "cat": "L1 · 算力硬件",
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "src": "Wired",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1798021800,
-      "heat": "16.5K",
-      "views": "16.5K",
+      "heat": "12.5K",
+      "views": "14.5K",
       "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
       "tags": [],
       "body": "<p>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -215,7 +293,7 @@
       "cat": "L2 · 基础模型",
       "title": "Quoting Boris Cherny",
       "src": "Simon Willison",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1798021787,
       "heat": "13.2K",
       "views": "15.0K",
@@ -228,10 +306,10 @@
       "cat": "L0 · 领袖观点",
       "title": "[AINews] The $100M market for your company's data",
       "src": "Latent Space",
-      "time": "21小时前",
+      "time": "1天前",
       "published_ts": 1798011851,
-      "heat": "17.2K",
-      "views": "19.5K",
+      "heat": "14.8K",
+      "views": "17.2K",
       "url": "https://latent.space/p/ainews-openhands-micro1/",
       "tags": [],
       "body": "<p>December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -360,8 +438,8 @@
       "src": "Wired",
       "time": "1天前",
       "published_ts": 1797962443,
-      "heat": "12.5K",
-      "views": "14.5K",
+      "heat": "8.6K",
+      "views": "10.6K",
       "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "tags": [],
       "body": "<p>Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -436,7 +514,7 @@
       "cat": "L2 · 基础模型",
       "title": "An update on OpenAI’s approach to safety cases",
       "src": "OpenAI Blog",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797940800,
       "heat": "28.8K",
       "views": "34.2K",
@@ -449,10 +527,10 @@
       "cat": "L5 · 生态商业",
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797937200,
-      "heat": "10.6K",
-      "views": "12.5K",
+      "heat": "6.6K",
+      "views": "8.6K",
       "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
       "tags": [],
       "body": "<p>Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -462,10 +540,10 @@
       "cat": "L5 · 生态商业",
       "title": "AI in science: 5 existential questions, answered",
       "src": "MIT Tech Review",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797933600,
-      "heat": "17.1K",
-      "views": "19.8K",
+      "heat": "14.4K",
+      "views": "17.1K",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "tags": [],
       "body": "<p>The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -477,8 +555,8 @@
       "src": "Latent Space",
       "time": "2天前",
       "published_ts": 1797909501,
-      "heat": "14.8K",
-      "views": "17.2K",
+      "heat": "12.5K",
+      "views": "14.8K",
       "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
       "tags": [],
       "body": "<p>December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -522,19 +600,6 @@
       "tags": [],
       "body": "<p>Hi, I&#8217;m Sebastian Raschka.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "ae484f836": {
-      "layer": "l0",
-      "cat": "L0 · 领袖观点",
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "src": "Wired",
-      "time": "2天前",
-      "published_ts": 1797889958,
-      "heat": "8.6K",
-      "views": "10.6K",
-      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "tags": [],
-      "body": "<p>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a8ca522b5": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
@@ -542,8 +607,8 @@
       "src": "Latent Space",
       "time": "2天前",
       "published_ts": 1797883135,
-      "heat": "12.5K",
-      "views": "14.8K",
+      "heat": "10.1K",
+      "views": "12.5K",
       "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
       "tags": [],
       "body": "<p>How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -555,8 +620,8 @@
       "src": "MIT Tech Review",
       "time": "2天前",
       "published_ts": 1797881201,
-      "heat": "14.4K",
-      "views": "17.1K",
+      "heat": "11.7K",
+      "views": "14.4K",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "tags": [],
       "body": "<p>This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -594,8 +659,8 @@
       "src": "Latent Space",
       "time": "2天前",
       "published_ts": 1797868800,
-      "heat": "10.1K",
-      "views": "12.5K",
+      "heat": "7.8K",
+      "views": "10.1K",
       "url": "https://latent.space/p/yc-ai/",
       "tags": [],
       "body": "<p>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -612,19 +677,6 @@
       "url": "https://openai.com/index/voyager",
       "tags": [],
       "body": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "accb39312": {
-      "layer": "l0",
-      "cat": "L0 · 领袖观点",
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "src": "Wired",
-      "time": "2天前",
-      "published_ts": 1797854400,
-      "heat": "6.6K",
-      "views": "8.6K",
-      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "tags": [],
-      "body": "<p>From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a6898f0aa": {
       "layer": "l3",
@@ -657,26 +709,13 @@
       "cat": "L4 · 交互Agent",
       "title": "Dog and Human Behavior Come From the Same Genes, Scientists Discover",
       "src": "404 Media",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1797681600,
       "heat": "6.0K",
       "views": "7.8K",
       "url": "https://www.404media.co/dog-and-human-behavior-come-from-the-same-genes-scientists-discover/",
       "tags": [],
       "body": "<p>Scientists observed the behavior of more than 1,000 retrievers, and then sequenced their genomes. The results reveal correlations between genes governing human and dog personality traits.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a16df9b73": {
-      "layer": "l0",
-      "cat": "L0 · 领袖观点",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "src": "Latent Space",
-      "time": "4天前",
-      "published_ts": 1797661053,
-      "heat": "7.8K",
-      "views": "10.1K",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "tags": [],
-      "body": "<p>December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "acad7f3a6": {
       "layer": "l1",
@@ -709,10 +748,10 @@
       "cat": "L5 · 生态商业",
       "title": "These 10 charts show what changed in AI in 2026",
       "src": "MIT Tech Review",
-      "time": "6天前",
+      "time": "7天前",
       "published_ts": 1797500409,
-      "heat": "11.7K",
-      "views": "14.4K",
+      "heat": "9.0K",
+      "views": "11.7K",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "tags": [],
       "body": "<p>It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -748,7 +787,7 @@
       "cat": "L3 · 推理工程",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "src": "Interconnects",
-      "time": "8天前",
+      "time": "9天前",
       "published_ts": 1797336171,
       "heat": "15.8K",
       "views": "18.0K",
@@ -800,7 +839,7 @@
       "cat": "L3 · 推理工程",
       "title": "How US and Chinese LLMs Build on Each Other",
       "src": "Ahead of AI",
-      "time": "11天前",
+      "time": "12天前",
       "published_ts": 1797078088,
       "heat": "9.6K",
       "views": "11.4K",
@@ -956,7 +995,7 @@
       "cat": "L3 · 推理工程",
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "src": "Ahead of AI",
-      "time": "38天前",
+      "time": "39天前",
       "published_ts": 1794744637,
       "heat": "7.8K",
       "views": "9.6K",
@@ -969,7 +1008,7 @@
       "cat": "L3 · 推理工程",
       "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
       "src": "Ahead of AI",
-      "time": "60天前",
+      "time": "61天前",
       "published_ts": 1792840472,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1073,7 +1112,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
       "src": "SemiAnalysis",
-      "time": "471天前",
+      "time": "472天前",
       "published_ts": 1757325297,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1304,70 +1343,9 @@
     }
   },
   "by_layer": {
-    "l0": [
-      "ac2242e82",
-      "a9abd08a8",
-      "ae484f836",
-      "accb39312",
-      "a16df9b73",
-      "a7cc3f220",
-      "a68040ee8",
-      "a0a86adb8",
-      "aa27891e5",
-      "a57fda39f",
-      "a040f39c9",
-      "a0ab4dd7d",
-      "a375099f0",
-      "a6a5b4a81",
-      "a253e0446",
-      "a9173515c",
-      "abcb7b0c4"
-    ],
-    "l4": [
-      "a0031e945",
-      "a69977e0c",
-      "a600b48e7",
-      "a6c1ec1c1",
-      "a48f909ea",
-      "a1e97ca8c",
-      "a4edf931c",
-      "a02cc0d07",
-      "acf57262d",
-      "a2b7f042f",
-      "a9c031ff1",
-      "a126256d2",
-      "a8bb01615",
-      "a13df3c27",
-      "a8522bb8a",
-      "a8ca522b5",
-      "afb3090aa",
-      "a7c9f6ebb",
-      "ad01feb8a"
-    ],
-    "l1": [
-      "a3665c6da",
-      "a42d7e0e1",
-      "afbd15b42",
-      "a480c8a10",
-      "a539100b2",
-      "a809763d0",
-      "a8b6cc048",
-      "acad7f3a6",
-      "a6dbda9c5",
-      "a2309be85",
-      "ab408576a",
-      "ae16e9d7a",
-      "ae5d7869c",
-      "a9ad6db56",
-      "a8cf5579c",
-      "a6bee3694",
-      "a612b9eb6",
-      "a472cb971",
-      "a94a9a29d",
-      "a5236c597",
-      "a2ae2603b"
-    ],
     "l2": [
+      "a6b4bf334",
+      "abf690634",
       "ae5e2d90e",
       "a8cfbdb18",
       "a4a80bccb",
@@ -1393,6 +1371,81 @@
       "ab3119897",
       "af0f189d1"
     ],
+    "l5": [
+      "a08f0b887",
+      "afd17a79f",
+      "a8f5b3ffb",
+      "ae4f6dbdb",
+      "a1699996f",
+      "ae24a3f7c",
+      "a4cc89a67",
+      "a7dd0269e",
+      "a06e9bcbc",
+      "ae0e2a073",
+      "a06a7fd9b",
+      "a0e5d4f3d"
+    ],
+    "l1": [
+      "abeaa37c7",
+      "a9ad5c1e7",
+      "accbce999",
+      "a552baca8",
+      "aefd52ec1",
+      "a539100b2",
+      "a809763d0",
+      "a8b6cc048",
+      "acad7f3a6",
+      "a6dbda9c5",
+      "a2309be85",
+      "ab408576a",
+      "ae16e9d7a",
+      "ae5d7869c",
+      "a9ad6db56",
+      "a8cf5579c",
+      "a6bee3694",
+      "a612b9eb6",
+      "a472cb971",
+      "a94a9a29d",
+      "a5236c597",
+      "a2ae2603b"
+    ],
+    "l4": [
+      "ae1c68238",
+      "a81b516f0",
+      "abb53585c",
+      "a250c07cd",
+      "a600b48e7",
+      "a48f909ea",
+      "a1e97ca8c",
+      "a4edf931c",
+      "acf57262d",
+      "a2b7f042f",
+      "a9c031ff1",
+      "a126256d2",
+      "a8bb01615",
+      "a13df3c27",
+      "a8522bb8a",
+      "a8ca522b5",
+      "afb3090aa",
+      "a7c9f6ebb",
+      "ad01feb8a"
+    ],
+    "l0": [
+      "ac2242e82",
+      "a9abd08a8",
+      "a7cc3f220",
+      "a68040ee8",
+      "a0a86adb8",
+      "aa27891e5",
+      "a57fda39f",
+      "a040f39c9",
+      "a0ab4dd7d",
+      "a375099f0",
+      "a6a5b4a81",
+      "a253e0446",
+      "a9173515c",
+      "abcb7b0c4"
+    ],
     "l3": [
       "a63bd8947",
       "aab4ee631",
@@ -1404,25 +1457,14 @@
       "ab8a34c17",
       "af3704f49",
       "a28f84720"
-    ],
-    "l5": [
-      "ae4f6dbdb",
-      "a1699996f",
-      "ae24a3f7c",
-      "a4cc89a67",
-      "a7dd0269e",
-      "a06e9bcbc",
-      "ae0e2a073",
-      "a06a7fd9b",
-      "a0e5d4f3d"
     ]
   },
   "top5": [
-    "ac2242e82",
-    "a0031e945",
-    "a3665c6da",
-    "a69977e0c",
-    "a600b48e7"
+    "a6b4bf334",
+    "a08f0b887",
+    "abeaa37c7",
+    "afd17a79f",
+    "a9ad5c1e7"
   ],
   "layers": [
     {
@@ -1430,11 +1472,11 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        22,
-        15,
-        32,
+        24,
+        21,
+        13,
         8,
-        33,
+        23,
         22
       ],
       "trend": [
@@ -1452,11 +1494,11 @@
       "num": "LAYER 4",
       "name": "交互Agent",
       "vals": [
-        15,
-        22,
+        11,
+        28,
         9,
         5,
-        21,
+        32,
         19
       ],
       "trend": [
@@ -1474,11 +1516,11 @@
       "num": "LAYER 1",
       "name": "算力硬件",
       "vals": [
-        11,
-        16,
+        12,
+        19,
         10,
         7,
-        31,
+        30,
         20
       ],
       "trend": [
@@ -1496,34 +1538,12 @@
       "num": "LAYER 0",
       "name": "领袖观点",
       "vals": [
-        11,
-        20,
-        8,
+        21,
+        10,
+        6,
         5,
-        18,
-        18
-      ],
-      "trend": [
-        20,
-        20,
-        20,
-        20,
-        20,
-        20,
-        20
-      ]
-    },
-    {
-      "id": "l3",
-      "num": "LAYER 3",
-      "name": "推理工程",
-      "vals": [
-        10,
-        10,
-        10,
-        5,
-        10,
-        15
+        26,
+        16
       ],
       "trend": [
         20,
@@ -1544,8 +1564,30 @@
         10,
         5,
         5,
+        16,
+        26
+      ],
+      "trend": [
+        20,
+        19,
+        18,
+        17,
+        16,
         15,
-        10
+        14
+      ]
+    },
+    {
+      "id": "l3",
+      "num": "LAYER 3",
+      "name": "推理工程",
+      "vals": [
+        10,
+        10,
+        5,
+        5,
+        22,
+        14
       ],
       "trend": [
         20,
@@ -1560,84 +1602,102 @@
   ],
   "ticker": [
     {
-      "tag": "TECHCRUNC",
-      "col": "var(--l0)",
-      "text": "Sam Altman proposes a new federal agency, says AI safety ‘require…"
+      "tag": "TOM'S HAR",
+      "col": "var(--l2)",
+      "text": "Tiny 'tsundere' AI chatbot runs natively on Casio graphic calcula…"
     },
     {
       "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to preven…"
+      "col": "var(--l5)",
+      "text": "Meta employees knew AI answers might ‘drive traffic away from pub…"
     },
     {
       "tag": "TOM'S HAR",
       "col": "var(--l1)",
-      "text": "Keychron's G6 HE Ultralight wireless gaming mouse is now availabl…"
+      "text": "Frontier AI capabilities reach 48GB laptops in 11.2 months on ave…"
     },
     {
       "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "Tesla delivers first steering-wheel-less Cybercab to private buye…"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l4)",
-      "text": "Inside Anthropic, AI agents run the show and humans try to catch …"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "The Kobo Libra Colour is a great Kindle alternative that’s $30 of…"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l4)",
-      "text": "Palo Alto Networks to acquire Terra Security to tackle AI securit…"
+      "col": "var(--l5)",
+      "text": "Meta ordered to stop selling smart glasses in the Netherlands"
     },
     {
       "tag": "TOM'S HAR",
       "col": "var(--l1)",
-      "text": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times …"
+      "text": "Export control loophole lets Chinese firms rent AI GPUs inside th…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Utility sues 14 landowners to force high-voltage power line for M…"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l4)",
+      "text": "The night sky is not your server farm"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l4)",
+      "text": "The FCC is retroactively banning ‘DJI white-label’ products"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled…"
+    },
+    {
+      "tag": "WIRED",
+      "col": "var(--l5)",
+      "text": "The Year the Internet Learned to Stop Worrying and Love Fake Cont…"
+    },
+    {
+      "tag": "WIRED",
+      "col": "var(--l1)",
+      "text": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With th…"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l4)",
+      "text": "OpenAI resumes testing model that wrote poetry and held a wedding"
     },
     {
       "tag": "MIT TECH ",
-      "col": "var(--l4)",
-      "text": "Federal surveillance video could reveal the truth about border de…"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l4)",
-      "text": "Cloudflare reports 3,000% jump in cyberattack response calls in D…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Chinese firms signed deals for over $512 million of restricted Nv…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Power grid bottlenecks are already slowing China's massive 34-gig…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "Anthropic’s AI models could get better at evading oversight, safe…"
+      "col": "var(--l2)",
+      "text": "AI is giving people an extreme case of future shock"
     },
     {
       "tag": "LATENT SP",
       "col": "var(--l4)",
-      "text": "OpenAI Best Practices for Persistent Mode, Skydive and Dots"
+      "text": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinkin…"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "votes": "263",
+      "comments": "172",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "votes": "471",
+      "comments": "213",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "url": "https://devin.ai/blog/neon-vs-opus",
-      "votes": "204",
-      "comments": "63",
+      "votes": "405",
+      "comments": "142",
       "time": "近期"
     },
     {
@@ -1645,44 +1705,26 @@
       "badge": "pb-hn",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "votes": "391",
-      "comments": "178",
+      "votes": "458",
+      "comments": "213",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "votes": "156",
-      "comments": "39",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "votes": "67",
+      "comments": "44",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "votes": "141",
-      "comments": "74",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Ono-Sendai Model 7",
-      "url": "https://runbeyondreality.com/",
-      "votes": "48",
-      "comments": "21",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "votes": "92",
-      "comments": "30",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "votes": "12",
+      "comments": "0",
       "time": "近期"
     }
   ]
