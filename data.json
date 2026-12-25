@@ -1,13 +1,104 @@
 {
-  "updated_at": "2026-12-25T05:04:19.696098+00:00",
-  "article_count": 107,
+  "updated_at": "2026-12-25T13:17:17.203050+00:00",
+  "article_count": 106,
   "articles": {
+    "a6d36a310": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code — 2.5-bit compression shrinks the 8,979-parameter model, no download required",
+      "src": "Tom's Hardware",
+      "time": "17分钟前",
+      "published_ts": 1798203600,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+      "tags": [],
+      "body": "<p>Ampixa Labs has fit its open-source sanoTTS text-to-speech model, all 8,979 parameters of it, into one 2,795-byte QR code.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a1ce8f3b5": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’",
+      "src": "Tom's Hardware",
+      "time": "39分钟前",
+      "published_ts": 1798202247,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/tech-industry/policy/trump-to-sign-sweeping-ai-chip-and-tool-export-bill-despite-economic-warnings-calls-it-unnecessary-as-china-threatens-resolute-countermeasures",
+      "tags": [],
+      "body": "<p>President Trump said that the bill would hurt the U.S. economy.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ae3913244": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs",
+      "src": "Tom's Hardware",
+      "time": "47分钟前",
+      "published_ts": 1798201800,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+      "tags": [],
+      "body": "<p>A lawsuit alleges that Cerebras’ wafer-scale AI chips wear out far faster than its IPO filings represented.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a6b2f9705": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "src": "The Verge",
+      "time": "1小时前",
+      "published_ts": 1798200000,
+      "heat": "24.0K",
+      "views": "24.0K",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "tags": [],
+      "body": "<p>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "af9379f08": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1798199097,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "tags": [],
+      "body": "<p>Linux 7.5 is set to benefit from a patch that makes certain memory management operations up to 8% faster on AMD Zen CPUs.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a88d4e165": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "src": "Simon Willison",
+      "time": "1小时前",
+      "published_ts": 1798198314,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "tags": [],
+      "body": "<p>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Dat</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a59b040f7": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1798198200,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+      "tags": [],
+      "body": "<p>Windows Notepad and Paint now demand a Microsoft 365 subscription in addition to being a signed-in user</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a0c02589b": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "(Why) Are AI Models Dishonest?",
       "src": "arXiv cs.AI",
-      "time": "4分钟前",
+      "time": "8小时前",
       "published_ts": 1798174800,
       "heat": "15.0K",
       "views": "15.0K",
@@ -20,7 +111,7 @@
       "cat": "L2 · 基础模型",
       "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
       "src": "arXiv cs.AI",
-      "time": "4分钟前",
+      "time": "8小时前",
       "published_ts": 1798174800,
       "heat": "13.2K",
       "views": "15.0K",
@@ -33,7 +124,7 @@
       "cat": "L2 · 基础模型",
       "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
       "src": "arXiv cs.AI",
-      "time": "4分钟前",
+      "time": "8小时前",
       "published_ts": 1798174800,
       "heat": "11.4K",
       "views": "13.2K",
@@ -46,7 +137,7 @@
       "cat": "L2 · 基础模型",
       "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
       "src": "arXiv cs.AI",
-      "time": "4分钟前",
+      "time": "8小时前",
       "published_ts": 1798174800,
       "heat": "9.6K",
       "views": "11.4K",
@@ -59,7 +150,7 @@
       "cat": "L2 · 基础模型",
       "title": "Rethinking Abstraction in AI",
       "src": "arXiv cs.AI",
-      "time": "4分钟前",
+      "time": "8小时前",
       "published_ts": 1798174800,
       "heat": "7.8K",
       "views": "9.6K",
@@ -72,7 +163,7 @@
       "cat": "L2 · 基础模型",
       "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
       "src": "arXiv cs.AI",
-      "time": "4分钟前",
+      "time": "8小时前",
       "published_ts": 1798174800,
       "heat": "6.0K",
       "views": "7.8K",
@@ -85,7 +176,7 @@
       "cat": "L4 · 交互Agent",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "src": "TechCrunch AI",
-      "time": "6小时前",
+      "time": "14小时前",
       "published_ts": 1798151562,
       "heat": "27.0K",
       "views": "27.0K",
@@ -93,67 +184,15 @@
       "tags": [],
       "body": "<p>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "aa18cf5e8": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
-      "src": "Tom's Hardware",
-      "time": "7小时前",
-      "published_ts": 1798147800,
-      "heat": "15.0K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
-      "tags": [],
-      "body": "<p>New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a525eb5d6": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
-      "src": "Tom's Hardware",
-      "time": "8小时前",
-      "published_ts": 1798146000,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-      "tags": [],
-      "body": "<p>AI tech companies want to ensure that they have a continuous supply of memory chips to avoid costly delays for their data center projects because of a lack of supply.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a2af647c5": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
-      "src": "Tom's Hardware",
-      "time": "8小时前",
-      "published_ts": 1798144200,
-      "heat": "11.4K",
-      "views": "13.2K",
-      "url": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-      "tags": [],
-      "body": "<p>A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ae881320b": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
-      "src": "Tom's Hardware",
-      "time": "9小时前",
-      "published_ts": 1798142400,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://www.tomshardware.com/video-games/handheld-gaming/brand-new-android-handhelds-report-up-to-60-percent-flash-wear-pointing-to-used-flash-in-new-devices-flashscope-flags-samsung-ufs-chips-from-2021-and-2022-in-anbernic-and-mangmi-devices",
-      "tags": [],
-      "body": "<p>It's not completely clear that this is a problem, so far, but it's also not certain that it isn't.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a5faa171f": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "src": "The Verge",
-      "time": "11小时前",
+      "time": "19小时前",
       "published_ts": 1798135200,
-      "heat": "24.0K",
-      "views": "24.0K",
+      "heat": "18.2K",
+      "views": "21.1K",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "tags": [],
       "body": "<p>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -163,7 +202,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Why tech made us feel insane this year",
       "src": "TechCrunch AI",
-      "time": "13小时前",
+      "time": "21小时前",
       "published_ts": 1798128088,
       "heat": "23.8K",
       "views": "27.0K",
@@ -171,25 +210,12 @@
       "tags": [],
       "body": "<p>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a34e7851b": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
-      "src": "Tom's Hardware",
-      "time": "13小时前",
-      "published_ts": 1798127400,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
-      "tags": [],
-      "body": "<p>Investors are betting that printed paper could protect companies against cyberattack-driven data loss.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "ab84e3860": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "src": "TechCrunch AI",
-      "time": "14小时前",
+      "time": "22小时前",
       "published_ts": 1798124400,
       "heat": "20.5K",
       "views": "23.8K",
@@ -202,7 +228,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "src": "404 Media",
-      "time": "15小时前",
+      "time": "23小时前",
       "published_ts": 1798120800,
       "heat": "13.2K",
       "views": "15.0K",
@@ -215,46 +241,20 @@
       "cat": "L5 · 生态商业",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "src": "The Verge",
-      "time": "15小时前",
+      "time": "1天前",
       "published_ts": 1798117683,
-      "heat": "18.2K",
-      "views": "21.1K",
+      "heat": "12.5K",
+      "views": "15.4K",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
       "tags": [],
       "body": "<p>An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "afd17a79f": {
-      "layer": "l5",
-      "cat": "L5 · 生态商业",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "src": "The Verge",
-      "time": "16小时前",
-      "published_ts": 1798115695,
-      "heat": "12.5K",
-      "views": "15.4K",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "tags": [],
-      "body": "<p>A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ae1c68238": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "The night sky is not your server farm",
-      "src": "The Verge",
-      "time": "17小时前",
-      "published_ts": 1798113600,
-      "heat": "9.6K",
-      "views": "12.5K",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "tags": [],
-      "body": "<p>Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a8f5b3ffb": {
       "layer": "l5",
       "cat": "L5 · 生态商业",
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "src": "Wired",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1798110000,
       "heat": "16.5K",
       "views": "16.5K",
@@ -267,7 +267,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
       "src": "Wired",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1798110000,
       "heat": "14.5K",
       "views": "16.5K",
@@ -280,7 +280,7 @@
       "cat": "L2 · 基础模型",
       "title": "AI is giving people an extreme case of future shock",
       "src": "MIT Tech Review",
-      "time": "19小时前",
+      "time": "1天前",
       "published_ts": 1798106400,
       "heat": "22.5K",
       "views": "22.5K",
@@ -293,7 +293,7 @@
       "cat": "L4 · 交互Agent",
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "src": "Latent Space",
-      "time": "20小时前",
+      "time": "1天前",
       "published_ts": 1798099745,
       "heat": "17.2K",
       "views": "19.5K",
@@ -371,7 +371,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
       "src": "IEEE Spectrum",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798028265,
       "heat": "15.0K",
       "views": "15.0K",
@@ -384,7 +384,7 @@
       "cat": "L1 · 算力硬件",
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798021800,
       "heat": "12.5K",
       "views": "14.5K",
@@ -397,10 +397,10 @@
       "cat": "L2 · 基础模型",
       "title": "Quoting Boris Cherny",
       "src": "Simon Willison",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798021787,
-      "heat": "11.4K",
-      "views": "13.2K",
+      "heat": "9.6K",
+      "views": "11.4K",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "tags": [],
       "body": "<p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months </p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -410,7 +410,7 @@
       "cat": "L0 · 领袖观点",
       "title": "[AINews] The $100M market for your company's data",
       "src": "Latent Space",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798011851,
       "heat": "12.5K",
       "views": "14.8K",
@@ -464,24 +464,11 @@
       "src": "Simon Willison",
       "time": "2天前",
       "published_ts": 1797983840,
-      "heat": "7.8K",
-      "views": "9.6K",
+      "heat": "6.0K",
+      "views": "7.8K",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "tags": [],
       "body": "<p>Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a63bd8947": {
-      "layer": "l3",
-      "cat": "L3 · 推理工程",
-      "title": "llm-anthropic 0.32",
-      "src": "Simon Willison",
-      "time": "2天前",
-      "published_ts": 1797983589,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "tags": [],
-      "body": "<p>Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a5a9babf9": {
       "layer": "l2",
@@ -592,7 +579,7 @@
       "cat": "L2 · 基础模型",
       "title": "An update on OpenAI’s approach to safety cases",
       "src": "OpenAI Blog",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797940800,
       "heat": "28.8K",
       "views": "34.2K",
@@ -605,7 +592,7 @@
       "cat": "L5 · 生态商业",
       "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
       "src": "Wired",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797937200,
       "heat": "6.6K",
       "views": "8.6K",
@@ -618,7 +605,7 @@
       "cat": "L5 · 生态商业",
       "title": "AI in science: 5 existential questions, answered",
       "src": "MIT Tech Review",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797933600,
       "heat": "14.4K",
       "views": "17.1K",
@@ -800,7 +787,7 @@
       "cat": "L5 · 生态商业",
       "title": "These 10 charts show what changed in AI in 2026",
       "src": "MIT Tech Review",
-      "time": "7天前",
+      "time": "8天前",
       "published_ts": 1797500409,
       "heat": "9.0K",
       "views": "11.7K",
@@ -839,7 +826,7 @@
       "cat": "L3 · 推理工程",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "src": "Interconnects",
-      "time": "9天前",
+      "time": "10天前",
       "published_ts": 1797336171,
       "heat": "15.8K",
       "views": "18.0K",
@@ -891,7 +878,7 @@
       "cat": "L3 · 推理工程",
       "title": "How US and Chinese LLMs Build on Each Other",
       "src": "Ahead of AI",
-      "time": "12天前",
+      "time": "13天前",
       "published_ts": 1797078088,
       "heat": "9.6K",
       "views": "11.4K",
@@ -1047,7 +1034,7 @@
       "cat": "L3 · 推理工程",
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "src": "Ahead of AI",
-      "time": "39天前",
+      "time": "40天前",
       "published_ts": 1794744637,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1060,7 +1047,7 @@
       "cat": "L3 · 推理工程",
       "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
       "src": "Ahead of AI",
-      "time": "61天前",
+      "time": "62天前",
       "published_ts": 1792840472,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1164,7 +1151,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
       "src": "SemiAnalysis",
-      "time": "472天前",
+      "time": "473天前",
       "published_ts": 1757325297,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1396,6 +1383,8 @@
   },
   "by_layer": {
     "l2": [
+      "a6d36a310",
+      "a88d4e165",
       "a0c02589b",
       "a060e06a8",
       "a73539c68",
@@ -1429,32 +1418,11 @@
       "ab3119897",
       "af0f189d1"
     ],
-    "l4": [
-      "a0d675fa3",
-      "ac7f5bc5c",
-      "ac2339f83",
-      "ae1c68238",
-      "a250c07cd",
-      "a600b48e7",
-      "a48f909ea",
-      "a1e97ca8c",
-      "acf57262d",
-      "a2b7f042f",
-      "a126256d2",
-      "a8bb01615",
-      "a13df3c27",
-      "a8522bb8a",
-      "a8ca522b5",
-      "a7c9f6ebb",
-      "ad01feb8a"
-    ],
     "l1": [
-      "aa18cf5e8",
-      "a525eb5d6",
-      "a2af647c5",
-      "ae881320b",
+      "a1ce8f3b5",
+      "ae3913244",
+      "af9379f08",
       "a5faa171f",
-      "a34e7851b",
       "aefd52ec1",
       "a539100b2",
       "a809763d0",
@@ -1474,20 +1442,8 @@
       "a5236c597",
       "a2ae2603b"
     ],
-    "l5": [
-      "a08f0b887",
-      "afd17a79f",
-      "a8f5b3ffb",
-      "a1699996f",
-      "ae24a3f7c",
-      "a4cc89a67",
-      "a7dd0269e",
-      "a06e9bcbc",
-      "ae0e2a073",
-      "a06a7fd9b",
-      "a0e5d4f3d"
-    ],
     "l0": [
+      "a6b2f9705",
       "ac2242e82",
       "a9abd08a8",
       "a7cc3f220",
@@ -1503,8 +1459,38 @@
       "a9173515c",
       "abcb7b0c4"
     ],
+    "l5": [
+      "a59b040f7",
+      "a08f0b887",
+      "a8f5b3ffb",
+      "a1699996f",
+      "ae24a3f7c",
+      "a4cc89a67",
+      "a7dd0269e",
+      "a06e9bcbc",
+      "ae0e2a073",
+      "a06a7fd9b",
+      "a0e5d4f3d"
+    ],
+    "l4": [
+      "a0d675fa3",
+      "ac7f5bc5c",
+      "ac2339f83",
+      "a250c07cd",
+      "a600b48e7",
+      "a48f909ea",
+      "a1e97ca8c",
+      "acf57262d",
+      "a2b7f042f",
+      "a126256d2",
+      "a8bb01615",
+      "a13df3c27",
+      "a8522bb8a",
+      "a8ca522b5",
+      "a7c9f6ebb",
+      "ad01feb8a"
+    ],
     "l3": [
-      "a63bd8947",
       "aab4ee631",
       "a6898f0aa",
       "aaa079ac0",
@@ -1516,11 +1502,11 @@
     ]
   },
   "top5": [
-    "a0c02589b",
-    "a060e06a8",
-    "a73539c68",
-    "ab2d0a086",
-    "a4a54bdc6"
+    "a6d36a310",
+    "a1ce8f3b5",
+    "ae3913244",
+    "a6b2f9705",
+    "af9379f08"
   ],
   "layers": [
     {
@@ -1528,21 +1514,21 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        30,
-        30,
-        35,
-        9,
-        34,
-        24
+        26,
+        40,
+        13,
+        10,
+        36,
+        26
       ],
       "trend": [
         20,
-        22,
-        24,
+        23,
         26,
-        28,
-        30,
-        32
+        29,
+        32,
+        35,
+        38
       ]
     },
     {
@@ -1550,12 +1536,12 @@
       "num": "LAYER 1",
       "name": "算力硬件",
       "vals": [
-        29,
-        27,
-        11,
-        7,
-        23,
-        21
+        20,
+        14,
+        10,
+        6,
+        28,
+        20
       ],
       "trend": [
         20,
@@ -1568,37 +1554,15 @@
       ]
     },
     {
-      "id": "l5",
-      "num": "LAYER 5",
-      "name": "生态商业",
-      "vals": [
-        10,
-        21,
-        5,
-        5,
-        23,
-        10
-      ],
-      "trend": [
-        20,
-        19,
-        18,
-        17,
-        16,
-        15,
-        14
-      ]
-    },
-    {
       "id": "l4",
       "num": "LAYER 4",
       "name": "交互Agent",
       "vals": [
-        10,
         13,
+        10,
         7,
-        5,
-        20,
+        10,
+        24,
         17
       ],
       "trend": [
@@ -1618,19 +1582,19 @@
       "vals": [
         10,
         10,
-        8,
-        16,
-        10,
-        14
+        5,
+        5,
+        19,
+        13
       ],
       "trend": [
         20,
-        19,
         18,
-        17,
         16,
-        15,
-        14
+        14,
+        12,
+        10,
+        8
       ]
     },
     {
@@ -1640,10 +1604,32 @@
       "vals": [
         10,
         10,
-        6,
+        7,
         5,
-        21,
-        16
+        11,
+        17
+      ],
+      "trend": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "l5",
+      "num": "LAYER 5",
+      "name": "生态商业",
+      "vals": [
+        10,
+        10,
+        5,
+        5,
+        15,
+        15
       ],
       "trend": [
         20,
@@ -1657,6 +1643,41 @@
     }
   ],
   "ticker": [
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l2)",
+      "text": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR cod…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Trump to sign sweeping AI chip and tool export bill despite econo…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "World’s largest chip is wearing out far faster than Cerebras told…"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l0)",
+      "text": "Jensen Huang and the dark side of the founder myth"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines o…"
+    },
+    {
+      "tag": "SIMON WIL",
+      "col": "var(--l2)",
+      "text": "How I build and release Datasette plugins (Datasette Advent Day 2…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l5)",
+      "text": "Microsoft paywalls Notepad's seven AI tools and Paint's Image Cre…"
+    },
     {
       "tag": "ARXIV CS.",
       "col": "var(--l2)",
@@ -1691,41 +1712,6 @@
       "tag": "TECHCRUNC",
       "col": "var(--l4)",
       "text": "In defense of OpenAI’s anti-capitalist poet AI agents"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Nvidia AI chips hit glut in the wake of fresh US government restr…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "AI tech companies now seek up to 7-year long-term memory supply a…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Brand-new Android handhelds ship with up to 60% storage wear, poi…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l1)",
-      "text": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l4)",
-      "text": "Why tech made us feel insane this year"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "120-year-old Xerox's shares rocket 110% as printed documents expe…"
     }
   ],
   "community": [
@@ -1734,8 +1720,8 @@
       "badge": "pb-hn",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "votes": "1,251",
-      "comments": "433",
+      "votes": "1,702",
+      "comments": "610",
       "time": "近期"
     },
     {
@@ -1743,8 +1729,8 @@
       "badge": "pb-hn",
       "title": "A full 0-click AirDrop chain from a TLS bug",
       "url": "https://calif.io/research/airdrop",
-      "votes": "209",
-      "comments": "69",
+      "votes": "366",
+      "comments": "108",
       "time": "近期"
     },
     {
@@ -1752,8 +1738,8 @@
       "badge": "pb-hn",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "votes": "455",
-      "comments": "212",
+      "votes": "513",
+      "comments": "233",
       "time": "近期"
     },
     {
@@ -1761,8 +1747,8 @@
       "badge": "pb-hn",
       "title": "The IBM mainframe: How it runs and why it survives (2023)",
       "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "votes": "142",
-      "comments": "64",
+      "votes": "201",
+      "comments": "92",
       "time": "近期"
     },
     {
@@ -1770,17 +1756,17 @@
       "badge": "pb-hn",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "votes": "1,137",
-      "comments": "694",
+      "votes": "1,235",
+      "comments": "736",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
-      "votes": "230",
-      "comments": "69",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "votes": "734",
+      "comments": "342",
       "time": "近期"
     }
   ]
