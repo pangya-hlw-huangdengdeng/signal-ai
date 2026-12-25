@@ -1,13 +1,91 @@
 {
-  "updated_at": "2026-12-24T22:35:13.807381+00:00",
-  "article_count": 101,
+  "updated_at": "2026-12-25T05:04:19.696098+00:00",
+  "article_count": 107,
   "articles": {
+    "a0c02589b": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "(Why) Are AI Models Dishonest?",
+      "src": "arXiv cs.AI",
+      "time": "4分钟前",
+      "published_ts": 1798174800,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.37768",
+      "tags": [],
+      "body": "<p>arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information an</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a060e06a8": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "src": "arXiv cs.AI",
+      "time": "4分钟前",
+      "published_ts": 1798174800,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.37838",
+      "tags": [],
+      "body": "<p>arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's re</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a73539c68": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "src": "arXiv cs.AI",
+      "time": "4分钟前",
+      "published_ts": 1798174800,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://arxiv.org/abs/2612.37840",
+      "tags": [],
+      "body": "<p>arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a </p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ab2d0a086": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "src": "arXiv cs.AI",
+      "time": "4分钟前",
+      "published_ts": 1798174800,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://arxiv.org/abs/2612.37875",
+      "tags": [],
+      "body": "<p>arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this str</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a4a54bdc6": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Rethinking Abstraction in AI",
+      "src": "arXiv cs.AI",
+      "time": "4分钟前",
+      "published_ts": 1798174800,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://arxiv.org/abs/2612.37879",
+      "tags": [],
+      "body": "<p>arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI mean</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a5764d9d1": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "src": "arXiv cs.AI",
+      "time": "4分钟前",
+      "published_ts": 1798174800,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://arxiv.org/abs/2612.37882",
+      "tags": [],
+      "body": "<p>arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a0d675fa3": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "src": "TechCrunch AI",
-      "time": "2分钟前",
+      "time": "6小时前",
       "published_ts": 1798151562,
       "heat": "27.0K",
       "views": "27.0K",
@@ -20,7 +98,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
       "src": "Tom's Hardware",
-      "time": "1小时前",
+      "time": "7小时前",
       "published_ts": 1798147800,
       "heat": "15.0K",
       "views": "15.0K",
@@ -33,7 +111,7 @@
       "cat": "L1 · 算力硬件",
       "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
       "src": "Tom's Hardware",
-      "time": "1小时前",
+      "time": "8小时前",
       "published_ts": 1798146000,
       "heat": "13.2K",
       "views": "15.0K",
@@ -46,7 +124,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
       "src": "Tom's Hardware",
-      "time": "2小时前",
+      "time": "8小时前",
       "published_ts": 1798144200,
       "heat": "11.4K",
       "views": "13.2K",
@@ -59,7 +137,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Brand-new Android handhelds ship with up to 60% storage wear, pointing to reused flash in new devices — FlashScope flags Samsung UFS chips from 2021 and 2022",
       "src": "Tom's Hardware",
-      "time": "2小时前",
+      "time": "9小时前",
       "published_ts": 1798142400,
       "heat": "9.6K",
       "views": "11.4K",
@@ -72,7 +150,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "src": "The Verge",
-      "time": "4小时前",
+      "time": "11小时前",
       "published_ts": 1798135200,
       "heat": "24.0K",
       "views": "24.0K",
@@ -85,7 +163,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Why tech made us feel insane this year",
       "src": "TechCrunch AI",
-      "time": "6小时前",
+      "time": "13小时前",
       "published_ts": 1798128088,
       "heat": "23.8K",
       "views": "27.0K",
@@ -98,7 +176,7 @@
       "cat": "L1 · 算力硬件",
       "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
       "src": "Tom's Hardware",
-      "time": "6小时前",
+      "time": "13小时前",
       "published_ts": 1798127400,
       "heat": "6.0K",
       "views": "7.8K",
@@ -111,7 +189,7 @@
       "cat": "L2 · 基础模型",
       "title": "Popular to-do app Things now works with ChatGPT and Claude",
       "src": "TechCrunch AI",
-      "time": "7小时前",
+      "time": "14小时前",
       "published_ts": 1798124400,
       "heat": "20.5K",
       "views": "23.8K",
@@ -124,7 +202,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
       "src": "404 Media",
-      "time": "8小时前",
+      "time": "15小时前",
       "published_ts": 1798120800,
       "heat": "13.2K",
       "views": "15.0K",
@@ -137,7 +215,7 @@
       "cat": "L5 · 生态商业",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "src": "The Verge",
-      "time": "9小时前",
+      "time": "15小时前",
       "published_ts": 1798117683,
       "heat": "18.2K",
       "views": "21.1K",
@@ -150,7 +228,7 @@
       "cat": "L5 · 生态商业",
       "title": "Meta ordered to stop selling smart glasses in the Netherlands",
       "src": "The Verge",
-      "time": "10小时前",
+      "time": "16小时前",
       "published_ts": 1798115695,
       "heat": "12.5K",
       "views": "15.4K",
@@ -163,7 +241,7 @@
       "cat": "L4 · 交互Agent",
       "title": "The night sky is not your server farm",
       "src": "The Verge",
-      "time": "10小时前",
+      "time": "17小时前",
       "published_ts": 1798113600,
       "heat": "9.6K",
       "views": "12.5K",
@@ -176,7 +254,7 @@
       "cat": "L5 · 生态商业",
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "src": "Wired",
-      "time": "11小时前",
+      "time": "18小时前",
       "published_ts": 1798110000,
       "heat": "16.5K",
       "views": "16.5K",
@@ -189,7 +267,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
       "src": "Wired",
-      "time": "11小时前",
+      "time": "18小时前",
       "published_ts": 1798110000,
       "heat": "14.5K",
       "views": "16.5K",
@@ -202,7 +280,7 @@
       "cat": "L2 · 基础模型",
       "title": "AI is giving people an extreme case of future shock",
       "src": "MIT Tech Review",
-      "time": "12小时前",
+      "time": "19小时前",
       "published_ts": 1798106400,
       "heat": "22.5K",
       "views": "22.5K",
@@ -215,7 +293,7 @@
       "cat": "L4 · 交互Agent",
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "src": "Latent Space",
-      "time": "14小时前",
+      "time": "20小时前",
       "published_ts": 1798099745,
       "heat": "17.2K",
       "views": "19.5K",
@@ -321,8 +399,8 @@
       "src": "Simon Willison",
       "time": "1天前",
       "published_ts": 1798021787,
-      "heat": "13.2K",
-      "views": "15.0K",
+      "heat": "11.4K",
+      "views": "13.2K",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "tags": [],
       "body": "<p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months </p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -345,7 +423,7 @@
       "cat": "L2 · 基础模型",
       "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
       "src": "Google AI Blog",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797991200,
       "heat": "34.5K",
       "views": "34.5K",
@@ -358,7 +436,7 @@
       "cat": "L2 · 基础模型",
       "title": "Animating worlds",
       "src": "OpenAI Blog",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797984000,
       "heat": "45.0K",
       "views": "45.0K",
@@ -371,7 +449,7 @@
       "cat": "L4 · 交互Agent",
       "title": "A Sonnet for Another Machine",
       "src": "OpenAI Blog",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797984000,
       "heat": "39.6K",
       "views": "45.0K",
@@ -384,10 +462,10 @@
       "cat": "L2 · 基础模型",
       "title": "datasette-export-database 0.3a3",
       "src": "Simon Willison",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797983840,
-      "heat": "9.6K",
-      "views": "11.4K",
+      "heat": "7.8K",
+      "views": "9.6K",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
       "tags": [],
       "body": "<p>Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -397,10 +475,10 @@
       "cat": "L3 · 推理工程",
       "title": "llm-anthropic 0.32",
       "src": "Simon Willison",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1797983589,
-      "heat": "7.8K",
-      "views": "9.6K",
+      "heat": "6.0K",
+      "views": "7.8K",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "tags": [],
       "body": "<p>Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -553,7 +631,7 @@
       "cat": "L2 · 基础模型",
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
       "src": "Latent Space",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797909501,
       "heat": "10.1K",
       "views": "12.5K",
@@ -566,7 +644,7 @@
       "cat": "L2 · 基础模型",
       "title": "Opening an OpenAI Office in Canada",
       "src": "OpenAI Blog",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797897600,
       "heat": "23.4K",
       "views": "28.8K",
@@ -579,7 +657,7 @@
       "cat": "L3 · 推理工程",
       "title": "Is It Still Worth Learning to Code in the Age of AI?",
       "src": "Ahead of AI",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797894640,
       "heat": "15.0K",
       "views": "15.0K",
@@ -592,7 +670,7 @@
       "cat": "L2 · 基础模型",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "src": "Ahead of AI",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797893608,
       "heat": "13.2K",
       "views": "15.0K",
@@ -878,7 +956,7 @@
       "cat": "L1 · 算力硬件",
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "src": "NVIDIA Blog",
-      "time": "16天前",
+      "time": "17天前",
       "published_ts": 1796684746,
       "heat": "24.0K",
       "views": "28.5K",
@@ -917,7 +995,7 @@
       "cat": "L1 · 算力硬件",
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "src": "NVIDIA Blog",
-      "time": "20天前",
+      "time": "21天前",
       "published_ts": 1796341986,
       "heat": "15.0K",
       "views": "19.5K",
@@ -995,7 +1073,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Harness Engineering for Self-Improvement",
       "src": "Lilian Weng",
-      "time": "173天前",
+      "time": "174天前",
       "published_ts": 1783123200,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1008,7 +1086,7 @@
       "cat": "L2 · 基础模型",
       "title": "Scaling Laws, Carefully",
       "src": "Lilian Weng",
-      "time": "183天前",
+      "time": "184天前",
       "published_ts": 1782259200,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1021,7 +1099,7 @@
       "cat": "L0 · 领袖观点",
       "title": "After Orthogonality: Virtue-Ethical Agency and AI Alignment",
       "src": "The Gradient",
-      "time": "308天前",
+      "time": "309天前",
       "published_ts": 1771457152,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1112,7 +1190,7 @@
       "cat": "L1 · 算力硬件",
       "title": "H100 vs GB200 NVL72 Training Benchmarks – Power, TCO, and Reliability Analysis, Software Improvement Over Time",
       "src": "SemiAnalysis",
-      "time": "491天前",
+      "time": "492天前",
       "published_ts": 1755665795,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1125,7 +1203,7 @@
       "cat": "L2 · 基础模型",
       "title": "GPT-5 Set the Stage for Ad Monetization and the SuperApp",
       "src": "SemiAnalysis",
-      "time": "498天前",
+      "time": "499天前",
       "published_ts": 1755044834,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1151,7 +1229,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Why We Think",
       "src": "Lilian Weng",
-      "time": "602天前",
+      "time": "603天前",
       "published_ts": 1746057600,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1164,7 +1242,7 @@
       "cat": "L2 · 基础模型",
       "title": "Common pitfalls when building generative AI applications",
       "src": "Chip Huyen",
-      "time": "707天前",
+      "time": "708天前",
       "published_ts": 1736985600,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1177,7 +1255,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Agents",
       "src": "Chip Huyen",
-      "time": "716天前",
+      "time": "717天前",
       "published_ts": 1736208000,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1190,7 +1268,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Reward Hacking in Reinforcement Learning",
       "src": "Lilian Weng",
-      "time": "756天前",
+      "time": "757天前",
       "published_ts": 1732752000,
       "heat": "9.6K",
       "views": "11.4K",
@@ -1242,7 +1320,7 @@
       "cat": "L3 · 推理工程",
       "title": "Building A Generative AI Platform",
       "src": "Chip Huyen",
-      "time": "882天前",
+      "time": "883天前",
       "published_ts": 1721865600,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1255,7 +1333,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Extrinsic Hallucinations in LLMs",
       "src": "Lilian Weng",
-      "time": "900天前",
+      "time": "901天前",
       "published_ts": 1720310400,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1281,7 +1359,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Diffusion Models for Video Generation",
       "src": "Lilian Weng",
-      "time": "986天前",
+      "time": "987天前",
       "published_ts": 1712880000,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1294,7 +1372,7 @@
       "cat": "L0 · 领袖观点",
       "title": "What I learned from looking at 900 most popular open source AI tools",
       "src": "Chip Huyen",
-      "time": "1015天前",
+      "time": "1016天前",
       "published_ts": 1710374400,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1307,7 +1385,7 @@
       "cat": "L2 · 基础模型",
       "title": "Predictive Human Preference: From Model Ranking to Model Routing",
       "src": "Chip Huyen",
-      "time": "1030天前",
+      "time": "1031天前",
       "published_ts": 1709078400,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1317,6 +1395,40 @@
     }
   },
   "by_layer": {
+    "l2": [
+      "a0c02589b",
+      "a060e06a8",
+      "a73539c68",
+      "ab2d0a086",
+      "a4a54bdc6",
+      "a5764d9d1",
+      "ab84e3860",
+      "abf690634",
+      "ae5e2d90e",
+      "a8cfbdb18",
+      "a4a80bccb",
+      "af6b508f5",
+      "a5a9babf9",
+      "a5e32ba9d",
+      "a24da71b6",
+      "a2452dd37",
+      "a833ea805",
+      "af997bda7",
+      "a302b118c",
+      "a54e74f7d",
+      "a51342952",
+      "aa4ec8c8a",
+      "a9a9a152a",
+      "a90cb0e1d",
+      "a79295aa2",
+      "a0a1d98c2",
+      "ac9f53313",
+      "a95a70797",
+      "a0c4ebb65",
+      "a0b43a2bc",
+      "ab3119897",
+      "af0f189d1"
+    ],
     "l4": [
       "a0d675fa3",
       "ac7f5bc5c",
@@ -1362,34 +1474,6 @@
       "a5236c597",
       "a2ae2603b"
     ],
-    "l2": [
-      "ab84e3860",
-      "abf690634",
-      "ae5e2d90e",
-      "a8cfbdb18",
-      "a4a80bccb",
-      "af6b508f5",
-      "a5a9babf9",
-      "a5e32ba9d",
-      "a24da71b6",
-      "a2452dd37",
-      "a833ea805",
-      "af997bda7",
-      "a302b118c",
-      "a54e74f7d",
-      "a51342952",
-      "aa4ec8c8a",
-      "a9a9a152a",
-      "a90cb0e1d",
-      "a79295aa2",
-      "a0a1d98c2",
-      "ac9f53313",
-      "a95a70797",
-      "a0c4ebb65",
-      "a0b43a2bc",
-      "ab3119897",
-      "af0f189d1"
-    ],
     "l5": [
       "a08f0b887",
       "afd17a79f",
@@ -1432,11 +1516,11 @@
     ]
   },
   "top5": [
-    "a0d675fa3",
-    "aa18cf5e8",
-    "a525eb5d6",
-    "a2af647c5",
-    "ae881320b"
+    "a0c02589b",
+    "a060e06a8",
+    "a73539c68",
+    "ab2d0a086",
+    "a4a54bdc6"
   ],
   "layers": [
     {
@@ -1444,21 +1528,21 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        25,
+        30,
+        30,
+        35,
+        9,
         34,
-        16,
-        8,
-        38,
-        22
+        24
       ],
       "trend": [
         20,
-        21,
         22,
-        23,
         24,
-        25,
-        26
+        26,
+        28,
+        30,
+        32
       ]
     },
     {
@@ -1466,11 +1550,11 @@
       "num": "LAYER 1",
       "name": "算力硬件",
       "vals": [
-        30,
-        30,
+        29,
+        27,
         11,
         7,
-        33,
+        23,
         21
       ],
       "trend": [
@@ -1484,38 +1568,16 @@
       ]
     },
     {
-      "id": "l4",
-      "num": "LAYER 4",
-      "name": "交互Agent",
+      "id": "l5",
+      "num": "LAYER 5",
+      "name": "生态商业",
       "vals": [
         10,
-        24,
-        8,
-        20,
-        17,
-        18
-      ],
-      "trend": [
-        20,
-        20,
-        20,
-        20,
-        20,
-        20,
-        20
-      ]
-    },
-    {
-      "id": "l0",
-      "num": "LAYER 0",
-      "name": "领袖观点",
-      "vals": [
-        18,
-        17,
-        6,
+        21,
         5,
-        16,
-        16
+        5,
+        23,
+        10
       ],
       "trend": [
         20,
@@ -1525,6 +1587,28 @@
         16,
         15,
         14
+      ]
+    },
+    {
+      "id": "l4",
+      "num": "LAYER 4",
+      "name": "交互Agent",
+      "vals": [
+        10,
+        13,
+        7,
+        5,
+        20,
+        17
+      ],
+      "trend": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
       ]
     },
     {
@@ -1532,11 +1616,11 @@
       "num": "LAYER 3",
       "name": "推理工程",
       "vals": [
-        13,
         10,
-        5,
-        5,
-        17,
+        10,
+        8,
+        16,
+        10,
         14
       ],
       "trend": [
@@ -1550,16 +1634,16 @@
       ]
     },
     {
-      "id": "l5",
-      "num": "LAYER 5",
-      "name": "生态商业",
+      "id": "l0",
+      "num": "LAYER 0",
+      "name": "领袖观点",
       "vals": [
         10,
         10,
+        6,
         5,
-        5,
-        14,
-        20
+        21,
+        16
       ],
       "trend": [
         20,
@@ -1573,6 +1657,36 @@
     }
   ],
   "ticker": [
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "(Why) Are AI Models Dishonest?"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Production Engineering Benchmark (PEB): Grading AI Agents on Live…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Ac…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus …"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Rethinking Abstraction in AI"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large…"
+    },
     {
       "tag": "TECHCRUNC",
       "col": "var(--l4)",
@@ -1612,64 +1726,25 @@
       "tag": "TOM'S HAR",
       "col": "var(--l1)",
       "text": "120-year-old Xerox's shares rocket 110% as printed documents expe…"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l2)",
-      "text": "Popular to-do app Things now works with ChatGPT and Claude"
-    },
-    {
-      "tag": "404 MEDIA",
-      "col": "var(--l4)",
-      "text": "Meta Has Created a Circular Dead Internet of AI Advertising Hell"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l5)",
-      "text": "Meta employees knew AI answers might ‘drive traffic away from pub…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l5)",
-      "text": "Meta ordered to stop selling smart glasses in the Netherlands"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "The night sky is not your server farm"
-    },
-    {
-      "tag": "WIRED",
-      "col": "var(--l5)",
-      "text": "The Year the Internet Learned to Stop Worrying and Love Fake Cont…"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "votes": "344",
-      "comments": "129",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "votes": "696",
-      "comments": "268",
+      "votes": "1,251",
+      "comments": "433",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "votes": "15",
-      "comments": "1",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "votes": "209",
+      "comments": "69",
       "time": "近期"
     },
     {
@@ -1677,8 +1752,8 @@
       "badge": "pb-hn",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "votes": "364",
-      "comments": "173",
+      "votes": "455",
+      "comments": "212",
       "time": "近期"
     },
     {
@@ -1686,8 +1761,8 @@
       "badge": "pb-hn",
       "title": "The IBM mainframe: How it runs and why it survives (2023)",
       "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "votes": "86",
-      "comments": "26",
+      "votes": "142",
+      "comments": "64",
       "time": "近期"
     },
     {
@@ -1695,8 +1770,17 @@
       "badge": "pb-hn",
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "votes": "1,015",
-      "comments": "622",
+      "votes": "1,137",
+      "comments": "694",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "votes": "230",
+      "comments": "69",
       "time": "近期"
     }
   ]
