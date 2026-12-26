@@ -1,13 +1,182 @@
 {
-  "updated_at": "2026-12-25T22:34:45.970598+00:00",
-  "article_count": 105,
+  "updated_at": "2026-12-26T05:02:48.292427+00:00",
+  "article_count": 131,
   "articles": {
+    "a1f2d9503": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+      "src": "arXiv cs.LG",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.39772",
+      "tags": [],
+      "body": "<p>arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a136bb171": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+      "src": "arXiv cs.LG",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.39812",
+      "tags": [],
+      "body": "<p>arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "afef21776": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+      "src": "arXiv cs.LG",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://arxiv.org/abs/2612.39832",
+      "tags": [],
+      "body": "<p>arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a32482a95": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+      "src": "arXiv cs.LG",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://arxiv.org/abs/2612.39875",
+      "tags": [],
+      "body": "<p>arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural operator (FNO) block per governing equation. For 3D data, the spectral weights of </p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ace218dee": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Learning with Erasures",
+      "src": "arXiv cs.LG",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://arxiv.org/abs/2612.39885",
+      "tags": [],
+      "body": "<p>arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algor</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "aa75ecf9e": {
+      "layer": "l3",
+      "cat": "L3 · 推理工程",
+      "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+      "src": "arXiv cs.LG",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://arxiv.org/abs/2612.39913",
+      "tags": [],
+      "body": "<p>arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can d</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "abe09ad41": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "src": "arXiv cs.AI",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.39780",
+      "tags": [],
+      "body": "<p>arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ad92c07d8": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Safe Automated Research",
+      "src": "arXiv cs.AI",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://arxiv.org/abs/2612.39815",
+      "tags": [],
+      "body": "<p>arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. Th</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a79086525": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "src": "arXiv cs.AI",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://arxiv.org/abs/2612.39824",
+      "tags": [],
+      "body": "<p>arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, par</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "afaa55eb0": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "src": "arXiv cs.AI",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://arxiv.org/abs/2612.39826",
+      "tags": [],
+      "body": "<p>arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependen</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "aab067911": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "src": "arXiv cs.AI",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://arxiv.org/abs/2612.39836",
+      "tags": [],
+      "body": "<p>arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ad60c8bb0": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "src": "arXiv cs.AI",
+      "time": "2分钟前",
+      "published_ts": 1798261200,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "tags": [],
+      "body": "<p>arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by present</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ac10312c1": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "src": "TechCrunch AI",
+      "time": "5小时前",
+      "published_ts": 1798241129,
+      "heat": "27.0K",
+      "views": "27.0K",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "tags": [],
+      "body": "<p>Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a4f5bbf04": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "Christmas Open Thread: What Is Your Family Using AI For?",
       "src": "404 Media",
-      "time": "5小时前",
+      "time": "11小时前",
       "published_ts": 1798219462,
       "heat": "15.0K",
       "views": "15.0K",
@@ -20,7 +189,7 @@
       "cat": "L2 · 基础模型",
       "title": "Pelican brass band Christmas carols",
       "src": "Simon Willison",
-      "time": "6小时前",
+      "time": "13小时前",
       "published_ts": 1798213533,
       "heat": "15.0K",
       "views": "15.0K",
@@ -33,10 +202,10 @@
       "cat": "L1 · 算力硬件",
       "title": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very, and more",
       "src": "Tom's Hardware",
-      "time": "7小时前",
+      "time": "14小时前",
       "published_ts": 1798210800,
-      "heat": "13.2K",
-      "views": "15.0K",
+      "heat": "11.4K",
+      "views": "13.2K",
       "url": "https://www.tomshardware.com/pc-components/the-uks-best-boxing-day-tech-deals-at-amazon-argos-currys-very-and-more-huge-price-drops-on-gaming-pcs-3d-printers-laptops-and-peripherals",
       "tags": [],
       "body": "<p>Christmas gifting may be over with, so you can now guilt-free secure yourself a Boxing Day tech deal. Here's a list of the best discounts from retailers including UK outlets such as Amazon, Currys, Argos, Very, and more.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -46,7 +215,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory",
       "src": "Tom's Hardware",
-      "time": "8小时前",
+      "time": "14小时前",
       "published_ts": 1798209000,
       "heat": "9.6K",
       "views": "11.4K",
@@ -59,7 +228,7 @@
       "cat": "L2 · 基础模型",
       "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
       "src": "Tom's Hardware",
-      "time": "9小时前",
+      "time": "15小时前",
       "published_ts": 1798205347,
       "heat": "6.0K",
       "views": "7.8K",
@@ -72,7 +241,7 @@
       "cat": "L4 · 交互Agent",
       "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
       "src": "The Verge",
-      "time": "9小时前",
+      "time": "16小时前",
       "published_ts": 1798203600,
       "heat": "24.0K",
       "views": "24.0K",
@@ -85,7 +254,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Jensen Huang and the dark side of the founder myth",
       "src": "The Verge",
-      "time": "10小时前",
+      "time": "17小时前",
       "published_ts": 1798200000,
       "heat": "21.1K",
       "views": "24.0K",
@@ -98,91 +267,13 @@
       "cat": "L2 · 基础模型",
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "src": "Simon Willison",
-      "time": "11小时前",
+      "time": "17小时前",
       "published_ts": 1798198314,
       "heat": "13.2K",
       "views": "15.0K",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "tags": [],
       "body": "<p>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Dat</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a0c02589b": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "(Why) Are AI Models Dishonest?",
-      "src": "arXiv cs.AI",
-      "time": "17小时前",
-      "published_ts": 1798174800,
-      "heat": "15.0K",
-      "views": "15.0K",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "tags": [],
-      "body": "<p>arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information an</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a060e06a8": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "src": "arXiv cs.AI",
-      "time": "17小时前",
-      "published_ts": 1798174800,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://arxiv.org/abs/2612.37838",
-      "tags": [],
-      "body": "<p>arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's re</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a73539c68": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "src": "arXiv cs.AI",
-      "time": "17小时前",
-      "published_ts": 1798174800,
-      "heat": "11.4K",
-      "views": "13.2K",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "tags": [],
-      "body": "<p>arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a </p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ab2d0a086": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "src": "arXiv cs.AI",
-      "time": "17小时前",
-      "published_ts": 1798174800,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://arxiv.org/abs/2612.37875",
-      "tags": [],
-      "body": "<p>arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this str</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a4a54bdc6": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Rethinking Abstraction in AI",
-      "src": "arXiv cs.AI",
-      "time": "17小时前",
-      "published_ts": 1798174800,
-      "heat": "7.8K",
-      "views": "9.6K",
-      "url": "https://arxiv.org/abs/2612.37879",
-      "tags": [],
-      "body": "<p>arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI mean</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a5764d9d1": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-      "src": "arXiv cs.AI",
-      "time": "17小时前",
-      "published_ts": 1798174800,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://arxiv.org/abs/2612.37882",
-      "tags": [],
-      "body": "<p>arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a0d675fa3": {
       "layer": "l4",
@@ -191,7 +282,7 @@
       "src": "TechCrunch AI",
       "time": "1天前",
       "published_ts": 1798151562,
-      "heat": "27.0K",
+      "heat": "23.8K",
       "views": "27.0K",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "tags": [],
@@ -217,8 +308,8 @@
       "src": "TechCrunch AI",
       "time": "1天前",
       "published_ts": 1798128088,
-      "heat": "23.8K",
-      "views": "27.0K",
+      "heat": "20.5K",
+      "views": "23.8K",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
       "tags": [],
       "body": "<p>The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -230,8 +321,8 @@
       "src": "TechCrunch AI",
       "time": "1天前",
       "published_ts": 1798124400,
-      "heat": "20.5K",
-      "views": "23.8K",
+      "heat": "17.3K",
+      "views": "20.5K",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "tags": [],
       "body": "<p>Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -321,8 +412,8 @@
       "src": "TechCrunch AI",
       "time": "2天前",
       "published_ts": 1798064378,
-      "heat": "17.3K",
-      "views": "20.5K",
+      "heat": "14.0K",
+      "views": "17.3K",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
       "tags": [],
       "body": "<p>\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -334,24 +425,11 @@
       "src": "TechCrunch AI",
       "time": "2天前",
       "published_ts": 1798051870,
-      "heat": "14.0K",
-      "views": "17.3K",
+      "heat": "10.8K",
+      "views": "14.0K",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "tags": [],
       "body": "<p>Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a48f909ea": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "src": "TechCrunch AI",
-      "time": "2天前",
-      "published_ts": 1798049530,
-      "heat": "10.8K",
-      "views": "14.0K",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "tags": [],
-      "body": "<p>Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a1e97ca8c": {
       "layer": "l4",
@@ -436,7 +514,7 @@
       "cat": "L2 · 基础模型",
       "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
       "src": "Google AI Blog",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797991200,
       "heat": "34.5K",
       "views": "34.5K",
@@ -449,7 +527,7 @@
       "cat": "L2 · 基础模型",
       "title": "Animating worlds",
       "src": "OpenAI Blog",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797984000,
       "heat": "45.0K",
       "views": "45.0K",
@@ -462,13 +540,26 @@
       "cat": "L4 · 交互Agent",
       "title": "A Sonnet for Another Machine",
       "src": "OpenAI Blog",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1797984000,
       "heat": "39.6K",
       "views": "45.0K",
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "tags": [],
       "body": "<p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a34ef3cfd": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+      "src": "Gary Marcus",
+      "time": "3天前",
+      "published_ts": 1797972037,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "tags": [],
+      "body": "<p>Whether Anthropic&#8217;s avowed intentions at AI safety were ever genuine, I do not know.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a5a9babf9": {
       "layer": "l2",
@@ -605,7 +696,7 @@
       "cat": "L2 · 基础模型",
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
       "src": "Latent Space",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1797909501,
       "heat": "10.1K",
       "views": "12.5K",
@@ -618,7 +709,7 @@
       "cat": "L2 · 基础模型",
       "title": "Opening an OpenAI Office in Canada",
       "src": "OpenAI Blog",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1797897600,
       "heat": "23.4K",
       "views": "28.8K",
@@ -631,7 +722,7 @@
       "cat": "L3 · 推理工程",
       "title": "Is It Still Worth Learning to Code in the Age of AI?",
       "src": "Ahead of AI",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1797894640,
       "heat": "15.0K",
       "views": "15.0K",
@@ -644,7 +735,7 @@
       "cat": "L2 · 基础模型",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "src": "Ahead of AI",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1797893608,
       "heat": "13.2K",
       "views": "15.0K",
@@ -716,6 +807,19 @@
       "url": "https://openai.com/index/voyager",
       "tags": [],
       "body": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a8754b6f1": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Nine predictions for 2027 from a generative AI realist",
+      "src": "Gary Marcus",
+      "time": "5天前",
+      "published_ts": 1797808930,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+      "tags": [],
+      "body": "<p>And a review of last year&#8217;s predictions</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a6898f0aa": {
       "layer": "l3",
@@ -925,12 +1029,25 @@
       "tags": [],
       "body": "<p>Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automatio</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
+    "ae33b9da2": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Could the Huang-Trump Affair turn out to be the worst scandal in American history?",
+      "src": "Gary Marcus",
+      "time": "17天前",
+      "published_ts": 1796711283,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn",
+      "tags": [],
+      "body": "<p>Infidelity and threats to national security may have just been the start</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "ae16e9d7a": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "src": "NVIDIA Blog",
-      "time": "17天前",
+      "time": "18天前",
       "published_ts": 1796684746,
       "heat": "24.0K",
       "views": "28.5K",
@@ -964,12 +1081,25 @@
       "tags": [],
       "body": "<p>How human emotions, organizations, and contributions are under-appreciated by the AI industry.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
+    "a017ae279": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "src": "Import AI",
+      "time": "18天前",
+      "published_ts": 1796652165,
+      "heat": "19.5K",
+      "views": "19.5K",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "tags": [],
+      "body": "<p>Who decides about the moon?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a9ad6db56": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "src": "NVIDIA Blog",
-      "time": "21天前",
+      "time": "22天前",
       "published_ts": 1796341986,
       "heat": "15.0K",
       "views": "19.5K",
@@ -1003,6 +1133,45 @@
       "tags": [],
       "body": "<p>Single-player AIs in a multiplayer world</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
+    "a82ec8a40": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "src": "Import AI",
+      "time": "25天前",
+      "published_ts": 1796045496,
+      "heat": "17.2K",
+      "views": "19.5K",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "tags": [],
+      "body": "<p>What else reaches back in time besides AI?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a9d633dc3": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Management consulting is not a thin wrapper on intelligence",
+      "src": "AI Snake Oil",
+      "time": "32天前",
+      "published_ts": 1795464752,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+      "tags": [],
+      "body": "<p>Consulting as a test case for AI's impact on knowledge work</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a18a00ad2": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+      "src": "Import AI",
+      "time": "32天前",
+      "published_ts": 1795443077,
+      "heat": "14.8K",
+      "views": "17.2K",
+      "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+      "tags": [],
+      "body": "<p>Could the scientific method be emergent?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a0e5d4f3d": {
       "layer": "l5",
       "cat": "L5 · 生态商业",
@@ -1015,6 +1184,19 @@
       "url": "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person",
       "tags": [],
       "body": "<p>which isn&#8217;t as nuts as it sounds...</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a005cd163": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "src": "Import AI",
+      "time": "39天前",
+      "published_ts": 1794837675,
+      "heat": "12.5K",
+      "views": "14.8K",
+      "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+      "tags": [],
+      "body": "<p>Plus: CucumberVision!</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "ab8a34c17": {
       "layer": "l3",
@@ -1029,6 +1211,45 @@
       "tags": [],
       "body": "<p>The Methods Behind How LLMs Represent Token Positions</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
+    "aed1e8a52": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "The missing quadrant in responses to AI",
+      "src": "AI Snake Oil",
+      "time": "45天前",
+      "published_ts": 1794335862,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+      "tags": [],
+      "body": "<p>Announcing STABL: Societal Transformation and AI Bottlenecks Lab</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a96b4cca5": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+      "src": "Import AI",
+      "time": "46天前",
+      "published_ts": 1794231094,
+      "heat": "10.1K",
+      "views": "12.5K",
+      "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+      "tags": [],
+      "body": "<p>When do you think we'll have robots on the moon?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a9a738d49": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+      "src": "Import AI",
+      "time": "53天前",
+      "published_ts": 1793629854,
+      "heat": "7.8K",
+      "views": "10.1K",
+      "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+      "tags": [],
+      "body": "<p>What do LLMs think about vision models?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "af3704f49": {
       "layer": "l3",
       "cat": "L3 · 推理工程",
@@ -1042,12 +1263,90 @@
       "tags": [],
       "body": "<p>Over 11 hours of coding videos on evaluation, inference-time scaling, reinforcement learning, and distillation, with Python and PyTorch.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
+    "a37f28bed": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "New paper: Emerging trends in AI agent evaluation",
+      "src": "AI Snake Oil",
+      "time": "67天前",
+      "published_ts": 1792440715,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+      "tags": [],
+      "body": "<p>Understanding the methods, questions, and ecosystem for evaluation</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a588e4f78": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "Steering AI Beyond Automation",
+      "src": "AI Snake Oil",
+      "time": "72天前",
+      "published_ts": 1792007804,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+      "tags": [],
+      "body": "<p>A Research Agenda and Plan for Action</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a835d6463": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "A big-tent or small-tent AI safety movement?",
+      "src": "AI Snake Oil",
+      "time": "85天前",
+      "published_ts": 1790872491,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+      "tags": [],
+      "body": "<p>The unstated disagreement that underpins safety debates</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a0f140bff": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "AI existential risk probabilities are (still) too unreliable to inform policy",
+      "src": "AI Snake Oil",
+      "time": "88天前",
+      "published_ts": 1790594027,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://www.normaltech.ai/p/p-doom",
+      "tags": [],
+      "body": "<p>How speculation gets laundered through pseudo-quantification</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a7d3c5a6b": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "The Air Computer",
+      "src": "The Chip Letter",
+      "time": "104天前",
+      "published_ts": 1789272093,
+      "heat": "9.6K",
+      "views": "11.4K",
+      "url": "https://thechipletter.substack.com/p/the-air-computer",
+      "tags": [],
+      "body": "<p>Can you build a computer with water, air and clever geometry?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a7ca92777": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "The Innovative HP Computer Behind a Hedge Fund Pioneer",
+      "src": "The Chip Letter",
+      "time": "111天前",
+      "published_ts": 1788652857,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://thechipletter.substack.com/p/the-innovative-hp-computer-behind",
+      "tags": [],
+      "body": "<p>A Machine for All Markets?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a8cf5579c": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "Harness Engineering for Self-Improvement",
       "src": "Lilian Weng",
-      "time": "174天前",
+      "time": "175天前",
       "published_ts": 1783123200,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1060,7 +1359,7 @@
       "cat": "L2 · 基础模型",
       "title": "Scaling Laws, Carefully",
       "src": "Lilian Weng",
-      "time": "184天前",
+      "time": "185天前",
       "published_ts": 1782259200,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1073,7 +1372,7 @@
       "cat": "L0 · 领袖观点",
       "title": "After Orthogonality: Virtue-Ethical Agency and AI Alignment",
       "src": "The Gradient",
-      "time": "309天前",
+      "time": "310天前",
       "published_ts": 1771457152,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1164,7 +1463,7 @@
       "cat": "L1 · 算力硬件",
       "title": "H100 vs GB200 NVL72 Training Benchmarks – Power, TCO, and Reliability Analysis, Software Improvement Over Time",
       "src": "SemiAnalysis",
-      "time": "492天前",
+      "time": "493天前",
       "published_ts": 1755665795,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1177,7 +1476,7 @@
       "cat": "L2 · 基础模型",
       "title": "GPT-5 Set the Stage for Ad Monetization and the SuperApp",
       "src": "SemiAnalysis",
-      "time": "499天前",
+      "time": "500天前",
       "published_ts": 1755044834,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1203,7 +1502,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Why We Think",
       "src": "Lilian Weng",
-      "time": "603天前",
+      "time": "604天前",
       "published_ts": 1746057600,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1216,7 +1515,7 @@
       "cat": "L2 · 基础模型",
       "title": "Common pitfalls when building generative AI applications",
       "src": "Chip Huyen",
-      "time": "708天前",
+      "time": "709天前",
       "published_ts": 1736985600,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1229,7 +1528,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Agents",
       "src": "Chip Huyen",
-      "time": "717天前",
+      "time": "718天前",
       "published_ts": 1736208000,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1242,7 +1541,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Reward Hacking in Reinforcement Learning",
       "src": "Lilian Weng",
-      "time": "757天前",
+      "time": "758天前",
       "published_ts": 1732752000,
       "heat": "9.6K",
       "views": "11.4K",
@@ -1294,7 +1593,7 @@
       "cat": "L3 · 推理工程",
       "title": "Building A Generative AI Platform",
       "src": "Chip Huyen",
-      "time": "883天前",
+      "time": "884天前",
       "published_ts": 1721865600,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1307,7 +1606,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Extrinsic Hallucinations in LLMs",
       "src": "Lilian Weng",
-      "time": "901天前",
+      "time": "902天前",
       "published_ts": 1720310400,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1333,7 +1632,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Diffusion Models for Video Generation",
       "src": "Lilian Weng",
-      "time": "987天前",
+      "time": "988天前",
       "published_ts": 1712880000,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1346,7 +1645,7 @@
       "cat": "L0 · 领袖观点",
       "title": "What I learned from looking at 900 most popular open source AI tools",
       "src": "Chip Huyen",
-      "time": "1016天前",
+      "time": "1017天前",
       "published_ts": 1710374400,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1359,45 +1658,65 @@
       "cat": "L2 · 基础模型",
       "title": "Predictive Human Preference: From Model Ranking to Model Routing",
       "src": "Chip Huyen",
-      "time": "1031天前",
+      "time": "1032天前",
       "published_ts": 1709078400,
       "heat": "6.0K",
       "views": "7.8K",
       "url": "https://huyenchip.com//2024/02/28/predictive-human-preference.html",
       "tags": [],
       "body": "<p>A challenge of building AI applications is choosing which model to use. What if we don’t have to? What if we can predict the best model for any prompt? Predictive human preference aims to predict which model users might prefer for a specific query. Human preference has emerged to be both the Northstar and a powerful tool for AI model development. Human preference guides post-training techniques in</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ac4047dd9": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "How I think about LLM prompt engineering",
+      "src": "François Chollet",
+      "time": "1173天前",
+      "published_ts": 1696846683,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://fchollet.substack.com/p/how-i-think-about-llm-prompt-engineering",
+      "tags": [],
+      "body": "<p>Prompting as searching through a space of vector programs</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ace7145b5": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "AI is cognitive automation, not cognitive autonomy",
+      "src": "François Chollet",
+      "time": "1488天前",
+      "published_ts": 1669656738,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://fchollet.substack.com/p/ai-is-cognitive-automation-not-cognitive",
+      "tags": [],
+      "body": "<p>Like the rest of computer science, AI is about making computers do more, not replacing humans.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a52684830": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Education as civilization-building",
+      "src": "François Chollet",
+      "time": "1503天前",
+      "published_ts": 1668376598,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://fchollet.substack.com/p/education-as-civilization-building",
+      "tags": [],
+      "body": "<p>Today, there is too much focus on education as job training. Here's a better framework: education as a process of civilization-building &#8212; as a tool to maximize human potential.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     }
   },
   "by_layer": {
-    "l4": [
-      "a4f5bbf04",
-      "a187d9c29",
-      "a0d675fa3",
-      "ac7f5bc5c",
-      "ac2339f83",
-      "a250c07cd",
-      "a600b48e7",
-      "a48f909ea",
-      "a1e97ca8c",
-      "acf57262d",
-      "a2b7f042f",
-      "a126256d2",
-      "a8bb01615",
-      "a13df3c27",
-      "a8ca522b5",
-      "a7c9f6ebb",
-      "ad01feb8a"
-    ],
     "l2": [
+      "a1f2d9503",
+      "afef21776",
+      "a32482a95",
+      "ace218dee",
+      "abe09ad41",
+      "a79086525",
       "a21c6f114",
       "a52731d4f",
       "a88d4e165",
-      "a0c02589b",
-      "a060e06a8",
-      "a73539c68",
-      "ab2d0a086",
-      "a4a54bdc6",
-      "a5764d9d1",
       "ab84e3860",
       "abf690634",
       "ae5e2d90e",
@@ -1417,14 +1736,44 @@
       "a90cb0e1d",
       "a79295aa2",
       "a0a1d98c2",
+      "a18a00ad2",
       "ac9f53313",
       "a95a70797",
       "a0c4ebb65",
       "a0b43a2bc",
       "ab3119897",
-      "af0f189d1"
+      "af0f189d1",
+      "a52684830"
+    ],
+    "l5": [
+      "a136bb171",
+      "a08f0b887",
+      "a8f5b3ffb",
+      "a1699996f",
+      "ae24a3f7c",
+      "a4cc89a67",
+      "a7dd0269e",
+      "a06e9bcbc",
+      "ae0e2a073",
+      "a06a7fd9b",
+      "a0e5d4f3d",
+      "a0f140bff"
+    ],
+    "l3": [
+      "aa75ecf9e",
+      "aab4ee631",
+      "a6898f0aa",
+      "aaa079ac0",
+      "a9e2dc479",
+      "a9d50b285",
+      "ab8a34c17",
+      "af3704f49",
+      "a28f84720"
     ],
     "l1": [
+      "ad92c07d8",
+      "aab067911",
+      "ac10312c1",
       "a511f3b53",
       "a45c3c904",
       "a5faa171f",
@@ -1439,6 +1788,11 @@
       "ae16e9d7a",
       "ae5d7869c",
       "a9ad6db56",
+      "a82ec8a40",
+      "a9d633dc3",
+      "a96b4cca5",
+      "a7d3c5a6b",
+      "a7ca92777",
       "a8cf5579c",
       "a6bee3694",
       "a612b9eb6",
@@ -1448,11 +1802,21 @@
       "a2ae2603b"
     ],
     "l0": [
+      "afaa55eb0",
       "a6b2f9705",
       "ac2242e82",
       "a9abd08a8",
+      "a34ef3cfd",
+      "a8754b6f1",
       "a7cc3f220",
+      "ae33b9da2",
+      "a017ae279",
       "a68040ee8",
+      "a005cd163",
+      "aed1e8a52",
+      "a9a738d49",
+      "a588e4f78",
+      "a835d6463",
       "a0a86adb8",
       "aa27891e5",
       "a57fda39f",
@@ -1462,37 +1826,37 @@
       "a6a5b4a81",
       "a253e0446",
       "a9173515c",
-      "abcb7b0c4"
+      "abcb7b0c4",
+      "ac4047dd9",
+      "ace7145b5"
     ],
-    "l5": [
-      "a08f0b887",
-      "a8f5b3ffb",
-      "a1699996f",
-      "ae24a3f7c",
-      "a4cc89a67",
-      "a7dd0269e",
-      "a06e9bcbc",
-      "ae0e2a073",
-      "a06a7fd9b",
-      "a0e5d4f3d"
-    ],
-    "l3": [
-      "aab4ee631",
-      "a6898f0aa",
-      "aaa079ac0",
-      "a9e2dc479",
-      "a9d50b285",
-      "ab8a34c17",
-      "af3704f49",
-      "a28f84720"
+    "l4": [
+      "ad60c8bb0",
+      "a4f5bbf04",
+      "a187d9c29",
+      "a0d675fa3",
+      "ac7f5bc5c",
+      "ac2339f83",
+      "a250c07cd",
+      "a600b48e7",
+      "a1e97ca8c",
+      "acf57262d",
+      "a2b7f042f",
+      "a126256d2",
+      "a8bb01615",
+      "a13df3c27",
+      "a8ca522b5",
+      "a7c9f6ebb",
+      "a37f28bed",
+      "ad01feb8a"
     ]
   },
   "top5": [
-    "a4f5bbf04",
-    "a21c6f114",
-    "a511f3b53",
-    "a45c3c904",
-    "a52731d4f"
+    "a1f2d9503",
+    "a136bb171",
+    "afef21776",
+    "a32482a95",
+    "ace218dee"
   ],
   "layers": [
     {
@@ -1500,21 +1864,21 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        31,
-        33,
-        23,
-        10,
-        46,
-        26
+        32,
+        34,
+        18,
+        9,
+        38,
+        23
       ],
       "trend": [
         20,
-        23,
+        22,
+        24,
         26,
-        29,
-        32,
-        35,
-        38
+        28,
+        30,
+        32
       ]
     },
     {
@@ -1523,11 +1887,11 @@
       "name": "算力硬件",
       "vals": [
         26,
-        20,
-        10,
-        6,
-        23,
-        20
+        34,
+        11,
+        7,
+        32,
+        21
       ],
       "trend": [
         20,
@@ -1544,21 +1908,21 @@
       "num": "LAYER 0",
       "name": "领袖观点",
       "vals": [
-        15,
-        13,
-        7,
-        5,
-        25,
-        17
+        21,
+        26,
+        10,
+        6,
+        33,
+        20
       ],
       "trend": [
         20,
-        20,
-        20,
-        20,
-        20,
-        20,
-        20
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
       ]
     },
     {
@@ -1566,21 +1930,21 @@
       "num": "LAYER 4",
       "name": "交互Agent",
       "vals": [
-        16,
+        12,
         10,
-        8,
+        6,
         5,
-        22,
-        18
+        14,
+        16
       ],
       "trend": [
         20,
-        20,
-        20,
-        20,
-        20,
-        20,
-        20
+        19,
+        18,
+        17,
+        16,
+        15,
+        14
       ]
     },
     {
@@ -1589,11 +1953,11 @@
       "name": "生态商业",
       "vals": [
         10,
-        12,
+        10,
         5,
         5,
-        16,
-        15
+        18,
+        17
       ],
       "trend": [
         20,
@@ -1612,9 +1976,9 @@
       "vals": [
         10,
         10,
+        9,
         5,
-        5,
-        16,
+        10,
         13
       ],
       "trend": [
@@ -1630,93 +1994,93 @@
   ],
   "ticker": [
     {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Linear-Attention Transformers Are Turing Complete: A Machine-Chec…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l5)",
+      "text": "Neural Fiber Operators: Learning on Antipodally Symmetric Spheric…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "A Randomized Sketching Framework for Weak-Form PDE Identification…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Quantized Tensor-Train Compressed Neural Operators for 3D Extende…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Learning with Erasures"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l3)",
+      "text": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Par…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "What Language Model Agents Can Infer from the Weights of DNA and …"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l1)",
+      "text": "Safe Automated Research"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l2)",
+      "text": "Design and Analysis of Nano Medical Foundation Models"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l0)",
+      "text": "Incremental Observation Opportunity Generation for Rolling Satell…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l1)",
+      "text": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Ret…"
+    },
+    {
+      "tag": "ARXIV CS.",
+      "col": "var(--l4)",
+      "text": "MateriAl: A virtual characterization engineer for short fiber-rei…"
+    },
+    {
+      "tag": "TECHCRUNC",
+      "col": "var(--l1)",
+      "text": "2026 was the year AI pace-quitting became a thing"
+    },
+    {
       "tag": "404 MEDIA",
       "col": "var(--l4)",
       "text": "Christmas Open Thread: What Is Your Family Using AI For?"
-    },
-    {
-      "tag": "SIMON WIL",
-      "col": "var(--l2)",
-      "text": "Pelican brass band Christmas carols"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "The best Boxing Day tech deals at Amazon UK, Argos, Currys, Very,…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Japanese residents sue over 170-foot-tall data center in neighbor…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l2)",
-      "text": "Streamer clones unreleased indie game with Claude in 20 minutes, …"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very g…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l0)",
-      "text": "Jensen Huang and the dark side of the founder myth"
-    },
-    {
-      "tag": "SIMON WIL",
-      "col": "var(--l2)",
-      "text": "How I build and release Datasette plugins (Datasette Advent Day 2…"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "(Why) Are AI Models Dishonest?"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "Production Engineering Benchmark (PEB): Grading AI Agents on Live…"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Ac…"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus …"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "Rethinking Abstraction in AI"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large…"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "votes": "238",
-      "comments": "92",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "votes": "32",
+      "comments": "25",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "votes": "52",
-      "comments": "10",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "votes": "323",
+      "comments": "117",
       "time": "近期"
     },
     {
@@ -1724,17 +2088,26 @@
       "badge": "pb-hn",
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "votes": "66",
-      "comments": "0",
+      "votes": "150",
+      "comments": "13",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "votes": "51",
-      "comments": "6",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "votes": "145",
+      "comments": "75",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "votes": "147",
+      "comments": "94",
       "time": "近期"
     },
     {
@@ -1742,17 +2115,8 @@
       "badge": "pb-hn",
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
-      "votes": "537",
-      "comments": "180",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "votes": "222",
-      "comments": "156",
+      "votes": "610",
+      "comments": "198",
       "time": "近期"
     }
   ]
