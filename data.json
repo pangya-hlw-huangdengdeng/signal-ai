@@ -1,13 +1,104 @@
 {
-  "updated_at": "2026-12-27T04:51:35.391045+00:00",
-  "article_count": 109,
+  "updated_at": "2026-12-27T12:50:08.309198+00:00",
+  "article_count": 100,
   "articles": {
+    "a239c3e07": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+      "src": "Tom's Hardware",
+      "time": "10分钟前",
+      "published_ts": 1798375200,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "tags": [],
+      "body": "<p>MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a2cbec3dc": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+      "src": "Tom's Hardware",
+      "time": "50分钟前",
+      "published_ts": 1798372800,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+      "tags": [],
+      "body": "<p>The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "adc0328d5": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "Endings and Beginnings",
+      "src": "Simon Willison",
+      "time": "55分钟前",
+      "published_ts": 1798372444,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "tags": [],
+      "body": "<p>Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a5546fc30": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade engine shades 3D scenes with tiny 10,000-weight neural networks",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1798370400,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks",
+      "tags": [],
+      "body": "<p>Game dev shows off a neural path tracing renderer running a full scene at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks for shading</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a13a747e2": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "src": "Wired",
+      "time": "1小时前",
+      "published_ts": 1798369200,
+      "heat": "16.5K",
+      "views": "16.5K",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "tags": [],
+      "body": "<p>Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a9b0a782c": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "src": "Wired",
+      "time": "2小时前",
+      "published_ts": 1798367400,
+      "heat": "14.5K",
+      "views": "16.5K",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "tags": [],
+      "body": "<p>After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "adaea66c4": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "src": "Simon Willison",
+      "time": "2小时前",
+      "published_ts": 1798365956,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "tags": [],
+      "body": "<p>My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "ac5aba944": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "src": "Latent Space",
-      "time": "5小时前",
+      "time": "13小时前",
       "published_ts": 1798328660,
       "heat": "19.5K",
       "views": "19.5K",
@@ -20,7 +111,7 @@
       "cat": "L4 · 交互Agent",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "src": "TechCrunch AI",
-      "time": "7小时前",
+      "time": "15小时前",
       "published_ts": 1798320632,
       "heat": "27.0K",
       "views": "27.0K",
@@ -33,7 +124,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "src": "TechCrunch AI",
-      "time": "10小时前",
+      "time": "18小时前",
       "published_ts": 1798309512,
       "heat": "23.8K",
       "views": "27.0K",
@@ -41,38 +132,12 @@
       "tags": [],
       "body": "<p>While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a727bbcba": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
-      "src": "Tom's Hardware",
-      "time": "11小时前",
-      "published_ts": 1798306200,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
-      "tags": [],
-      "body": "<p>Thermalright's latest accessory combines an adjustable GPU support bracket with a customizable display that can show system stats, images, and GIFs.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "abb6647c5": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
-      "src": "Tom's Hardware",
-      "time": "11小时前",
-      "published_ts": 1798304400,
-      "heat": "11.4K",
-      "views": "13.2K",
-      "url": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
-      "tags": [],
-      "body": "<p>Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well as a built-in OLED screen for adjusting settings without G Hub and up to an 8,000 Hz polling rate. But it's still a mainstream keyboard, and it's on the pricey side.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a1b330fc4": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
       "src": "IEEE Spectrum",
-      "time": "13小时前",
+      "time": "21小时前",
       "published_ts": 1798297202,
       "heat": "15.0K",
       "views": "15.0K",
@@ -85,9 +150,9 @@
       "cat": "L4 · 交互Agent",
       "title": "One company says Congress just gave it a green light for deep-sea mining",
       "src": "The Verge",
-      "time": "15小时前",
+      "time": "23小时前",
       "published_ts": 1798290000,
-      "heat": "24.0K",
+      "heat": "21.1K",
       "views": "24.0K",
       "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
       "tags": [],
@@ -98,10 +163,10 @@
       "cat": "L2 · 基础模型",
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "src": "Wired",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1798281000,
-      "heat": "16.5K",
-      "views": "16.5K",
+      "heat": "12.5K",
+      "views": "14.5K",
       "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
       "tags": [],
       "body": "<p>Level up your AI interactions, even if you’re not on a paid Gemini plan.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -111,10 +176,10 @@
       "cat": "L5 · 生态商业",
       "title": "You’ll Need to Update Your Phone More Often Now",
       "src": "Wired",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1798279200,
-      "heat": "14.5K",
-      "views": "16.5K",
+      "heat": "10.6K",
+      "views": "12.5K",
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "tags": [],
       "body": "<p>Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -124,169 +189,13 @@
       "cat": "L3 · 推理工程",
       "title": "Quoting Sholto Douglas, Anthropic",
       "src": "Simon Willison",
-      "time": "23小时前",
+      "time": "1天前",
       "published_ts": 1798261847,
-      "heat": "15.0K",
-      "views": "15.0K",
+      "heat": "9.6K",
+      "views": "11.4K",
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "tags": [],
       "body": "<p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-com</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a1f2d9503": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
-      "src": "arXiv cs.LG",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "15.0K",
-      "views": "15.0K",
-      "url": "https://arxiv.org/abs/2612.39772",
-      "tags": [],
-      "body": "<p>arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a136bb171": {
-      "layer": "l5",
-      "cat": "L5 · 生态商业",
-      "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
-      "src": "arXiv cs.LG",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://arxiv.org/abs/2612.39812",
-      "tags": [],
-      "body": "<p>arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution (FOD) is crucial in clinical practice. Existing learning-based methods enable such FOD angular super resolution task but ignore the spherical-native geometry of FOD. To address this, we</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "afef21776": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
-      "src": "arXiv cs.LG",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "11.4K",
-      "views": "13.2K",
-      "url": "https://arxiv.org/abs/2612.39832",
-      "tags": [],
-      "body": "<p>arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a32482a95": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
-      "src": "arXiv cs.LG",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://arxiv.org/abs/2612.39875",
-      "tags": [],
-      "body": "<p>arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the extended-magnetohydrodynamics equations solved by the fusion code NIMROD, with one small Fourier neural operator (FNO) block per governing equation. For 3D data, the spectral weights of </p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ace218dee": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Learning with Erasures",
-      "src": "arXiv cs.LG",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "7.8K",
-      "views": "9.6K",
-      "url": "https://arxiv.org/abs/2612.39885",
-      "tags": [],
-      "body": "<p>arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with probability $q$, and the goal is to predict on fully observed inputs. Which concept classes can be learned from polynomially many such samples, and which admit polynomial-time algor</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "aa75ecf9e": {
-      "layer": "l3",
-      "cat": "L3 · 推理工程",
-      "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
-      "src": "arXiv cs.LG",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://arxiv.org/abs/2612.39913",
-      "tags": [],
-      "body": "<p>arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can d</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "abe09ad41": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "src": "arXiv cs.AI",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "15.0K",
-      "views": "15.0K",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "tags": [],
-      "body": "<p>arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ad92c07d8": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Safe Automated Research",
-      "src": "arXiv cs.AI",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "tags": [],
-      "body": "<p>arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. Th</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a79086525": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "src": "arXiv cs.AI",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "11.4K",
-      "views": "13.2K",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "tags": [],
-      "body": "<p>arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, par</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "afaa55eb0": {
-      "layer": "l0",
-      "cat": "L0 · 领袖观点",
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "src": "arXiv cs.AI",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "tags": [],
-      "body": "<p>arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependen</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "aab067911": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "src": "arXiv cs.AI",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "7.8K",
-      "views": "9.6K",
-      "url": "https://arxiv.org/abs/2612.39836",
-      "tags": [],
-      "body": "<p>arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "ad60c8bb0": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "src": "arXiv cs.AI",
-      "time": "23小时前",
-      "published_ts": 1798261200,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "tags": [],
-      "body": "<p>arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by present</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "ac10312c1": {
       "layer": "l1",
@@ -321,8 +230,8 @@
       "src": "Simon Willison",
       "time": "1天前",
       "published_ts": 1798213533,
-      "heat": "13.2K",
-      "views": "15.0K",
+      "heat": "7.8K",
+      "views": "9.6K",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "tags": [],
       "body": "<p>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -334,8 +243,8 @@
       "src": "The Verge",
       "time": "1天前",
       "published_ts": 1798203600,
-      "heat": "18.2K",
-      "views": "21.1K",
+      "heat": "15.4K",
+      "views": "18.2K",
       "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
       "tags": [],
       "body": "<p>I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -345,10 +254,10 @@
       "cat": "L0 · 领袖观点",
       "title": "Jensen Huang and the dark side of the founder myth",
       "src": "The Verge",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798200000,
-      "heat": "15.4K",
-      "views": "18.2K",
+      "heat": "12.5K",
+      "views": "15.4K",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "tags": [],
       "body": "<p>It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -358,10 +267,10 @@
       "cat": "L2 · 基础模型",
       "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
       "src": "Simon Willison",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798198314,
-      "heat": "11.4K",
-      "views": "13.2K",
+      "heat": "6.0K",
+      "views": "7.8K",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "tags": [],
       "body": "<p>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Dat</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -378,19 +287,6 @@
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
       "tags": [],
       "body": "<p>These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a5faa171f": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "src": "The Verge",
-      "time": "2天前",
-      "published_ts": 1798135200,
-      "heat": "9.6K",
-      "views": "12.5K",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "tags": [],
-      "body": "<p>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "ac7f5bc5c": {
       "layer": "l4",
@@ -436,10 +332,10 @@
       "cat": "L5 · 生态商业",
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "src": "Wired",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798110000,
-      "heat": "12.5K",
-      "views": "14.5K",
+      "heat": "8.6K",
+      "views": "10.6K",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
       "tags": [],
       "body": "<p>A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -449,10 +345,10 @@
       "cat": "L1 · 算力硬件",
       "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
       "src": "Wired",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798110000,
-      "heat": "10.6K",
-      "views": "12.5K",
+      "heat": "6.6K",
+      "views": "8.6K",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
       "tags": [],
       "body": "<p>This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -462,7 +358,7 @@
       "cat": "L2 · 基础模型",
       "title": "AI is giving people an extreme case of future shock",
       "src": "MIT Tech Review",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798106400,
       "heat": "22.5K",
       "views": "22.5K",
@@ -475,7 +371,7 @@
       "cat": "L4 · 交互Agent",
       "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
       "src": "Latent Space",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798099745,
       "heat": "14.8K",
       "views": "17.2K",
@@ -514,7 +410,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
       "src": "IEEE Spectrum",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1798028265,
       "heat": "13.2K",
       "views": "15.0K",
@@ -522,25 +418,12 @@
       "tags": [],
       "body": "<p>This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequ</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a809763d0": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "src": "Wired",
-      "time": "3天前",
-      "published_ts": 1798021800,
-      "heat": "8.6K",
-      "views": "10.6K",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "tags": [],
-      "body": "<p>The conversation around artificial intelligence and higher education shouldn’t just be about cheating.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a9abd08a8": {
       "layer": "l0",
       "cat": "L0 · 领袖观点",
       "title": "[AINews] The $100M market for your company's data",
       "src": "Latent Space",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1798011851,
       "heat": "10.1K",
       "views": "12.5K",
@@ -657,7 +540,7 @@
       "cat": "L2 · 基础模型",
       "title": "An update on OpenAI’s approach to safety cases",
       "src": "OpenAI Blog",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1797940800,
       "heat": "28.8K",
       "views": "34.2K",
@@ -670,7 +553,7 @@
       "cat": "L5 · 生态商业",
       "title": "AI in science: 5 existential questions, answered",
       "src": "MIT Tech Review",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1797933600,
       "heat": "14.4K",
       "views": "17.1K",
@@ -839,7 +722,7 @@
       "cat": "L5 · 生态商业",
       "title": "These 10 charts show what changed in AI in 2026",
       "src": "MIT Tech Review",
-      "time": "9天前",
+      "time": "10天前",
       "published_ts": 1797500409,
       "heat": "9.0K",
       "views": "11.7K",
@@ -865,7 +748,7 @@
       "cat": "L3 · 推理工程",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "src": "Interconnects",
-      "time": "11天前",
+      "time": "12天前",
       "published_ts": 1797336171,
       "heat": "15.8K",
       "views": "18.0K",
@@ -917,7 +800,7 @@
       "cat": "L3 · 推理工程",
       "title": "How US and Chinese LLMs Build on Each Other",
       "src": "Ahead of AI",
-      "time": "14天前",
+      "time": "15天前",
       "published_ts": 1797078088,
       "heat": "9.6K",
       "views": "11.4K",
@@ -1073,7 +956,7 @@
       "cat": "L3 · 推理工程",
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "src": "Ahead of AI",
-      "time": "41天前",
+      "time": "42天前",
       "published_ts": 1794744637,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1086,7 +969,7 @@
       "cat": "L3 · 推理工程",
       "title": "Building Reasoning Models from the Ground Up: A Full Video Course",
       "src": "Ahead of AI",
-      "time": "63天前",
+      "time": "64天前",
       "published_ts": 1792840472,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1190,7 +1073,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
       "src": "SemiAnalysis",
-      "time": "474天前",
+      "time": "475天前",
       "published_ts": 1757325297,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1216,7 +1099,7 @@
       "cat": "L1 · 算力硬件",
       "title": "H100 vs GB200 NVL72 Training Benchmarks – Power, TCO, and Reliability Analysis, Software Improvement Over Time",
       "src": "SemiAnalysis",
-      "time": "493天前",
+      "time": "494天前",
       "published_ts": 1755665795,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1421,37 +1304,14 @@
     }
   },
   "by_layer": {
-    "l4": [
-      "ac5aba944",
-      "aff33c426",
-      "a7cb9e258",
-      "ad2821066",
-      "ad60c8bb0",
-      "a4f5bbf04",
-      "a187d9c29",
-      "a0d675fa3",
-      "ac7f5bc5c",
-      "ac2339f83",
-      "a250c07cd",
-      "a1e97ca8c",
-      "acf57262d",
-      "a2b7f042f",
-      "a8bb01615",
-      "a13df3c27",
-      "a7c9f6ebb",
-      "ad01feb8a"
-    ],
     "l1": [
-      "a727bbcba",
-      "abb6647c5",
+      "a239c3e07",
+      "a2cbec3dc",
+      "a5546fc30",
       "a1b330fc4",
-      "ad92c07d8",
-      "aab067911",
       "ac10312c1",
-      "a5faa171f",
       "aefd52ec1",
       "a539100b2",
-      "a809763d0",
       "a8b6cc048",
       "acad7f3a6",
       "a2309be85",
@@ -1467,14 +1327,30 @@
       "a5236c597",
       "a2ae2603b"
     ],
+    "l4": [
+      "adc0328d5",
+      "a13a747e2",
+      "ac5aba944",
+      "aff33c426",
+      "a7cb9e258",
+      "ad2821066",
+      "a4f5bbf04",
+      "a187d9c29",
+      "a0d675fa3",
+      "ac7f5bc5c",
+      "ac2339f83",
+      "a250c07cd",
+      "a1e97ca8c",
+      "acf57262d",
+      "a2b7f042f",
+      "a8bb01615",
+      "a13df3c27",
+      "a7c9f6ebb",
+      "ad01feb8a"
+    ],
     "l2": [
+      "a9b0a782c",
       "a399d873f",
-      "a1f2d9503",
-      "afef21776",
-      "a32482a95",
-      "ace218dee",
-      "abe09ad41",
-      "a79086525",
       "a21c6f114",
       "a88d4e165",
       "ab84e3860",
@@ -1501,32 +1377,8 @@
       "ab3119897",
       "af0f189d1"
     ],
-    "l5": [
-      "a4b47899a",
-      "a136bb171",
-      "a8f5b3ffb",
-      "ae24a3f7c",
-      "a4cc89a67",
-      "a7dd0269e",
-      "a06e9bcbc",
-      "ae0e2a073",
-      "a06a7fd9b",
-      "a0e5d4f3d"
-    ],
-    "l3": [
-      "a7691c09b",
-      "aa75ecf9e",
-      "aab4ee631",
-      "a6898f0aa",
-      "aaa079ac0",
-      "a9e2dc479",
-      "a9d50b285",
-      "ab8a34c17",
-      "af3704f49",
-      "a28f84720"
-    ],
     "l0": [
-      "afaa55eb0",
+      "adaea66c4",
       "a6b2f9705",
       "a9abd08a8",
       "a7cc3f220",
@@ -1541,14 +1393,36 @@
       "a253e0446",
       "a9173515c",
       "abcb7b0c4"
+    ],
+    "l5": [
+      "a4b47899a",
+      "a8f5b3ffb",
+      "ae24a3f7c",
+      "a4cc89a67",
+      "a7dd0269e",
+      "a06e9bcbc",
+      "ae0e2a073",
+      "a06a7fd9b",
+      "a0e5d4f3d"
+    ],
+    "l3": [
+      "a7691c09b",
+      "aab4ee631",
+      "a6898f0aa",
+      "aaa079ac0",
+      "a9e2dc479",
+      "a9d50b285",
+      "ab8a34c17",
+      "af3704f49",
+      "a28f84720"
     ]
   },
   "top5": [
-    "ac5aba944",
-    "aff33c426",
-    "a7cb9e258",
-    "a727bbcba",
-    "abb6647c5"
+    "a239c3e07",
+    "a2cbec3dc",
+    "adc0328d5",
+    "a5546fc30",
+    "a13a747e2"
   ],
   "layers": [
     {
@@ -1556,12 +1430,12 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
+        25,
         21,
-        39,
-        36,
+        32,
         9,
-        42,
-        24
+        24,
+        23
       ],
       "trend": [
         20,
@@ -1578,12 +1452,12 @@
       "num": "LAYER 1",
       "name": "算力硬件",
       "vals": [
-        20,
-        16,
-        11,
+        27,
+        28,
+        10,
         7,
-        25,
-        21
+        24,
+        20
       ],
       "trend": [
         20,
@@ -1600,12 +1474,12 @@
       "num": "LAYER 4",
       "name": "交互Agent",
       "vals": [
-        20,
-        10,
-        8,
-        20,
-        22,
-        18
+        13,
+        17,
+        9,
+        28,
+        16,
+        19
       ],
       "trend": [
         20,
@@ -1622,21 +1496,21 @@
       "num": "LAYER 0",
       "name": "领袖观点",
       "vals": [
-        18,
-        10,
-        6,
-        5,
+        17,
         22,
-        16
+        7,
+        5,
+        11,
+        17
       ],
       "trend": [
         20,
-        19,
-        18,
-        17,
-        16,
-        15,
-        14
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
       ]
     },
     {
@@ -1645,10 +1519,10 @@
       "name": "推理工程",
       "vals": [
         10,
-        10,
+        15,
+        18,
+        8,
         17,
-        5,
-        20,
         14
       ],
       "trend": [
@@ -1666,12 +1540,12 @@
       "num": "LAYER 5",
       "name": "生态商业",
       "vals": [
-        10,
-        17,
+        14,
+        11,
         5,
         5,
-        10,
-        10
+        15,
+        22
       ],
       "trend": [
         20,
@@ -1686,6 +1560,41 @@
   ],
   "ticker": [
     {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Chinese MiniMax AI model designed a 55nm AI accelerator with Chin…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage u…"
+    },
+    {
+      "tag": "SIMON WIL",
+      "col": "var(--l4)",
+      "text": "Endings and Beginnings"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 …"
+    },
+    {
+      "tag": "WIRED",
+      "col": "var(--l4)",
+      "text": "Vibe Printing Is the Future of Manufacturing"
+    },
+    {
+      "tag": "WIRED",
+      "col": "var(--l2)",
+      "text": "It’s Official. I’m a Widget Guy Now"
+    },
+    {
+      "tag": "SIMON WIL",
+      "col": "var(--l0)",
+      "text": "You Can't Force People to Fix Things: An Interview with Colin Per…"
+    },
+    {
       "tag": "LATENT SP",
       "col": "var(--l4)",
       "text": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfir…"
@@ -1699,16 +1608,6 @@
       "tag": "TECHCRUNC",
       "col": "var(--l4)",
       "text": "Study finds AI chatbots abandon safe medical advice when users pu…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $6…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Logitech G Pro X2 Rapid review: Surprisingly refined but still ma…"
     },
     {
       "tag": "IEEE SPEC",
@@ -1729,31 +1628,6 @@
       "tag": "WIRED",
       "col": "var(--l5)",
       "text": "You’ll Need to Update Your Phone More Often Now"
-    },
-    {
-      "tag": "SIMON WIL",
-      "col": "var(--l3)",
-      "text": "Quoting Sholto Douglas, Anthropic"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "Linear-Attention Transformers Are Turing Complete: A Machine-Chec…"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l5)",
-      "text": "Neural Fiber Operators: Learning on Antipodally Symmetric Spheric…"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "A Randomized Sketching Framework for Weak-Form PDE Identification…"
-    },
-    {
-      "tag": "ARXIV CS.",
-      "col": "var(--l2)",
-      "text": "Quantized Tensor-Train Compressed Neural Operators for 3D Extende…"
     }
   ],
   "community": [
@@ -1762,26 +1636,26 @@
       "badge": "pb-hn",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "votes": "885",
-      "comments": "365",
+      "votes": "1,080",
+      "comments": "422",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-      "votes": "140",
-      "comments": "33",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "votes": "160",
+      "comments": "108",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "votes": "38",
-      "comments": "44",
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "votes": "71",
+      "comments": "30",
       "time": "近期"
     },
     {
@@ -1789,8 +1663,17 @@
       "badge": "pb-hn",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "votes": "322",
-      "comments": "347",
+      "votes": "417",
+      "comments": "419",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "votes": "179",
+      "comments": "42",
       "time": "近期"
     },
     {
@@ -1798,17 +1681,8 @@
       "badge": "pb-hn",
       "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
       "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-      "votes": "198",
-      "comments": "50",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "votes": "166",
-      "comments": "77",
+      "votes": "241",
+      "comments": "71",
       "time": "近期"
     }
   ]
