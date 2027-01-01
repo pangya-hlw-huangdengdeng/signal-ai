@@ -1,13 +1,65 @@
 {
-  "updated_at": "2026-12-31T23:15:34.353828+00:00",
-  "article_count": 101,
+  "updated_at": "2027-01-01T05:52:29.571353+00:00",
+  "article_count": 102,
   "articles": {
-    "af7e15273": {
+    "a95e4469d": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "src": "Latent Space",
+      "time": "3小时前",
+      "published_ts": 1798769002,
+      "heat": "19.5K",
+      "views": "19.5K",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "tags": [],
+      "body": "<p>December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "ac230f5b5": {
+      "layer": "l3",
+      "cat": "L3 · 推理工程",
+      "title": "Quoting Ben Collins",
+      "src": "Simon Willison",
+      "time": "4小时前",
+      "published_ts": 1798767552,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "tags": [],
+      "body": "<p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actu</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "add9413b3": {
+      "layer": "l3",
+      "cat": "L3 · 推理工程",
+      "title": "unkernel",
+      "src": "Simon Willison",
+      "time": "6小时前",
+      "published_ts": 1798760859,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "tags": [],
+      "body": "<p>unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls ar</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "af78d80e5": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
-      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography — US government urges immediate mitigation as Chrome and Firefox prepare to drop P-256 certificates by March 2027",
+      "title": "Grok 5 and River-1-Base",
+      "src": "Simon Willison",
+      "time": "6小时前",
+      "published_ts": 1798760016,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "tags": [],
+      "body": "<p>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a0e574645": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
       "src": "Tom's Hardware",
-      "time": "3小时前",
+      "time": "10小时前",
       "published_ts": 1798746724,
       "heat": "15.0K",
       "views": "15.0K",
@@ -20,7 +72,7 @@
       "cat": "L4 · 交互Agent",
       "title": "AI is coming up with math that even experts find strange",
       "src": "TechCrunch AI",
-      "time": "3小时前",
+      "time": "10小时前",
       "published_ts": 1798745278,
       "heat": "27.0K",
       "views": "27.0K",
@@ -33,7 +85,7 @@
       "cat": "L4 · 交互Agent",
       "title": "What made California storms bad enough to postpone the Rose Parade",
       "src": "The Verge",
-      "time": "3小时前",
+      "time": "10小时前",
       "published_ts": 1798745094,
       "heat": "24.0K",
       "views": "24.0K",
@@ -41,12 +93,12 @@
       "tags": [],
       "body": "<p>California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#823</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a7f407b61": {
+    "adbe713ea": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
-      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio",
+      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
       "src": "Tom's Hardware",
-      "time": "4小时前",
+      "time": "10小时前",
       "published_ts": 1798744032,
       "heat": "13.2K",
       "views": "15.0K",
@@ -59,7 +111,7 @@
       "cat": "L5 · 生态商业",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "src": "TechCrunch AI",
-      "time": "4小时前",
+      "time": "11小时前",
       "published_ts": 1798741800,
       "heat": "23.8K",
       "views": "27.0K",
@@ -67,12 +119,12 @@
       "tags": [],
       "body": "<p>From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a6f8fc3e6": {
+    "a636925f2": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
-      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
       "src": "Tom's Hardware",
-      "time": "5小时前",
+      "time": "12小时前",
       "published_ts": 1798738343,
       "heat": "9.6K",
       "views": "11.4K",
@@ -85,7 +137,7 @@
       "cat": "L1 · 算力硬件",
       "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
       "src": "Tom's Hardware",
-      "time": "6小时前",
+      "time": "12小时前",
       "published_ts": 1798736400,
       "heat": "7.8K",
       "views": "9.6K",
@@ -98,7 +150,7 @@
       "cat": "L1 · 算力硬件",
       "title": "2026: a year in art on The Verge",
       "src": "The Verge",
-      "time": "10小时前",
+      "time": "16小时前",
       "published_ts": 1798722000,
       "heat": "21.1K",
       "views": "24.0K",
@@ -111,7 +163,7 @@
       "cat": "L0 · 领袖观点",
       "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
       "src": "Ahead of AI",
-      "time": "11小时前",
+      "time": "17小时前",
       "published_ts": 1798718774,
       "heat": "15.0K",
       "views": "15.0K",
@@ -124,7 +176,7 @@
       "cat": "L4 · 交互Agent",
       "title": "2026’s biggest power play",
       "src": "The Verge",
-      "time": "11小时前",
+      "time": "17小时前",
       "published_ts": 1798718400,
       "heat": "18.2K",
       "views": "21.1K",
@@ -137,7 +189,7 @@
       "cat": "L5 · 生态商业",
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
       "src": "Wired",
-      "time": "12小时前",
+      "time": "18小时前",
       "published_ts": 1798714800,
       "heat": "16.5K",
       "views": "16.5K",
@@ -150,7 +202,7 @@
       "cat": "L5 · 生态商业",
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
       "src": "Wired",
-      "time": "12小时前",
+      "time": "19小时前",
       "published_ts": 1798713000,
       "heat": "14.5K",
       "views": "16.5K",
@@ -163,10 +215,10 @@
       "cat": "L2 · 基础模型",
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "src": "Latent Space",
-      "time": "16小时前",
+      "time": "23小时前",
       "published_ts": 1798698829,
-      "heat": "17.2K",
-      "views": "19.5K",
+      "heat": "14.8K",
+      "views": "17.2K",
       "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
       "tags": [],
       "body": "<p>December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -178,8 +230,8 @@
       "src": "Latent Space",
       "time": "1天前",
       "published_ts": 1798670731,
-      "heat": "14.8K",
-      "views": "17.2K",
+      "heat": "12.5K",
+      "views": "14.8K",
       "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
       "tags": [],
       "body": "<p>Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -230,8 +282,8 @@
       "src": "Simon Willison",
       "time": "1天前",
       "published_ts": 1798634662,
-      "heat": "15.0K",
-      "views": "15.0K",
+      "heat": "9.6K",
+      "views": "11.4K",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "tags": [],
       "body": "<p>If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-et</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -256,8 +308,8 @@
       "src": "Latent Space",
       "time": "1天前",
       "published_ts": 1798627207,
-      "heat": "12.5K",
-      "views": "14.8K",
+      "heat": "10.1K",
+      "views": "12.5K",
       "url": "https://latent.space/p/ainews-gemini-4-breach/",
       "tags": [],
       "body": "<p>December 29, 2026 — CFP closes tomorrow!</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -267,10 +319,10 @@
       "cat": "L3 · 推理工程",
       "title": "Jarvis",
       "src": "Simon Willison",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798594091,
-      "heat": "13.2K",
-      "views": "15.0K",
+      "heat": "7.8K",
+      "views": "9.6K",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "tags": [],
       "body": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -280,7 +332,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "src": "TechCrunch AI",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798588946,
       "heat": "17.3K",
       "views": "20.5K",
@@ -293,7 +345,7 @@
       "cat": "L4 · 交互Agent",
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "src": "TechCrunch AI",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798586636,
       "heat": "14.0K",
       "views": "17.3K",
@@ -321,8 +373,8 @@
       "src": "Latent Space",
       "time": "2天前",
       "published_ts": 1798581426,
-      "heat": "10.1K",
-      "views": "12.5K",
+      "heat": "7.8K",
+      "views": "10.1K",
       "url": "https://latent.space/p/dailygram/",
       "tags": [],
       "body": "<p>You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -339,19 +391,6 @@
       "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
       "tags": [],
       "body": "<p>Four years writing every week about AI.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "adf0c493e": {
-      "layer": "l3",
-      "cat": "L3 · 推理工程",
-      "title": "Datasette video advent calendar retrospective",
-      "src": "Simon Willison",
-      "time": "2天前",
-      "published_ts": 1798575875,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "tags": [],
-      "body": "<p>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Usi</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a8b4e2bf1": {
       "layer": "l0",
@@ -431,19 +470,6 @@
       "tags": [],
       "body": "<p>Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a473d59f3": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-      "src": "Latent Space",
-      "time": "2天前",
-      "published_ts": 1798525640,
-      "heat": "7.8K",
-      "views": "10.1K",
-      "url": "https://latent.space/p/ainews-declaude/",
-      "tags": [],
-      "body": "<p>December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a4e98d945": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
@@ -495,19 +521,6 @@
       "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
       "tags": [],
       "body": "<p>In 2026, AI came for the mathematicians, raising the question: Is anyone safe?</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "adc0328d5": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Endings and Beginnings",
-      "src": "Simon Willison",
-      "time": "4天前",
-      "published_ts": 1798372444,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "tags": [],
-      "body": "<p>Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a1b330fc4": {
       "layer": "l1",
@@ -566,7 +579,7 @@
       "cat": "L2 · 基础模型",
       "title": "How we’re partnering with Japan’s creative community to build AI responsibly",
       "src": "Google AI Blog",
-      "time": "8天前",
+      "time": "9天前",
       "published_ts": 1797991200,
       "heat": "17.9K",
       "views": "22.1K",
@@ -579,7 +592,7 @@
       "cat": "L2 · 基础模型",
       "title": "Animating worlds",
       "src": "OpenAI Blog",
-      "time": "8天前",
+      "time": "9天前",
       "published_ts": 1797984000,
       "heat": "45.0K",
       "views": "45.0K",
@@ -592,7 +605,7 @@
       "cat": "L4 · 交互Agent",
       "title": "A Sonnet for Another Machine",
       "src": "OpenAI Blog",
-      "time": "8天前",
+      "time": "9天前",
       "published_ts": 1797984000,
       "heat": "39.6K",
       "views": "45.0K",
@@ -657,7 +670,7 @@
       "cat": "L2 · 基础模型",
       "title": "Opening an OpenAI Office in Canada",
       "src": "OpenAI Blog",
-      "time": "9天前",
+      "time": "10天前",
       "published_ts": 1797897600,
       "heat": "23.4K",
       "views": "28.8K",
@@ -930,7 +943,7 @@
       "cat": "L1 · 算力硬件",
       "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
       "src": "NVIDIA Blog",
-      "time": "27天前",
+      "time": "28天前",
       "published_ts": 1796341986,
       "heat": "15.0K",
       "views": "19.5K",
@@ -995,7 +1008,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Harness Engineering for Self-Improvement",
       "src": "Lilian Weng",
-      "time": "180天前",
+      "time": "181天前",
       "published_ts": 1783123200,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1008,7 +1021,7 @@
       "cat": "L2 · 基础模型",
       "title": "Scaling Laws, Carefully",
       "src": "Lilian Weng",
-      "time": "190天前",
+      "time": "191天前",
       "published_ts": 1782259200,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1021,7 +1034,7 @@
       "cat": "L0 · 领袖观点",
       "title": "After Orthogonality: Virtue-Ethical Agency and AI Alignment",
       "src": "The Gradient",
-      "time": "315天前",
+      "time": "316天前",
       "published_ts": 1771457152,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1112,7 +1125,7 @@
       "cat": "L1 · 算力硬件",
       "title": "H100 vs GB200 NVL72 Training Benchmarks – Power, TCO, and Reliability Analysis, Software Improvement Over Time",
       "src": "SemiAnalysis",
-      "time": "498天前",
+      "time": "499天前",
       "published_ts": 1755665795,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1125,7 +1138,7 @@
       "cat": "L2 · 基础模型",
       "title": "GPT-5 Set the Stage for Ad Monetization and the SuperApp",
       "src": "SemiAnalysis",
-      "time": "505天前",
+      "time": "506天前",
       "published_ts": 1755044834,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1151,7 +1164,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Why We Think",
       "src": "Lilian Weng",
-      "time": "609天前",
+      "time": "610天前",
       "published_ts": 1746057600,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1164,7 +1177,7 @@
       "cat": "L2 · 基础模型",
       "title": "Common pitfalls when building generative AI applications",
       "src": "Chip Huyen",
-      "time": "714天前",
+      "time": "715天前",
       "published_ts": 1736985600,
       "heat": "15.0K",
       "views": "15.0K",
@@ -1177,7 +1190,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Agents",
       "src": "Chip Huyen",
-      "time": "723天前",
+      "time": "724天前",
       "published_ts": 1736208000,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1190,7 +1203,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Reward Hacking in Reinforcement Learning",
       "src": "Lilian Weng",
-      "time": "763天前",
+      "time": "764天前",
       "published_ts": 1732752000,
       "heat": "9.6K",
       "views": "11.4K",
@@ -1242,7 +1255,7 @@
       "cat": "L3 · 推理工程",
       "title": "Building A Generative AI Platform",
       "src": "Chip Huyen",
-      "time": "889天前",
+      "time": "890天前",
       "published_ts": 1721865600,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1255,7 +1268,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Extrinsic Hallucinations in LLMs",
       "src": "Lilian Weng",
-      "time": "907天前",
+      "time": "908天前",
       "published_ts": 1720310400,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1281,7 +1294,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Diffusion Models for Video Generation",
       "src": "Lilian Weng",
-      "time": "993天前",
+      "time": "994天前",
       "published_ts": 1712880000,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1294,7 +1307,7 @@
       "cat": "L0 · 领袖观点",
       "title": "What I learned from looking at 900 most popular open source AI tools",
       "src": "Chip Huyen",
-      "time": "1022天前",
+      "time": "1023天前",
       "published_ts": 1710374400,
       "heat": "7.8K",
       "views": "9.6K",
@@ -1307,7 +1320,7 @@
       "cat": "L2 · 基础模型",
       "title": "Predictive Human Preference: From Model Ranking to Model Routing",
       "src": "Chip Huyen",
-      "time": "1037天前",
+      "time": "1038天前",
       "published_ts": 1709078400,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1317,9 +1330,50 @@
     }
   },
   "by_layer": {
+    "l2": [
+      "a95e4469d",
+      "a636925f2",
+      "a508fd2d8",
+      "a33a024cc",
+      "a95c9b2c9",
+      "abf690634",
+      "a8cfbdb18",
+      "a4a80bccb",
+      "a5a9babf9",
+      "a5e32ba9d",
+      "a833ea805",
+      "a302b118c",
+      "a54e74f7d",
+      "a51342952",
+      "aa4ec8c8a",
+      "a9a9a152a",
+      "a90cb0e1d",
+      "a79295aa2",
+      "a0a1d98c2",
+      "ac9f53313",
+      "a95a70797",
+      "a0c4ebb65",
+      "a0b43a2bc",
+      "ab3119897",
+      "af0f189d1"
+    ],
+    "l3": [
+      "ac230f5b5",
+      "add9413b3",
+      "ad7af672e",
+      "aeeefcce8",
+      "aab4ee631",
+      "a6898f0aa",
+      "aaa079ac0",
+      "a9e2dc479",
+      "a9d50b285",
+      "ab8a34c17",
+      "a28f84720"
+    ],
     "l1": [
-      "af7e15273",
-      "a7f407b61",
+      "af78d80e5",
+      "a0e574645",
+      "adbe713ea",
       "a33f337f9",
       "aaffb2705",
       "a70928347",
@@ -1353,7 +1407,6 @@
       "abe9b665e",
       "af7e1727d",
       "a4e98d945",
-      "adc0328d5",
       "a4f5bbf04",
       "a1e97ca8c",
       "a2b7f042f",
@@ -1371,33 +1424,6 @@
       "ae0e2a073",
       "a06a7fd9b",
       "a0e5d4f3d"
-    ],
-    "l2": [
-      "a6f8fc3e6",
-      "a508fd2d8",
-      "a33a024cc",
-      "a95c9b2c9",
-      "a473d59f3",
-      "abf690634",
-      "a8cfbdb18",
-      "a4a80bccb",
-      "a5a9babf9",
-      "a5e32ba9d",
-      "a833ea805",
-      "a302b118c",
-      "a54e74f7d",
-      "a51342952",
-      "aa4ec8c8a",
-      "a9a9a152a",
-      "a90cb0e1d",
-      "a79295aa2",
-      "a0a1d98c2",
-      "ac9f53313",
-      "a95a70797",
-      "a0c4ebb65",
-      "a0b43a2bc",
-      "ab3119897",
-      "af0f189d1"
     ],
     "l0": [
       "a43fc46b1",
@@ -1417,26 +1443,14 @@
       "a253e0446",
       "a9173515c",
       "abcb7b0c4"
-    ],
-    "l3": [
-      "ad7af672e",
-      "aeeefcce8",
-      "adf0c493e",
-      "aab4ee631",
-      "a6898f0aa",
-      "aaa079ac0",
-      "a9e2dc479",
-      "a9d50b285",
-      "ab8a34c17",
-      "a28f84720"
     ]
   },
   "top5": [
-    "af7e15273",
-    "a702611da",
-    "a18600cc7",
-    "a7f407b61",
-    "a713f4681"
+    "a95e4469d",
+    "ac230f5b5",
+    "add9413b3",
+    "af78d80e5",
+    "a0e574645"
   ],
   "layers": [
     {
@@ -1444,11 +1458,11 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        27,
-        31,
-        33,
+        28,
+        26,
+        9,
         8,
-        32,
+        33,
         22
       ],
       "trend": [
@@ -1466,12 +1480,12 @@
       "num": "LAYER 1",
       "name": "算力硬件",
       "vals": [
+        22,
         18,
+        12,
+        8,
         34,
-        11,
-        7,
-        23,
-        21
+        22
       ],
       "trend": [
         20,
@@ -1484,37 +1498,15 @@
       ]
     },
     {
-      "id": "l3",
-      "num": "LAYER 3",
-      "name": "推理工程",
-      "vals": [
-        10,
-        18,
-        16,
-        5,
-        15,
-        14
-      ],
-      "trend": [
-        20,
-        19,
-        18,
-        17,
-        16,
-        15,
-        14
-      ]
-    },
-    {
       "id": "l0",
       "num": "LAYER 0",
       "name": "领袖观点",
       "vals": [
-        10,
-        14,
+        20,
+        18,
         8,
         5,
-        20,
+        30,
         18
       ],
       "trend": [
@@ -1533,20 +1525,42 @@
       "name": "交互Agent",
       "vals": [
         10,
-        10,
-        7,
-        5,
-        25,
-        17
+        18,
+        6,
+        21,
+        15,
+        16
       ],
       "trend": [
         20,
+        19,
+        18,
+        17,
+        16,
+        15,
+        14
+      ]
+    },
+    {
+      "id": "l3",
+      "num": "LAYER 3",
+      "name": "推理工程",
+      "vals": [
+        10,
+        16,
+        17,
+        5,
+        10,
+        15
+      ],
+      "trend": [
         20,
-        20,
-        20,
-        20,
-        20,
-        20
+        19,
+        18,
+        17,
+        16,
+        15,
+        14
       ]
     },
     {
@@ -1554,12 +1568,12 @@
       "num": "LAYER 5",
       "name": "生态商业",
       "vals": [
-        11,
+        10,
         10,
         5,
         5,
-        10,
-        18
+        15,
+        17
       ],
       "trend": [
         20,
@@ -1573,6 +1587,26 @@
     }
   ],
   "ticker": [
+    {
+      "tag": "LATENT SP",
+      "col": "var(--l2)",
+      "text": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #…"
+    },
+    {
+      "tag": "SIMON WIL",
+      "col": "var(--l3)",
+      "text": "Quoting Ben Collins"
+    },
+    {
+      "tag": "SIMON WIL",
+      "col": "var(--l3)",
+      "text": "unkernel"
+    },
+    {
+      "tag": "SIMON WIL",
+      "col": "var(--l1)",
+      "text": "Grok 5 and River-1-Base"
+    },
     {
       "tag": "TOM'S HAR",
       "col": "var(--l1)",
@@ -1622,45 +1656,25 @@
       "tag": "THE VERGE",
       "col": "var(--l4)",
       "text": "2026’s biggest power play"
-    },
-    {
-      "tag": "WIRED",
-      "col": "var(--l5)",
-      "text": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons"
-    },
-    {
-      "tag": "WIRED",
-      "col": "var(--l5)",
-      "text": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical S…"
-    },
-    {
-      "tag": "LATENT SP",
-      "col": "var(--l2)",
-      "text": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model):…"
-    },
-    {
-      "tag": "LATENT SP",
-      "col": "var(--l0)",
-      "text": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, …"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "votes": "545",
-      "comments": "520",
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "votes": "40",
+      "comments": "15",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "votes": "43",
-      "comments": "17",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "votes": "792",
+      "comments": "599",
       "time": "近期"
     },
     {
@@ -1668,35 +1682,35 @@
       "badge": "pb-hn",
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
-      "votes": "484",
-      "comments": "343",
+      "votes": "864",
+      "comments": "615",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "votes": "1,239",
-      "comments": "440",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "votes": "167",
+      "comments": "117",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "votes": "217",
-      "comments": "91",
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "votes": "73",
+      "comments": "76",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "votes": "234",
-      "comments": "143",
+      "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
+      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
+      "votes": "7",
+      "comments": "1",
       "time": "近期"
     }
   ]
