@@ -1,13 +1,104 @@
 {
-  "updated_at": "2027-01-01T05:52:29.571353+00:00",
-  "article_count": 102,
+  "updated_at": "2027-01-01T14:41:14.083470+00:00",
+  "article_count": 103,
   "articles": {
+    "a6bfa1660": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Startup's free DLSS rival brings AI upscaling and ray reconstruction to Nvidia, AMD, and Intel GPUs — claims up to 30% speed lead over Nvidia, but only at native 4K",
+      "src": "Tom's Hardware",
+      "time": "41分钟前",
+      "published_ts": 1798812000,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/pc-components/gpus/startups-free-dlss-rival-brings-ai-upscaling-and-ray-reconstruction-to-nvidia-amd-and-intel-gpus-claims-up-to-30-percent-speed-lead-over-nvidia-but-only-at-native-4k",
+      "tags": [],
+      "body": "<p>Apex Compute adds Super Resolution and Ray Reconstruction to its free DLSS alternative for Nvidia, AMD, and Intel GPUs.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "aa8d368a2": {
+      "layer": "l5",
+      "cat": "L5 · 生态商业",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "src": "The Verge",
+      "time": "41分钟前",
+      "published_ts": 1798812000,
+      "heat": "24.0K",
+      "views": "24.0K",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "tags": [],
+      "body": "<p>The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a575ea673": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Invisible 1-pixel image triggers credit card skimmer hidden inside a fake CSS font — disguised JavaScript steals details while allowing the purchase to go through",
+      "src": "Tom's Hardware",
+      "time": "51分钟前",
+      "published_ts": 1798811400,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/malicious-1-pixel-image-on-checkout-page-triggers-credit-card-skimmer-disguised-javascript-steals-details-while-allowing-the-purchase-to-go-through",
+      "tags": [],
+      "body": "<p>These aren't new methods of stealing personal data, but they're still subtle and effective.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a5de21a92": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Ethereum Foundation researcher warns crypto privacy pools with half a billion dollars are 'ticking time bombs' — claims pools could be drained in days, BN254 hashing 'cooked, even burnt to a crisp'",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1798809600,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ethereum-foundation-researcher-warns-crypto-privacy-pools-with-half-a-billion-dollars-are-ticking-time-bombs-claims-pools-could-be-drained-in-days-bn254-hashing-cooked-even-burnt-to-a-crisp",
+      "tags": [],
+      "body": "<p>Ethereum developer advises users of Tornado Cash, Railgun, and Privacy Pools to withdraw their funds — BN254 hashing \"cooked, even burnt to a crisp.\"</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "af451b211": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1798808400,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+      "tags": [],
+      "body": "<p>A modded GeForce RTX 2080 Ti now packs 22GB of VRAM, beating the GeForce RTX 5080, and matches the GeForce RTX 5060 Ti's 4,608 CUDA cores.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a0a32458f": {
+      "layer": "l4",
+      "cat": "L4 · 交互Agent",
+      "title": "Meet the new tech laws of 2027",
+      "src": "The Verge",
+      "time": "1小时前",
+      "published_ts": 1798808400,
+      "heat": "21.1K",
+      "views": "24.0K",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "tags": [],
+      "body": "<p>As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a946a2df0": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "What to expect at CES 2027",
+      "src": "The Verge",
+      "time": "1小时前",
+      "published_ts": 1798808400,
+      "heat": "18.2K",
+      "views": "21.1K",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "tags": [],
+      "body": "<p>The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a95e4469d": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
       "src": "Latent Space",
-      "time": "3小时前",
+      "time": "12小时前",
       "published_ts": 1798769002,
       "heat": "19.5K",
       "views": "19.5K",
@@ -20,7 +111,7 @@
       "cat": "L3 · 推理工程",
       "title": "Quoting Ben Collins",
       "src": "Simon Willison",
-      "time": "4小时前",
+      "time": "13小时前",
       "published_ts": 1798767552,
       "heat": "15.0K",
       "views": "15.0K",
@@ -33,7 +124,7 @@
       "cat": "L3 · 推理工程",
       "title": "unkernel",
       "src": "Simon Willison",
-      "time": "6小时前",
+      "time": "14小时前",
       "published_ts": 1798760859,
       "heat": "13.2K",
       "views": "15.0K",
@@ -46,7 +137,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Grok 5 and River-1-Base",
       "src": "Simon Willison",
-      "time": "6小时前",
+      "time": "15小时前",
       "published_ts": 1798760016,
       "heat": "11.4K",
       "views": "13.2K",
@@ -54,25 +145,12 @@
       "tags": [],
       "body": "<p>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a0e574645": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
-      "src": "Tom's Hardware",
-      "time": "10小时前",
-      "published_ts": 1798746724,
-      "heat": "15.0K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
-      "tags": [],
-      "body": "<p>In a follow-up to its December 2 joint statement, five U.S. federal agencies confirmed that discoveries by frontier AI labs put DSA, deprecated Diffie-Hellman groups, pairing-based cryptography, and prime-field elliptic curves other than P-384 and P-521 at risk, urging immediate mitigation of the most vulnerable algorithms and a rapid transition to post-quantum cryptography. P-256, which secures m</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a702611da": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "AI is coming up with math that even experts find strange",
       "src": "TechCrunch AI",
-      "time": "10小时前",
+      "time": "19小时前",
       "published_ts": 1798745278,
       "heat": "27.0K",
       "views": "27.0K",
@@ -85,33 +163,20 @@
       "cat": "L4 · 交互Agent",
       "title": "What made California storms bad enough to postpone the Rose Parade",
       "src": "The Verge",
-      "time": "10小时前",
+      "time": "19小时前",
       "published_ts": 1798745094,
-      "heat": "24.0K",
-      "views": "24.0K",
+      "heat": "15.4K",
+      "views": "18.2K",
       "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "tags": [],
       "body": "<p>California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#823</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "adbe713ea": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy",
-      "src": "Tom's Hardware",
-      "time": "10小时前",
-      "published_ts": 1798744032,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
-      "tags": [],
-      "body": "<p>Alexandr Wang's controversial takes appeared in a leaked recording from an event held in the summer.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "a713f4681": {
       "layer": "l5",
       "cat": "L5 · 生态商业",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "src": "TechCrunch AI",
-      "time": "11小时前",
+      "time": "20小时前",
       "published_ts": 1798741800,
       "heat": "23.8K",
       "views": "27.0K",
@@ -119,41 +184,15 @@
       "tags": [],
       "body": "<p>From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a636925f2": {
-      "layer": "l2",
-      "cat": "L2 · 基础模型",
-      "title": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
-      "src": "Tom's Hardware",
-      "time": "12小时前",
-      "published_ts": 1798738343,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
-      "tags": [],
-      "body": "<p>Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidden component that inspected users' computers without consent. The 56-page complaint pleads 11 causes of action under California, Texas, and Michigan law. Anthropic, which says the \"</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "a33f337f9": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
-      "src": "Tom's Hardware",
-      "time": "12小时前",
-      "published_ts": 1798736400,
-      "heat": "7.8K",
-      "views": "9.6K",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
-      "tags": [],
-      "body": "<p>Samsung, imec, and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, with less restrictive design rules that could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "aaffb2705": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
       "title": "2026: a year in art on The Verge",
       "src": "The Verge",
-      "time": "16小时前",
+      "time": "1天前",
       "published_ts": 1798722000,
-      "heat": "21.1K",
-      "views": "24.0K",
+      "heat": "12.5K",
+      "views": "15.4K",
       "url": "https://www.theverge.com/tech/1063368/art-2026-best",
       "tags": [],
       "body": "<p>2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -163,7 +202,7 @@
       "cat": "L0 · 领袖观点",
       "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
       "src": "Ahead of AI",
-      "time": "17小时前",
+      "time": "1天前",
       "published_ts": 1798718774,
       "heat": "15.0K",
       "views": "15.0K",
@@ -176,10 +215,10 @@
       "cat": "L4 · 交互Agent",
       "title": "2026’s biggest power play",
       "src": "The Verge",
-      "time": "17小时前",
+      "time": "1天前",
       "published_ts": 1798718400,
-      "heat": "18.2K",
-      "views": "21.1K",
+      "heat": "9.6K",
+      "views": "12.5K",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
       "tags": [],
       "body": "<p>At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -189,7 +228,7 @@
       "cat": "L5 · 生态商业",
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
       "src": "Wired",
-      "time": "18小时前",
+      "time": "1天前",
       "published_ts": 1798714800,
       "heat": "16.5K",
       "views": "16.5K",
@@ -202,7 +241,7 @@
       "cat": "L5 · 生态商业",
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
       "src": "Wired",
-      "time": "19小时前",
+      "time": "1天前",
       "published_ts": 1798713000,
       "heat": "14.5K",
       "views": "16.5K",
@@ -215,7 +254,7 @@
       "cat": "L2 · 基础模型",
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "src": "Latent Space",
-      "time": "23小时前",
+      "time": "1天前",
       "published_ts": 1798698829,
       "heat": "14.8K",
       "views": "17.2K",
@@ -236,19 +275,6 @@
       "tags": [],
       "body": "<p>Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a6103451d": {
-      "layer": "l0",
-      "cat": "L0 · 领袖观点",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "src": "The Verge",
-      "time": "1天前",
-      "published_ts": 1798655125,
-      "heat": "9.6K",
-      "views": "12.5K",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "tags": [],
-      "body": "<p>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a07870bbf": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
@@ -267,7 +293,7 @@
       "cat": "L0 · 领袖观点",
       "title": "Top Tech 2027",
       "src": "IEEE Spectrum",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798638695,
       "heat": "13.2K",
       "views": "15.0K",
@@ -280,7 +306,7 @@
       "cat": "L2 · 基础模型",
       "title": "Quoting Helen Toner",
       "src": "Simon Willison",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798634662,
       "heat": "9.6K",
       "views": "11.4K",
@@ -293,7 +319,7 @@
       "cat": "L4 · 交互Agent",
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798628400,
       "heat": "12.5K",
       "views": "14.5K",
@@ -306,7 +332,7 @@
       "cat": "L3 · 推理工程",
       "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
       "src": "Latent Space",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798627207,
       "heat": "10.1K",
       "views": "12.5K",
@@ -436,7 +462,7 @@
       "cat": "L1 · 算力硬件",
       "title": "The Top 5 AI Stories of 2026",
       "src": "IEEE Spectrum",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798552803,
       "heat": "9.6K",
       "views": "11.4K",
@@ -449,7 +475,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Get Ready for AI in Your Brain",
       "src": "Wired",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798542000,
       "heat": "10.6K",
       "views": "12.5K",
@@ -462,7 +488,7 @@
       "cat": "L4 · 交互Agent",
       "title": "The Worst Hacks of 2026",
       "src": "Wired",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798538400,
       "heat": "8.6K",
       "views": "10.6K",
@@ -501,7 +527,7 @@
       "cat": "L1 · 算力硬件",
       "title": "2026 was the year that AI changed security forever",
       "src": "Ars Technica",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1798462838,
       "heat": "18.0K",
       "views": "18.0K",
@@ -514,7 +540,7 @@
       "cat": "L5 · 生态商业",
       "title": "Math Drama Is Officially the Sexiest Drama",
       "src": "Wired",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1798455600,
       "heat": "6.6K",
       "views": "8.6K",
@@ -535,25 +561,12 @@
       "tags": [],
       "body": "<p>In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consumi</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a4f5bbf04": {
-      "layer": "l4",
-      "cat": "L4 · 交互Agent",
-      "title": "Christmas Open Thread: What Is Your Family Using AI For?",
-      "src": "404 Media",
-      "time": "6天前",
-      "published_ts": 1798219462,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://www.404media.co/christmas-open-thread-what-is-your-family-using-ai-for/",
-      "tags": [],
-      "body": "<p>Let us know about your holiday conversations about AI!</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "abf690634": {
       "layer": "l2",
       "cat": "L2 · 基础模型",
       "title": "AI is giving people an extreme case of future shock",
       "src": "MIT Tech Review",
-      "time": "7天前",
+      "time": "8天前",
       "published_ts": 1798106400,
       "heat": "22.5K",
       "views": "22.5K",
@@ -644,7 +657,7 @@
       "cat": "L2 · 基础模型",
       "title": "An update on OpenAI’s approach to safety cases",
       "src": "OpenAI Blog",
-      "time": "9天前",
+      "time": "10天前",
       "published_ts": 1797940800,
       "heat": "28.8K",
       "views": "34.2K",
@@ -657,7 +670,7 @@
       "cat": "L5 · 生态商业",
       "title": "AI in science: 5 existential questions, answered",
       "src": "MIT Tech Review",
-      "time": "9天前",
+      "time": "10天前",
       "published_ts": 1797933600,
       "heat": "14.4K",
       "views": "17.1K",
@@ -735,7 +748,7 @@
       "cat": "L2 · 基础模型",
       "title": "Introducing OpenAI Voyager",
       "src": "OpenAI Blog",
-      "time": "10天前",
+      "time": "11天前",
       "published_ts": 1797861600,
       "heat": "18.0K",
       "views": "23.4K",
@@ -748,7 +761,7 @@
       "cat": "L3 · 推理工程",
       "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
       "src": "Interconnects",
-      "time": "12天前",
+      "time": "13天前",
       "published_ts": 1797690283,
       "heat": "15.8K",
       "views": "18.0K",
@@ -774,7 +787,7 @@
       "cat": "L5 · 生态商业",
       "title": "These 10 charts show what changed in AI in 2026",
       "src": "MIT Tech Review",
-      "time": "14天前",
+      "time": "15天前",
       "published_ts": 1797500409,
       "heat": "9.0K",
       "views": "11.7K",
@@ -787,7 +800,7 @@
       "cat": "L5 · 生态商业",
       "title": "Computers and feet",
       "src": "Ben's Bites",
-      "time": "16天前",
+      "time": "17天前",
       "published_ts": 1797344383,
       "heat": "16.5K",
       "views": "16.5K",
@@ -800,7 +813,7 @@
       "cat": "L3 · 推理工程",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "src": "Interconnects",
-      "time": "16天前",
+      "time": "17天前",
       "published_ts": 1797336171,
       "heat": "13.7K",
       "views": "15.8K",
@@ -839,7 +852,7 @@
       "cat": "L2 · 基础模型",
       "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
       "src": "Interconnects",
-      "time": "17天前",
+      "time": "18天前",
       "published_ts": 1797255963,
       "heat": "11.5K",
       "views": "13.7K",
@@ -852,7 +865,7 @@
       "cat": "L3 · 推理工程",
       "title": "How US and Chinese LLMs Build on Each Other",
       "src": "Ahead of AI",
-      "time": "19天前",
+      "time": "20天前",
       "published_ts": 1797078088,
       "heat": "7.8K",
       "views": "9.6K",
@@ -865,7 +878,7 @@
       "cat": "L5 · 生态商业",
       "title": "AI debates debunked",
       "src": "Ben's Bites",
-      "time": "20天前",
+      "time": "21天前",
       "published_ts": 1796997743,
       "heat": "14.5K",
       "views": "16.5K",
@@ -956,7 +969,7 @@
       "cat": "L5 · 生态商业",
       "title": "How do you know what to ask AI",
       "src": "Ben's Bites",
-      "time": "30天前",
+      "time": "31天前",
       "published_ts": 1796133830,
       "heat": "10.6K",
       "views": "12.5K",
@@ -982,7 +995,7 @@
       "cat": "L5 · 生态商业",
       "title": "My wife thinks AI is a person",
       "src": "Ben's Bites",
-      "time": "42天前",
+      "time": "43天前",
       "published_ts": 1795097301,
       "heat": "6.6K",
       "views": "8.6K",
@@ -995,7 +1008,7 @@
       "cat": "L3 · 推理工程",
       "title": "Understanding Positional Embeddings in Modern LLMs",
       "src": "Ahead of AI",
-      "time": "46天前",
+      "time": "47天前",
       "published_ts": 1794744637,
       "heat": "6.0K",
       "views": "7.8K",
@@ -1099,7 +1112,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
       "src": "SemiAnalysis",
-      "time": "479天前",
+      "time": "480天前",
       "published_ts": 1757325297,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1151,7 +1164,7 @@
       "cat": "L0 · 领袖观点",
       "title": "AGI Is Not Multimodal",
       "src": "The Gradient",
-      "time": "575天前",
+      "time": "576天前",
       "published_ts": 1749045629,
       "heat": "13.2K",
       "views": "15.0K",
@@ -1330,9 +1343,66 @@
     }
   },
   "by_layer": {
+    "l1": [
+      "a6bfa1660",
+      "a575ea673",
+      "a5de21a92",
+      "af451b211",
+      "a946a2df0",
+      "af78d80e5",
+      "aaffb2705",
+      "a70928347",
+      "af7aa2d0a",
+      "ab4a27915",
+      "ab737be2c",
+      "ade90ca02",
+      "a2a2319f5",
+      "a0f52cdae",
+      "a1b330fc4",
+      "acad7f3a6",
+      "a2309be85",
+      "ae16e9d7a",
+      "ae5d7869c",
+      "a9ad6db56",
+      "a8cf5579c",
+      "a6bee3694",
+      "a612b9eb6",
+      "a472cb971",
+      "a94a9a29d",
+      "a5236c597",
+      "a2ae2603b"
+    ],
+    "l5": [
+      "aa8d368a2",
+      "a713f4681",
+      "afa6d8636",
+      "af46db2af",
+      "a4c89a0a8",
+      "ae24a3f7c",
+      "a7dd0269e",
+      "a06e9bcbc",
+      "ae0e2a073",
+      "a06a7fd9b",
+      "a0e5d4f3d"
+    ],
+    "l4": [
+      "a0a32458f",
+      "a702611da",
+      "a18600cc7",
+      "a275d40bc",
+      "a07870bbf",
+      "a8fa97a83",
+      "af9917c26",
+      "abe9b665e",
+      "af7e1727d",
+      "a4e98d945",
+      "a1e97ca8c",
+      "a2b7f042f",
+      "a7c9f6ebb",
+      "ad01feb8a"
+    ],
     "l2": [
       "a95e4469d",
-      "a636925f2",
       "a508fd2d8",
       "a33a024cc",
       "a95c9b2c9",
@@ -1370,65 +1440,9 @@
       "ab8a34c17",
       "a28f84720"
     ],
-    "l1": [
-      "af78d80e5",
-      "a0e574645",
-      "adbe713ea",
-      "a33f337f9",
-      "aaffb2705",
-      "a70928347",
-      "af7aa2d0a",
-      "ab4a27915",
-      "ab737be2c",
-      "ade90ca02",
-      "a2a2319f5",
-      "a0f52cdae",
-      "a1b330fc4",
-      "acad7f3a6",
-      "a2309be85",
-      "ae16e9d7a",
-      "ae5d7869c",
-      "a9ad6db56",
-      "a8cf5579c",
-      "a6bee3694",
-      "a612b9eb6",
-      "a472cb971",
-      "a94a9a29d",
-      "a5236c597",
-      "a2ae2603b"
-    ],
-    "l4": [
-      "a702611da",
-      "a18600cc7",
-      "a275d40bc",
-      "a07870bbf",
-      "a8fa97a83",
-      "af9917c26",
-      "abe9b665e",
-      "af7e1727d",
-      "a4e98d945",
-      "a4f5bbf04",
-      "a1e97ca8c",
-      "a2b7f042f",
-      "a7c9f6ebb",
-      "ad01feb8a"
-    ],
-    "l5": [
-      "a713f4681",
-      "afa6d8636",
-      "af46db2af",
-      "a4c89a0a8",
-      "ae24a3f7c",
-      "a7dd0269e",
-      "a06e9bcbc",
-      "ae0e2a073",
-      "a06a7fd9b",
-      "a0e5d4f3d"
-    ],
     "l0": [
       "a43fc46b1",
       "a1029b854",
-      "a6103451d",
       "a6726aca7",
       "a6a15da01",
       "a8b4e2bf1",
@@ -1446,24 +1460,46 @@
     ]
   },
   "top5": [
-    "a95e4469d",
-    "ac230f5b5",
-    "add9413b3",
-    "af78d80e5",
-    "a0e574645"
+    "a6bfa1660",
+    "aa8d368a2",
+    "a575ea673",
+    "a5de21a92",
+    "af451b211"
   ],
   "layers": [
+    {
+      "id": "l1",
+      "num": "LAYER 1",
+      "name": "算力硬件",
+      "vals": [
+        28,
+        15,
+        13,
+        8,
+        24,
+        23
+      ],
+      "trend": [
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32
+      ]
+    },
     {
       "id": "l2",
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        28,
         26,
-        9,
-        8,
-        33,
-        22
+        22,
+        5,
+        7,
+        20,
+        21
       ],
       "trend": [
         20,
@@ -1476,25 +1512,25 @@
       ]
     },
     {
-      "id": "l1",
-      "num": "LAYER 1",
-      "name": "算力硬件",
+      "id": "l4",
+      "num": "LAYER 4",
+      "name": "交互Agent",
       "vals": [
-        22,
-        18,
         12,
-        8,
-        34,
-        22
+        22,
+        6,
+        11,
+        15,
+        16
       ],
       "trend": [
         20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26
+        19,
+        18,
+        17,
+        16,
+        15,
+        14
       ]
     },
     {
@@ -1502,12 +1538,12 @@
       "num": "LAYER 0",
       "name": "领袖观点",
       "vals": [
-        20,
-        18,
-        8,
+        12,
+        23,
+        7,
         5,
-        30,
-        18
+        11,
+        17
       ],
       "trend": [
         20,
@@ -1520,16 +1556,16 @@
       ]
     },
     {
-      "id": "l4",
-      "num": "LAYER 4",
-      "name": "交互Agent",
+      "id": "l5",
+      "num": "LAYER 5",
+      "name": "生态商业",
       "vals": [
+        11,
+        16,
+        5,
+        5,
         10,
-        18,
-        6,
-        21,
-        15,
-        16
+        17
       ],
       "trend": [
         20,
@@ -1547,8 +1583,8 @@
       "name": "推理工程",
       "vals": [
         10,
-        16,
-        17,
+        10,
+        5,
         5,
         10,
         15
@@ -1562,31 +1598,44 @@
         15,
         14
       ]
-    },
-    {
-      "id": "l5",
-      "num": "LAYER 5",
-      "name": "生态商业",
-      "vals": [
-        10,
-        10,
-        5,
-        5,
-        15,
-        17
-      ],
-      "trend": [
-        20,
-        19,
-        18,
-        17,
-        16,
-        15,
-        14
-      ]
     }
   ],
   "ticker": [
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Startup's free DLSS rival brings AI upscaling and ray reconstruct…"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l5)",
+      "text": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Invisible 1-pixel image triggers credit card skimmer hidden insid…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Ethereum Foundation researcher warns crypto privacy pools with ha…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM t…"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l4)",
+      "text": "Meet the new tech laws of 2027"
+    },
+    {
+      "tag": "THE VERGE",
+      "col": "var(--l1)",
+      "text": "What to expect at CES 2027"
+    },
     {
       "tag": "LATENT SP",
       "col": "var(--l2)",
@@ -1608,11 +1657,6 @@
       "text": "Grok 5 and River-1-Base"
     },
     {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-ke…"
-    },
-    {
       "tag": "TECHCRUNC",
       "col": "var(--l4)",
       "text": "AI is coming up with math that even experts find strange"
@@ -1623,58 +1667,37 @@
       "text": "What made California storms bad enough to postpone the Rose Parad…"
     },
     {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and say…"
-    },
-    {
       "tag": "TECHCRUNC",
       "col": "var(--l5)",
       "text": "The AI graveyard: a running list of projects and startups that di…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l2)",
-      "text": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning sof…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "High-NA EUV unlocks curved chip interconnects that improve chip f…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l1)",
-      "text": "2026: a year in art on The Verge"
-    },
-    {
-      "tag": "AHEAD OF ",
-      "col": "var(--l0)",
-      "text": "The State of LLMs 2026: What Changed, What Worked, and What’s Nex…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "2026’s biggest power play"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
-      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
-      "votes": "40",
-      "comments": "15",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "votes": "175",
+      "comments": "42",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "votes": "792",
-      "comments": "599",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "votes": "152",
+      "comments": "88",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "votes": "117",
+      "comments": "51",
       "time": "近期"
     },
     {
@@ -1682,35 +1705,26 @@
       "badge": "pb-hn",
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
-      "votes": "864",
-      "comments": "615",
+      "votes": "1,102",
+      "comments": "761",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "votes": "167",
-      "comments": "117",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "votes": "453",
+      "comments": "280",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Humans will walk on the moon again before HS2 is finished",
+      "title": "Humans will walk on the Moon again before HS2 is finished",
       "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-      "votes": "73",
-      "comments": "76",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Alain Carpentier Has Died. His Cardiac Surgery Innovations Saved Millions",
-      "url": "https://www.nytimes.com/2026/12/28/science/alain-carpentier-dead.html",
-      "votes": "7",
-      "comments": "1",
+      "votes": "132",
+      "comments": "190",
       "time": "近期"
     }
   ]
