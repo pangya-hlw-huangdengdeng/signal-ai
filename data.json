@@ -1,13 +1,91 @@
 {
-  "updated_at": "2027-01-02T05:20:12.754782+00:00",
-  "article_count": 109,
+  "updated_at": "2027-01-02T13:14:28.766545+00:00",
+  "article_count": 110,
   "articles": {
+    "aebe7fd31": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "Scientists played a driving game in an fMRI to fully map the brain’s navigation functions — volunteers drove through a virtual city for up to seven hours, GPU-accelerated math crunched 50GB of brain data every 10 minutes",
+      "src": "Tom's Hardware",
+      "time": "34分钟前",
+      "published_ts": 1798893600,
+      "heat": "13.2K",
+      "views": "15.0K",
+      "url": "https://www.tomshardware.com/software/maps/scientists-played-a-driving-game-in-an-fmri-to-fully-map-the-brains-navigation-functions-volunteers-drove-through-a-virtual-city-for-up-to-seven-hours-gpu-accelerated-math-crunched-50gb-of-brain-data-every-10-minutes",
+      "tags": [],
+      "body": "<p>Scientists at UC Berkeley claim that they have 'mapped out the entire brain network involved in human navigation' and it’s all thanks to researchers playing driving games while entombed in fMRI machines.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a50031ade": {
+      "layer": "l1",
+      "cat": "L1 · 算力硬件",
+      "title": "AI data center firms dangle $10,000-per-household payouts and 10-year rebates to quell public backlash — OpenAI, Anthropic, and Meta also paying up to $295,000 for community outreach",
+      "src": "Tom's Hardware",
+      "time": "54分钟前",
+      "published_ts": 1798892400,
+      "heat": "11.4K",
+      "views": "13.2K",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/ai-data-center-firms-dangle-usd10-000-per-household-payouts-and-10-year-rebates-to-quell-public-backlash-openai-anthropic-and-meta-also-paying-up-to-usd295-000-for-community-outreach",
+      "tags": [],
+      "body": "<p>Data center companies are trying a different tactic to get their projects and sites back on track.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a1fd17a84": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+      "src": "Tom's Hardware",
+      "time": "1小时前",
+      "published_ts": 1798889400,
+      "heat": "7.8K",
+      "views": "9.6K",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+      "tags": [],
+      "body": "<p>PewDiePie has released Ajax, a free ‘uncensored’ AI model for home PCs that he trained at home from Alibaba’s Qwen3.5-9B.</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a2ce4ccc5": {
+      "layer": "l2",
+      "cat": "L2 · 基础模型",
+      "title": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cleaning up bit-rot in Motorola 68000 CPU code — Claude helps fix Linux code for Sun-3, Macintosh, and Palm Pilot with SMP support",
+      "src": "Tom's Hardware",
+      "time": "2小时前",
+      "published_ts": 1798887600,
+      "heat": "6.0K",
+      "views": "7.8K",
+      "url": "https://www.tomshardware.com/software/linux/linux-kernel-dev-revives-his-47-year-old-sun-3-workstation-by-cleaning-up-bit-rot-in-motorola-68000-cpu-code-claude-helps-fix-linux-code-for-sun-3-macintosh-and-palm-pilot-with-smp-support",
+      "tags": [],
+      "body": "<p>Linux kernel dev cleans up bit-rot in Motorola 68000 CPU support so his Sun 3 workstation lives again — many 1980s machines gets a new lease on life thanks to Claude's AI assistance</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "a7d083ee7": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "No more trivial problems",
+      "src": "Simon Willison",
+      "time": "4小时前",
+      "published_ts": 1798880512,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "tags": [],
+      "body": "<p>I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
+    "aa3ab5e0d": {
+      "layer": "l0",
+      "cat": "L0 · 领袖观点",
+      "title": "My AI Predictions for 2027",
+      "src": "Ahead of AI",
+      "time": "8小时前",
+      "published_ts": 1798866777,
+      "heat": "15.0K",
+      "views": "15.0K",
+      "url": "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756",
+      "tags": [],
+      "body": "<p>Happy New Year!</p><p>点击下方「查看原文」阅读完整内容。</p>"
+    },
     "a612b2164": {
       "layer": "l3",
       "cat": "L3 · 推理工程",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
       "src": "arXiv cs.AI",
-      "time": "20分钟前",
+      "time": "8小时前",
       "published_ts": 1798866000,
       "heat": "15.0K",
       "views": "15.0K",
@@ -20,7 +98,7 @@
       "cat": "L4 · 交互Agent",
       "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
       "src": "arXiv cs.AI",
-      "time": "20分钟前",
+      "time": "8小时前",
       "published_ts": 1798866000,
       "heat": "13.2K",
       "views": "15.0K",
@@ -33,7 +111,7 @@
       "cat": "L2 · 基础模型",
       "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
       "src": "arXiv cs.AI",
-      "time": "20分钟前",
+      "time": "8小时前",
       "published_ts": 1798866000,
       "heat": "11.4K",
       "views": "13.2K",
@@ -46,7 +124,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
       "src": "arXiv cs.AI",
-      "time": "20分钟前",
+      "time": "8小时前",
       "published_ts": 1798866000,
       "heat": "9.6K",
       "views": "11.4K",
@@ -59,7 +137,7 @@
       "cat": "L2 · 基础模型",
       "title": "On the reliability of introspective self-reports in language models",
       "src": "arXiv cs.AI",
-      "time": "20分钟前",
+      "time": "8小时前",
       "published_ts": 1798866000,
       "heat": "7.8K",
       "views": "9.6K",
@@ -72,7 +150,7 @@
       "cat": "L2 · 基础模型",
       "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
       "src": "arXiv cs.AI",
-      "time": "20分钟前",
+      "time": "8小时前",
       "published_ts": 1798866000,
       "heat": "6.0K",
       "views": "7.8K",
@@ -85,9 +163,9 @@
       "cat": "L4 · 交互Agent",
       "title": "2026 in LLMs: The year of tools in a loop",
       "src": "Simon Willison",
-      "time": "5小时前",
+      "time": "13小时前",
       "published_ts": 1798847898,
-      "heat": "15.0K",
+      "heat": "13.2K",
       "views": "15.0K",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "tags": [],
@@ -98,7 +176,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "src": "The Verge",
-      "time": "8小时前",
+      "time": "16小时前",
       "published_ts": 1798837711,
       "heat": "24.0K",
       "views": "24.0K",
@@ -106,25 +184,12 @@
       "tags": [],
       "body": "<p>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "ad3d5ced4": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
-      "src": "Tom's Hardware",
-      "time": "10小时前",
-      "published_ts": 1798830618,
-      "heat": "13.2K",
-      "views": "15.0K",
-      "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
-      "tags": [],
-      "body": "<p>AMD’s Adrenalin 26.12.1 driver reportedly allows 12 shader engines on RDNA 5, enough for a theoretical 192 compute units on next-generation GPUs.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a9f991aa3": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "Google raises Pixel 11 prices by up to $350",
       "src": "The Verge",
-      "time": "11小时前",
+      "time": "19小时前",
       "published_ts": 1798826612,
       "heat": "21.1K",
       "views": "24.0K",
@@ -132,25 +197,12 @@
       "tags": [],
       "body": "<p>Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a8bdbb511": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
-      "src": "Tom's Hardware",
-      "time": "11小时前",
-      "published_ts": 1798826557,
-      "heat": "9.6K",
-      "views": "11.4K",
-      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
-      "tags": [],
-      "body": "<p>The draft AI law covers 81 articles and is meant to be China's overarching legal framework on the technology.</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a9d6f9b26": {
       "layer": "l4",
       "cat": "L4 · 交互Agent",
       "title": "How to regain control of your feed if you’re sticking with social media",
       "src": "TechCrunch AI",
-      "time": "11小时前",
+      "time": "19小时前",
       "published_ts": 1798826400,
       "heat": "27.0K",
       "views": "27.0K",
@@ -163,7 +215,7 @@
       "cat": "L2 · 基础模型",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
       "src": "The Verge",
-      "time": "12小时前",
+      "time": "20小时前",
       "published_ts": 1798822607,
       "heat": "18.2K",
       "views": "21.1K",
@@ -171,25 +223,12 @@
       "tags": [],
       "body": "<p>Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "a49ae7d53": {
-      "layer": "l1",
-      "cat": "L1 · 算力硬件",
-      "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
-      "src": "Tom's Hardware",
-      "time": "13小时前",
-      "published_ts": 1798820400,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
-      "tags": [],
-      "body": "<p>Anthropic's ongoing privacy firestorm opens up an important question that's embroiled in regulatory red-tape. Is it worth investing in a local AI setup?</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "aa8d368a2": {
       "layer": "l5",
       "cat": "L5 · 生态商业",
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
       "src": "The Verge",
-      "time": "15小时前",
+      "time": "23小时前",
       "published_ts": 1798812000,
       "heat": "15.4K",
       "views": "18.2K",
@@ -202,7 +241,7 @@
       "cat": "L4 · 交互Agent",
       "title": "Meet the new tech laws of 2027",
       "src": "The Verge",
-      "time": "16小时前",
+      "time": "1天前",
       "published_ts": 1798808400,
       "heat": "12.5K",
       "views": "15.4K",
@@ -215,7 +254,7 @@
       "cat": "L1 · 算力硬件",
       "title": "What to expect at CES 2027",
       "src": "The Verge",
-      "time": "16小时前",
+      "time": "1天前",
       "published_ts": 1798808400,
       "heat": "9.6K",
       "views": "12.5K",
@@ -243,8 +282,8 @@
       "src": "Simon Willison",
       "time": "1天前",
       "published_ts": 1798767552,
-      "heat": "13.2K",
-      "views": "15.0K",
+      "heat": "11.4K",
+      "views": "13.2K",
       "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
       "tags": [],
       "body": "<p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actu</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -256,8 +295,8 @@
       "src": "Simon Willison",
       "time": "1天前",
       "published_ts": 1798760859,
-      "heat": "11.4K",
-      "views": "13.2K",
+      "heat": "9.6K",
+      "views": "11.4K",
       "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
       "tags": [],
       "body": "<p>unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls ar</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -269,8 +308,8 @@
       "src": "Simon Willison",
       "time": "1天前",
       "published_ts": 1798760016,
-      "heat": "9.6K",
-      "views": "11.4K",
+      "heat": "7.8K",
+      "views": "9.6K",
       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
       "tags": [],
       "body": "<p>It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -306,9 +345,9 @@
       "cat": "L0 · 领袖观点",
       "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
       "src": "Ahead of AI",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798718774,
-      "heat": "15.0K",
+      "heat": "13.2K",
       "views": "15.0K",
       "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
       "tags": [],
@@ -319,7 +358,7 @@
       "cat": "L5 · 生态商业",
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798714800,
       "heat": "16.5K",
       "views": "16.5K",
@@ -332,7 +371,7 @@
       "cat": "L5 · 生态商业",
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
       "src": "Wired",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798713000,
       "heat": "14.5K",
       "views": "16.5K",
@@ -345,7 +384,7 @@
       "cat": "L2 · 基础模型",
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "src": "Latent Space",
-      "time": "1天前",
+      "time": "2天前",
       "published_ts": 1798698829,
       "heat": "14.8K",
       "views": "17.2K",
@@ -397,10 +436,10 @@
       "cat": "L2 · 基础模型",
       "title": "Quoting Helen Toner",
       "src": "Simon Willison",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798634662,
-      "heat": "7.8K",
-      "views": "9.6K",
+      "heat": "6.0K",
+      "views": "7.8K",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "tags": [],
       "body": "<p>If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-et</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -410,7 +449,7 @@
       "cat": "L4 · 交互Agent",
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "src": "Wired",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798628400,
       "heat": "12.5K",
       "views": "14.5K",
@@ -423,26 +462,13 @@
       "cat": "L3 · 推理工程",
       "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
       "src": "Latent Space",
-      "time": "2天前",
+      "time": "3天前",
       "published_ts": 1798627207,
       "heat": "10.1K",
       "views": "12.5K",
       "url": "https://latent.space/p/ainews-gemini-4-breach/",
       "tags": [],
       "body": "<p>December 29, 2026 — CFP closes tomorrow!</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
-    "aeeefcce8": {
-      "layer": "l3",
-      "cat": "L3 · 推理工程",
-      "title": "Jarvis",
-      "src": "Simon Willison",
-      "time": "3天前",
-      "published_ts": 1798594091,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "tags": [],
-      "body": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
     "af9917c26": {
       "layer": "l4",
@@ -553,7 +579,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Get Ready for AI in Your Brain",
       "src": "Wired",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1798542000,
       "heat": "10.6K",
       "views": "12.5K",
@@ -566,7 +592,7 @@
       "cat": "L4 · 交互Agent",
       "title": "The Worst Hacks of 2026",
       "src": "Wired",
-      "time": "3天前",
+      "time": "4天前",
       "published_ts": 1798538400,
       "heat": "8.6K",
       "views": "10.6K",
@@ -605,7 +631,7 @@
       "cat": "L1 · 算力硬件",
       "title": "2026 was the year that AI changed security forever",
       "src": "Ars Technica",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1798462838,
       "heat": "18.0K",
       "views": "18.0K",
@@ -618,7 +644,7 @@
       "cat": "L5 · 生态商业",
       "title": "Math Drama Is Officially the Sexiest Drama",
       "src": "Wired",
-      "time": "4天前",
+      "time": "5天前",
       "published_ts": 1798455600,
       "heat": "6.6K",
       "views": "8.6K",
@@ -644,7 +670,7 @@
       "cat": "L2 · 基础模型",
       "title": "AI is giving people an extreme case of future shock",
       "src": "MIT Tech Review",
-      "time": "8天前",
+      "time": "9天前",
       "published_ts": 1798106400,
       "heat": "22.5K",
       "views": "22.5K",
@@ -735,7 +761,7 @@
       "cat": "L2 · 基础模型",
       "title": "An update on OpenAI’s approach to safety cases",
       "src": "OpenAI Blog",
-      "time": "10天前",
+      "time": "11天前",
       "published_ts": 1797940800,
       "heat": "28.8K",
       "views": "34.2K",
@@ -748,7 +774,7 @@
       "cat": "L5 · 生态商业",
       "title": "AI in science: 5 existential questions, answered",
       "src": "MIT Tech Review",
-      "time": "10天前",
+      "time": "11天前",
       "published_ts": 1797933600,
       "heat": "14.4K",
       "views": "17.1K",
@@ -776,8 +802,8 @@
       "src": "Ahead of AI",
       "time": "11天前",
       "published_ts": 1797894640,
-      "heat": "13.2K",
-      "views": "15.0K",
+      "heat": "11.4K",
+      "views": "13.2K",
       "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
       "tags": [],
       "body": "<p>I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, &#8220;Is it still worth learning to code?&#8221;</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -789,8 +815,8 @@
       "src": "Ahead of AI",
       "time": "11天前",
       "published_ts": 1797893608,
-      "heat": "11.4K",
-      "views": "13.2K",
+      "heat": "9.6K",
+      "views": "11.4K",
       "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
       "tags": [],
       "body": "<p>Hi, I&#8217;m Sebastian Raschka.</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -865,7 +891,7 @@
       "cat": "L5 · 生态商业",
       "title": "These 10 charts show what changed in AI in 2026",
       "src": "MIT Tech Review",
-      "time": "15天前",
+      "time": "16天前",
       "published_ts": 1797500409,
       "heat": "9.0K",
       "views": "11.7K",
@@ -891,7 +917,7 @@
       "cat": "L3 · 推理工程",
       "title": "Can you trust Hugging Face downloads as a metric of success?",
       "src": "Interconnects",
-      "time": "17天前",
+      "time": "18天前",
       "published_ts": 1797336171,
       "heat": "13.7K",
       "views": "15.8K",
@@ -943,10 +969,10 @@
       "cat": "L3 · 推理工程",
       "title": "How US and Chinese LLMs Build on Each Other",
       "src": "Ahead of AI",
-      "time": "20天前",
+      "time": "21天前",
       "published_ts": 1797078088,
-      "heat": "7.8K",
-      "views": "9.6K",
+      "heat": "6.0K",
+      "views": "7.8K",
       "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
       "tags": [],
       "body": "<p>Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs</p><p>点击下方「查看原文」阅读完整内容。</p>"
@@ -1081,19 +1107,6 @@
       "tags": [],
       "body": "<p>which isn&#8217;t as nuts as it sounds...</p><p>点击下方「查看原文」阅读完整内容。</p>"
     },
-    "ab8a34c17": {
-      "layer": "l3",
-      "cat": "L3 · 推理工程",
-      "title": "Understanding Positional Embeddings in Modern LLMs",
-      "src": "Ahead of AI",
-      "time": "47天前",
-      "published_ts": 1794744637,
-      "heat": "6.0K",
-      "views": "7.8K",
-      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-      "tags": [],
-      "body": "<p>The Methods Behind How LLMs Represent Token Positions</p><p>点击下方「查看原文」阅读完整内容。</p>"
-    },
     "a8cf5579c": {
       "layer": "l1",
       "cat": "L1 · 算力硬件",
@@ -1190,7 +1203,7 @@
       "cat": "L1 · 算力硬件",
       "title": "Huawei Ascend Production Ramp: Die Banks, TSMC Continued Production, HBM is The Bottleneck",
       "src": "SemiAnalysis",
-      "time": "480天前",
+      "time": "481天前",
       "published_ts": 1757325297,
       "heat": "11.4K",
       "views": "13.2K",
@@ -1421,41 +1434,35 @@
     }
   },
   "by_layer": {
-    "l3": [
-      "a612b2164",
-      "ac230f5b5",
-      "add9413b3",
-      "ad7af672e",
-      "aeeefcce8",
-      "aab4ee631",
-      "a6898f0aa",
-      "aaa079ac0",
-      "a9e2dc479",
-      "a9d50b285",
-      "ab8a34c17",
-      "a28f84720"
-    ],
-    "l4": [
-      "a55c82e2d",
-      "a3653d5b8",
-      "a4e3ac714",
-      "a1f144ba8",
-      "a9f991aa3",
-      "a9d6f9b26",
-      "a0a32458f",
-      "a702611da",
-      "a07870bbf",
-      "a8fa97a83",
-      "af9917c26",
-      "abe9b665e",
-      "af7e1727d",
-      "a4e98d945",
-      "a1e97ca8c",
-      "a2b7f042f",
-      "a7c9f6ebb",
-      "ad01feb8a"
+    "l1": [
+      "aebe7fd31",
+      "a50031ade",
+      "a946a2df0",
+      "af78d80e5",
+      "a70928347",
+      "af7aa2d0a",
+      "ab4a27915",
+      "ab737be2c",
+      "ade90ca02",
+      "a2a2319f5",
+      "a0f52cdae",
+      "a1b330fc4",
+      "acad7f3a6",
+      "a2309be85",
+      "ae16e9d7a",
+      "ae5d7869c",
+      "a9ad6db56",
+      "a8cf5579c",
+      "a6bee3694",
+      "a612b9eb6",
+      "a472cb971",
+      "a94a9a29d",
+      "a5236c597",
+      "a2ae2603b"
     ],
     "l2": [
+      "a1fd17a84",
+      "a2ce4ccc5",
       "a660c78dd",
       "a42f09bce",
       "adee818f7",
@@ -1485,47 +1492,9 @@
       "ab3119897",
       "af0f189d1"
     ],
-    "l1": [
-      "ad3d5ced4",
-      "a8bdbb511",
-      "a49ae7d53",
-      "a946a2df0",
-      "af78d80e5",
-      "a70928347",
-      "af7aa2d0a",
-      "ab4a27915",
-      "ab737be2c",
-      "ade90ca02",
-      "a2a2319f5",
-      "a0f52cdae",
-      "a1b330fc4",
-      "acad7f3a6",
-      "a2309be85",
-      "ae16e9d7a",
-      "ae5d7869c",
-      "a9ad6db56",
-      "a8cf5579c",
-      "a6bee3694",
-      "a612b9eb6",
-      "a472cb971",
-      "a94a9a29d",
-      "a5236c597",
-      "a2ae2603b"
-    ],
-    "l5": [
-      "aa8d368a2",
-      "a713f4681",
-      "afa6d8636",
-      "af46db2af",
-      "a4c89a0a8",
-      "ae24a3f7c",
-      "a7dd0269e",
-      "a06e9bcbc",
-      "ae0e2a073",
-      "a06a7fd9b",
-      "a0e5d4f3d"
-    ],
     "l0": [
+      "a7d083ee7",
+      "aa3ab5e0d",
       "a43fc46b1",
       "a1029b854",
       "a6726aca7",
@@ -1541,14 +1510,59 @@
       "a253e0446",
       "a9173515c",
       "abcb7b0c4"
+    ],
+    "l3": [
+      "a612b2164",
+      "ac230f5b5",
+      "add9413b3",
+      "ad7af672e",
+      "aab4ee631",
+      "a6898f0aa",
+      "aaa079ac0",
+      "a9e2dc479",
+      "a9d50b285",
+      "a28f84720"
+    ],
+    "l4": [
+      "a55c82e2d",
+      "a3653d5b8",
+      "a4e3ac714",
+      "a1f144ba8",
+      "a9f991aa3",
+      "a9d6f9b26",
+      "a0a32458f",
+      "a702611da",
+      "a07870bbf",
+      "a8fa97a83",
+      "af9917c26",
+      "abe9b665e",
+      "af7e1727d",
+      "a4e98d945",
+      "a1e97ca8c",
+      "a2b7f042f",
+      "a7c9f6ebb",
+      "ad01feb8a"
+    ],
+    "l5": [
+      "aa8d368a2",
+      "a713f4681",
+      "afa6d8636",
+      "af46db2af",
+      "a4c89a0a8",
+      "ae24a3f7c",
+      "a7dd0269e",
+      "a06e9bcbc",
+      "ae0e2a073",
+      "a06a7fd9b",
+      "a0e5d4f3d"
     ]
   },
   "top5": [
-    "a612b2164",
-    "a55c82e2d",
-    "a660c78dd",
-    "a3653d5b8",
-    "a42f09bce"
+    "aebe7fd31",
+    "a50031ade",
+    "a1fd17a84",
+    "a2ce4ccc5",
+    "a7d083ee7"
   ],
   "layers": [
     {
@@ -1556,65 +1570,21 @@
       "num": "LAYER 2",
       "name": "基础模型",
       "vals": [
-        17,
-        33,
-        21,
-        8,
-        21,
-        22
-      ],
-      "trend": [
-        20,
-        21,
-        22,
-        23,
-        24,
-        25,
-        26
-      ]
-    },
-    {
-      "id": "l1",
-      "num": "LAYER 1",
-      "name": "算力硬件",
-      "vals": [
-        22,
-        13,
+        27,
+        28,
         11,
-        7,
-        25,
-        21
+        9,
+        38,
+        23
       ],
       "trend": [
         20,
-        21,
         22,
-        23,
         24,
-        25,
-        26
-      ]
-    },
-    {
-      "id": "l0",
-      "num": "LAYER 0",
-      "name": "领袖观点",
-      "vals": [
-        10,
-        24,
-        6,
-        5,
-        25,
-        16
-      ],
-      "trend": [
-        20,
-        19,
-        18,
-        17,
-        16,
-        15,
-        14
+        26,
+        28,
+        30,
+        32
       ]
     },
     {
@@ -1622,11 +1592,11 @@
       "num": "LAYER 4",
       "name": "交互Agent",
       "vals": [
-        12,
-        19,
+        20,
+        13,
         8,
-        10,
-        12,
+        24,
+        30,
         18
       ],
       "trend": [
@@ -1640,16 +1610,16 @@
       ]
     },
     {
-      "id": "l5",
-      "num": "LAYER 5",
-      "name": "生态商业",
+      "id": "l3",
+      "num": "LAYER 3",
+      "name": "推理工程",
       "vals": [
-        10,
-        13,
+        17,
+        21,
         5,
-        5,
-        23,
-        19
+        15,
+        20,
+        14
       ],
       "trend": [
         20,
@@ -1662,16 +1632,60 @@
       ]
     },
     {
-      "id": "l3",
-      "num": "LAYER 3",
-      "name": "推理工程",
+      "id": "l0",
+      "num": "LAYER 0",
+      "name": "领袖观点",
       "vals": [
         10,
+        23,
+        7,
+        5,
+        18,
+        17
+      ],
+      "trend": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ]
+    },
+    {
+      "id": "l1",
+      "num": "LAYER 1",
+      "name": "算力硬件",
+      "vals": [
+        12,
+        11,
+        10,
+        7,
+        28,
+        20
+      ],
+      "trend": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "id": "l5",
+      "num": "LAYER 5",
+      "name": "生态商业",
+      "vals": [
+        11,
         10,
         5,
-        7,
-        19,
-        15
+        5,
+        10,
+        10
       ],
       "trend": [
         20,
@@ -1685,6 +1699,36 @@
     }
   ],
   "ticker": [
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "Scientists played a driving game in an fMRI to fully map the brai…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l1)",
+      "text": "AI data center firms dangle $10,000-per-household payouts and 10-…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l2)",
+      "text": "PewDiePie releases ‘uncensored’ AI model he trained at home, free…"
+    },
+    {
+      "tag": "TOM'S HAR",
+      "col": "var(--l2)",
+      "text": "Linux kernel dev revives his 47-year-old Sun-3 workstation by cle…"
+    },
+    {
+      "tag": "SIMON WIL",
+      "col": "var(--l0)",
+      "text": "No more trivial problems"
+    },
+    {
+      "tag": "AHEAD OF ",
+      "col": "var(--l0)",
+      "text": "My AI Predictions for 2027"
+    },
     {
       "tag": "ARXIV CS.",
       "col": "var(--l3)",
@@ -1724,46 +1768,43 @@
       "tag": "THE VERGE",
       "col": "var(--l4)",
       "text": "Plaud says a hacker may have accessed your private recordings and…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l4)",
-      "text": "Google raises Pixel 11 prices by up to $350"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "China releases full AI law draft, enables retaliation against for…"
-    },
-    {
-      "tag": "TECHCRUNC",
-      "col": "var(--l4)",
-      "text": "How to regain control of your feed if you’re sticking with social…"
-    },
-    {
-      "tag": "THE VERGE",
-      "col": "var(--l2)",
-      "text": "Anthropic says it ‘unintentionally’ sent chat and location data t…"
-    },
-    {
-      "tag": "TOM'S HAR",
-      "col": "var(--l1)",
-      "text": "Anthropic's ongoing privacy firestorm tests the case for locally …"
     }
   ],
   "community": [
     {
       "platform": "HN",
       "badge": "pb-hn",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "votes": "417",
+      "comments": "156",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "votes": "86",
+      "comments": "59",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "votes": "25",
+      "comments": "13",
+      "time": "近期"
+    },
+    {
+      "platform": "HN",
+      "badge": "pb-hn",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
-      "votes": "415",
-      "comments": "374",
+      "votes": "615",
+      "comments": "541",
       "time": "近期"
     },
     {
@@ -1771,44 +1812,17 @@
       "badge": "pb-hn",
       "title": "2026 in LLMs: The year of tools in a loop",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
-      "votes": "128",
-      "comments": "54",
+      "votes": "320",
+      "comments": "161",
       "time": "近期"
     },
     {
       "platform": "HN",
       "badge": "pb-hn",
-      "title": "Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "votes": "181",
-      "comments": "31",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Turn your Mermaid architecture into claymotion",
-      "url": "https://suvirbhargav.github.io/claymaid/",
-      "votes": "58",
-      "comments": "7",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "url": "https://news.ycombinator.com/item?id=51146328",
-      "votes": "473",
-      "comments": "965",
-      "time": "近期"
-    },
-    {
-      "platform": "HN",
-      "badge": "pb-hn",
-      "title": "The frustrations of Show HN in the AI age",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "votes": "334",
-      "comments": "201",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "votes": "241",
+      "comments": "46",
       "time": "近期"
     }
   ]
